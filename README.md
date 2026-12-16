@@ -4,7 +4,7 @@ A daily estimation game in the spirit of Wordle. Every day at **midnight Eastern
 
 - **No login.** Progress and history live in `localStorage`.
 - **Global ranking.** After finishing, each player sees a histogram of everyone's score for the day and their percentile.
-- **Every answer is sourced.** 223 curated questions, each with a citation shown after the reveal (full list: [docs/SOURCES.md](docs/SOURCES.md), which contains spoilers).
+- **Every answer is sourced.** 329 curated questions, each with a citation shown after the reveal (full list: [docs/SOURCES.md](docs/SOURCES.md), which contains spoilers).
 
 Stack: Next.js 16 (App Router) · React 19 · TypeScript · plain CSS · Upstash Redis (REST) for the score distribution · Vitest.
 
@@ -47,7 +47,7 @@ Nothing needs to run daily. The puzzle for any date is a pure function of the da
 ## How it works
 
 - **Daily rollover:** `src/lib/date.ts` derives the game date in `America/New_York` (DST-aware) from the player's clock.
-- **Question schedule:** `src/lib/schedule.ts` shuffles the bank deterministically, per cycle, with a seeded PRNG. Each cycle serves every question once (74 days), and each day mixes categories. The next cycle uses a new shuffle, so the trios differ.
+- **Question schedule:** `src/lib/schedule.ts` shuffles the bank deterministically, per cycle, with a seeded PRNG. Each cycle serves every question once (109 days from 2027-02-17; 74 before), and each day mixes categories. The next cycle uses a new shuffle, so the trios differ.
 - **Scoring:** `points = round(100 · exp(−½ · (log10(guess/answer) / σ)²))`, where σ is a per-question tolerance in orders of magnitude (default 0.4). Each question is worth up to 100 points, so a day is worth up to 300.
 - **Global stats:** `POST /api/scores` takes the three guesses and **recomputes the score on the server**. It counts one submission per anonymous browser ID per day, via an atomic Lua script in Redis. `GET /api/scores?date=` returns the distribution.
 

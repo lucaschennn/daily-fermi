@@ -10,7 +10,7 @@ Every "Definition of Done" item in CLAUDE.md is addressed. The one step left is 
 
 | DoD item | Where / how it's satisfied |
 |---|---|
-| Fresh questions every day | Deterministic schedule (`src/lib/schedule.ts`): 223 questions, 74 days per cycle, reshuffled every cycle. Tested for 5 years of dates. |
+| Fresh questions every day | Deterministic schedule (`src/lib/schedule.ts`): 329 questions (era 2 from 2027-02-17; 223 before), 109 days per cycle, reshuffled every cycle. Tested for 5 years of dates. |
 | Accurately stores player results | `localStorage` history and in-progress state (`src/lib/storage.ts`); server-side distribution in Redis (`src/lib/score-store.ts`) |
 | Accurately reflects player results | Results screen (score, per-question breakdown, histogram, percentile), `/history` page (stats, streaks, per-game details) |
 | Playable end to end | Played through in a browser (desktop dark, mobile light): intro → 3 questions → reveal → results → history, plus resume-after-reload |
@@ -123,3 +123,8 @@ Other measures: one `h1` per view; landmarks; skip link; every input labeled wit
 - Wrote the 229-question bank. Pruned 5 weakly sourced and 1 unsourceable question (223 left). Link-checked all sources: 30 broken deep links replaced with working primary pages or Wikipedia. Fact-checked 12 risky claims via reference pages (1 corrected).
 - Implemented the date, schedule, scoring, format, distribution, storage and score-store libs, plus the API route and UI components.
 - 55 unit tests, typecheck and production build all pass. Browser playthrough on desktop/dark and 375px/light found and fixed: header wrapping on mobile, brand mark wrapping, list margins overriding the stack spacing.
+
+### 2026-12-16: copy pass and question bank expansion
+- Rewrote UI copy in plainer language; removed rank titles and button emoji; corrected the privacy wording (guesses are sent for the daily chart).
+- Added 106 questions (329 total), weighted toward the thinner categories. New era starts 2027-02-17, the first day after era 1's first full cycle, so no existing day changes.
+- Fact-checked about 25 of the less certain new figures with web search (Wikipedia/NASA/EPA were unreachable from the session sandbox): dropped Roman road length (estimates disputed) and corrected the Unicode, inner-core, shower and Everest-boiling facts. `npm run check-sources` could not run there either; run it locally.

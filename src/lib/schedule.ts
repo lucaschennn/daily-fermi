@@ -20,7 +20,11 @@ export interface ScheduleEra {
   seed: number;
 }
 
-export const ERAS: readonly ScheduleEra[] = [{ startDate: LAUNCH_DATE, bankSize: 223, seed: 0x5eed_f3a1 }];
+export const ERAS: readonly ScheduleEra[] = [
+  { startDate: LAUNCH_DATE, bankSize: 223, seed: 0x5eed_f3a1 },
+  // 106 questions added; starts the day after era 1's first 74-day cycle ends.
+  { startDate: "2027-02-17", bankSize: 329, seed: 0x7a3c_91d5 },
+];
 
 export interface Puzzle {
   date: string;

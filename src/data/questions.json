@@ -2818,5 +2818,1383 @@
       "name": "Derived: 580,000 words ÷ 40 wpm ÷ 60",
       "url": "https://en.wikipedia.org/wiki/Fermi_problem"
     }
+  },
+  {
+    "id": "mars-diameter",
+    "category": "Space",
+    "prompt": "What is the diameter of Mars at its equator?",
+    "unit": "kilometers",
+    "answer": 6792,
+    "sigma": 0.3,
+    "fact": "A little over half of Earth's diameter.",
+    "source": {
+      "name": "NASA – Mars Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html"
+    }
+  },
+  {
+    "id": "mars-sun-distance",
+    "category": "Space",
+    "prompt": "What is the average distance from Mars to the Sun?",
+    "unit": "kilometers",
+    "answer": 227900000,
+    "sigma": 0.3,
+    "fact": "About 1.5 times the Earth–Sun distance.",
+    "source": {
+      "name": "NASA – Mars Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html"
+    }
+  },
+  {
+    "id": "neptune-year",
+    "category": "Space",
+    "prompt": "How many Earth years does Neptune take to orbit the Sun once?",
+    "unit": "years",
+    "answer": 165,
+    "sigma": 0.3,
+    "fact": "Neptune was discovered in 1846 and finished its first full orbit since then in 2011.",
+    "source": {
+      "name": "NASA – Neptune Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/neptunefact.html"
+    }
+  },
+  {
+    "id": "venus-rotation",
+    "category": "Space",
+    "prompt": "How many Earth days does Venus take to spin once on its axis?",
+    "unit": "Earth days",
+    "answer": 243,
+    "sigma": 0.3,
+    "fact": "That's longer than its year of about 225 days. Venus also spins backward compared with most planets.",
+    "source": {
+      "name": "NASA – Venus Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html"
+    }
+  },
+  {
+    "id": "mercury-year",
+    "category": "Space",
+    "prompt": "How many Earth days long is one year on Mercury?",
+    "unit": "Earth days",
+    "answer": 88,
+    "sigma": 0.25,
+    "fact": "Mercury is the fastest planet, averaging about 47 km/s around the Sun.",
+    "source": {
+      "name": "NASA – Mercury Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html"
+    }
+  },
+  {
+    "id": "proxima-distance",
+    "category": "Space",
+    "prompt": "How far away is Proxima Centauri, the nearest star to the Sun?",
+    "unit": "light-years",
+    "answer": 4.24,
+    "sigma": 0.3,
+    "fact": "About 40 trillion km. Voyager 1 would need over 70,000 years to get there.",
+    "source": {
+      "name": "Wikipedia – Proxima Centauri",
+      "url": "https://en.wikipedia.org/wiki/Proxima_Centauri"
+    }
+  },
+  {
+    "id": "milky-way-stars",
+    "category": "Space",
+    "prompt": "About how many stars are in the Milky Way?",
+    "unit": "stars",
+    "answer": 200000000000.0,
+    "sigma": 0.5,
+    "fact": "Estimates run from about 100 to 400 billion.",
+    "source": {
+      "name": "Wikipedia – Milky Way",
+      "url": "https://en.wikipedia.org/wiki/Milky_Way"
+    }
+  },
+  {
+    "id": "iss-mass",
+    "category": "Space",
+    "prompt": "What is the mass of the International Space Station?",
+    "unit": "kilograms",
+    "answer": 420000,
+    "sigma": 0.3,
+    "fact": "About 925,000 lb, roughly the weight of 300 cars.",
+    "source": {
+      "name": "NASA – Space Station Facts and Figures",
+      "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"
+    }
+  },
+  {
+    "id": "moon-recession",
+    "category": "Space",
+    "prompt": "How many centimeters does the Moon drift away from Earth each year?",
+    "unit": "centimeters",
+    "answer": 3.8,
+    "sigma": 0.3,
+    "fact": "Measured by bouncing lasers off reflectors left by Apollo astronauts.",
+    "source": {
+      "name": "Wikipedia – Orbit of the Moon",
+      "url": "https://en.wikipedia.org/wiki/Orbit_of_the_Moon"
+    }
+  },
+  {
+    "id": "sun-core-temp",
+    "category": "Space",
+    "prompt": "What is the temperature at the center of the Sun?",
+    "unit": "°C",
+    "answer": 15700000,
+    "sigma": 0.3,
+    "fact": "About 15.7 million degrees, hot enough to fuse hydrogen into helium.",
+    "source": {
+      "name": "NASA – Sun Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html"
+    }
+  },
+  {
+    "id": "caspian-area",
+    "category": "Earth",
+    "prompt": "What is the area of the Caspian Sea, the world's largest lake?",
+    "unit": "square kilometers",
+    "answer": 371000,
+    "sigma": 0.3,
+    "fact": "Bigger than Germany. Its water is about a third as salty as seawater.",
+    "source": {
+      "name": "Wikipedia – Caspian Sea",
+      "url": "https://en.wikipedia.org/wiki/Caspian_Sea"
+    }
+  },
+  {
+    "id": "pacific-area",
+    "category": "Earth",
+    "prompt": "What is the area of the Pacific Ocean?",
+    "unit": "square kilometers",
+    "answer": 165250000,
+    "sigma": 0.3,
+    "fact": "Larger than all of Earth's land put together.",
+    "source": {
+      "name": "Wikipedia – Pacific Ocean",
+      "url": "https://en.wikipedia.org/wiki/Pacific_Ocean"
+    }
+  },
+  {
+    "id": "antarctica-area",
+    "category": "Earth",
+    "prompt": "What is the area of Antarctica?",
+    "unit": "square kilometers",
+    "answer": 14200000,
+    "sigma": 0.3,
+    "fact": "About 1.4 times the size of the United States.",
+    "source": {
+      "name": "Wikipedia – Antarctica",
+      "url": "https://en.wikipedia.org/wiki/Antarctica"
+    }
+  },
+  {
+    "id": "greenland-population",
+    "category": "Earth",
+    "prompt": "What is the population of Greenland?",
+    "unit": "people",
+    "answer": 56700,
+    "sigma": 0.3,
+    "fact": "The world's largest island has fewer people than many small towns.",
+    "source": {
+      "name": "Statistics Greenland – Quarterly population, October 2025",
+      "url": "https://stat.gl/publ/en/BE/202505/contents/Quarterly%20Population.htm"
+    }
+  },
+  {
+    "id": "antarctic-ice-sea-level",
+    "category": "Earth",
+    "prompt": "If the entire Antarctic ice sheet melted, how much would global sea level rise?",
+    "unit": "meters",
+    "answer": 58,
+    "sigma": 0.3,
+    "fact": "Greenland's ice would add roughly another 7 m.",
+    "source": {
+      "name": "Wikipedia – Antarctic ice sheet",
+      "url": "https://en.wikipedia.org/wiki/Antarctic_ice_sheet"
+    }
+  },
+  {
+    "id": "inner-core-temp",
+    "category": "Earth",
+    "prompt": "About how hot is Earth's inner core?",
+    "unit": "°C",
+    "answer": 5400,
+    "sigma": 0.3,
+    "fact": "Estimates range from about 5,000 to 6,000 °C, close to the temperature of the Sun's surface.",
+    "source": {
+      "name": "Wikipedia – Earth's inner core",
+      "url": "https://en.wikipedia.org/wiki/Earth%27s_inner_core"
+    }
+  },
+  {
+    "id": "mauna-kea-height",
+    "category": "Earth",
+    "prompt": "How tall is Mauna Kea in Hawaii, measured from its base on the ocean floor?",
+    "unit": "meters",
+    "answer": 10210,
+    "sigma": 0.25,
+    "fact": "Taller than Everest base to peak, but most of it is underwater.",
+    "source": {
+      "name": "Wikipedia – Mauna Kea",
+      "url": "https://en.wikipedia.org/wiki/Mauna_Kea"
+    }
+  },
+  {
+    "id": "danube-countries",
+    "category": "Earth",
+    "prompt": "How many countries does the Danube River flow through?",
+    "unit": "countries",
+    "answer": 10,
+    "sigma": 0.25,
+    "fact": "More than any other river in the world.",
+    "source": {
+      "name": "Wikipedia – Danube",
+      "url": "https://en.wikipedia.org/wiki/Danube"
+    }
+  },
+  {
+    "id": "africa-countries",
+    "category": "Society",
+    "prompt": "How many countries are in Africa?",
+    "unit": "countries",
+    "answer": 54,
+    "sigma": 0.2,
+    "fact": "Counting UN member states. Nigeria has the largest population.",
+    "source": {
+      "name": "Wikipedia – Africa",
+      "url": "https://en.wikipedia.org/wiki/Africa"
+    }
+  },
+  {
+    "id": "eu-members",
+    "category": "Society",
+    "prompt": "How many member countries does the European Union have?",
+    "unit": "countries",
+    "answer": 27,
+    "sigma": 0.2,
+    "fact": "It was 28 until the United Kingdom left in 2020.",
+    "source": {
+      "name": "Wikipedia – Member state of the European Union",
+      "url": "https://en.wikipedia.org/wiki/Member_state_of_the_European_Union"
+    }
+  },
+  {
+    "id": "nyc-taxi-medallions",
+    "category": "Society",
+    "prompt": "How many yellow taxi medallions does New York City issue?",
+    "unit": "medallions",
+    "answer": 13587,
+    "sigma": 0.3,
+    "fact": "The number has been capped by law, which made medallions very expensive.",
+    "source": {
+      "name": "NYC Taxi & Limousine Commission – Yellow Cab",
+      "url": "https://www.nyc.gov/site/tlc/businesses/yellow-cab.page"
+    }
+  },
+  {
+    "id": "london-underground-stations",
+    "category": "Society",
+    "prompt": "How many stations does the London Underground serve?",
+    "unit": "stations",
+    "answer": 272,
+    "sigma": 0.3,
+    "fact": "It opened in 1863, making it the world's oldest underground railway.",
+    "source": {
+      "name": "Wikipedia – London Underground",
+      "url": "https://en.wikipedia.org/wiki/London_Underground"
+    }
+  },
+  {
+    "id": "us-house-seats",
+    "category": "Society",
+    "prompt": "How many voting members are in the U.S. House of Representatives?",
+    "unit": "members",
+    "answer": 435,
+    "sigma": 0.2,
+    "fact": "The number has been fixed at 435 since 1913.",
+    "source": {
+      "name": "Wikipedia – United States House of Representatives",
+      "url": "https://en.wikipedia.org/wiki/United_States_House_of_Representatives"
+    }
+  },
+  {
+    "id": "apollo11-viewers",
+    "category": "Society",
+    "prompt": "About how many people watched the Apollo 11 Moon landing on TV in 1969?",
+    "unit": "people",
+    "answer": 650000000,
+    "sigma": 0.3,
+    "fact": "About a fifth of everyone alive at the time.",
+    "source": {
+      "name": "Wikipedia – Apollo 11",
+      "url": "https://en.wikipedia.org/wiki/Apollo_11"
+    }
+  },
+  {
+    "id": "quarter-reeds",
+    "category": "Everyday",
+    "prompt": "How many ridges are on the edge of a U.S. quarter?",
+    "unit": "ridges",
+    "answer": 119,
+    "sigma": 0.3,
+    "fact": "The ridges date from when coins held precious metal, to stop people shaving off the edges.",
+    "source": {
+      "name": "Wikipedia – Quarter (United States coin)",
+      "url": "https://en.wikipedia.org/wiki/Quarter_(United_States_coin)"
+    }
+  },
+  {
+    "id": "us-outlet-voltage",
+    "category": "Everyday",
+    "prompt": "What is the standard voltage of a household outlet in the United States?",
+    "unit": "volts",
+    "answer": 120,
+    "sigma": 0.2,
+    "fact": "Most of Europe uses 230 volts.",
+    "source": {
+      "name": "Wikipedia – Mains electricity by country",
+      "url": "https://en.wikipedia.org/wiki/Mains_electricity_by_country"
+    }
+  },
+  {
+    "id": "shower-water",
+    "category": "Everyday",
+    "prompt": "About how much water does the average American shower use?",
+    "unit": "gallons",
+    "answer": 15.8,
+    "sigma": 0.3,
+    "fact": "That's about 8 minutes at 2.1 gallons per minute.",
+    "source": {
+      "name": "Alliance for Water Efficiency – Home Water Works: Showers",
+      "url": "https://home-water-works.org/indoor-use/showers"
+    }
+  },
+  {
+    "id": "toilet-flush",
+    "category": "Everyday",
+    "prompt": "How many gallons may a new toilet sold in the U.S. use per flush, by federal standard?",
+    "unit": "gallons",
+    "answer": 1.6,
+    "sigma": 0.25,
+    "fact": "Older toilets can use up to 6 gallons a flush.",
+    "source": {
+      "name": "EPA WaterSense – Residential Toilets",
+      "url": "https://www.epa.gov/watersense/residential-toilets"
+    }
+  },
+  {
+    "id": "dollar-bill-weight",
+    "category": "Everyday",
+    "prompt": "How much does a U.S. $1 bill weigh?",
+    "unit": "grams",
+    "answer": 1,
+    "sigma": 0.3,
+    "fact": "So a million dollars in $1 bills weighs about a tonne.",
+    "source": {
+      "name": "Wikipedia – United States one-dollar bill",
+      "url": "https://en.wikipedia.org/wiki/United_States_one-dollar_bill"
+    }
+  },
+  {
+    "id": "dollar-bill-length",
+    "category": "Everyday",
+    "prompt": "How long is a U.S. dollar bill?",
+    "unit": "millimeters",
+    "answer": 156,
+    "sigma": 0.2,
+    "fact": "All U.S. paper money is the same size: 156 × 66 mm.",
+    "source": {
+      "name": "Wikipedia – United States one-dollar bill",
+      "url": "https://en.wikipedia.org/wiki/United_States_one-dollar_bill"
+    }
+  },
+  {
+    "id": "shipping-container-length",
+    "category": "Everyday",
+    "prompt": "How long is a standard large shipping container?",
+    "unit": "feet",
+    "answer": 40,
+    "sigma": 0.2,
+    "fact": "Ships are rated in 20-foot equivalent units (TEU). The biggest carry over 24,000.",
+    "source": {
+      "name": "Wikipedia – Intermodal container",
+      "url": "https://en.wikipedia.org/wiki/Intermodal_container"
+    }
+  },
+  {
+    "id": "hair-growth",
+    "category": "Human Body",
+    "prompt": "About how much does scalp hair grow in a month?",
+    "unit": "centimeters",
+    "answer": 1.2,
+    "sigma": 0.3,
+    "fact": "Roughly 15 cm a year.",
+    "source": {
+      "name": "Wikipedia – Human hair growth",
+      "url": "https://en.wikipedia.org/wiki/Human_hair_growth"
+    }
+  },
+  {
+    "id": "fingernail-growth",
+    "category": "Human Body",
+    "prompt": "About how much do fingernails grow in a month?",
+    "unit": "millimeters",
+    "answer": 3.5,
+    "sigma": 0.3,
+    "fact": "Toenails grow about half as fast.",
+    "source": {
+      "name": "Wikipedia – Nail (anatomy)",
+      "url": "https://en.wikipedia.org/wiki/Nail_(anatomy)"
+    }
+  },
+  {
+    "id": "blinks-per-minute",
+    "category": "Human Body",
+    "prompt": "About how many times per minute does a person blink?",
+    "unit": "blinks",
+    "answer": 17,
+    "sigma": 0.3,
+    "fact": "Usually 15 to 20 times a minute, and less when reading or staring at a screen.",
+    "source": {
+      "name": "Wikipedia – Blinking",
+      "url": "https://en.wikipedia.org/wiki/Blinking"
+    }
+  },
+  {
+    "id": "skin-area",
+    "category": "Human Body",
+    "prompt": "What is the total surface area of an average adult's skin?",
+    "unit": "square meters",
+    "answer": 1.8,
+    "sigma": 0.25,
+    "fact": "About the size of a single bed sheet.",
+    "source": {
+      "name": "Wikipedia – Human skin",
+      "url": "https://en.wikipedia.org/wiki/Human_skin"
+    }
+  },
+  {
+    "id": "breaths-per-day",
+    "category": "Human Body",
+    "prompt": "About how many breaths does an adult take in a day?",
+    "unit": "breaths",
+    "answer": 21600,
+    "sigma": 0.3,
+    "fact": "At rest adults breathe about 12 to 18 times a minute.",
+    "source": {
+      "name": "Wikipedia – Respiratory rate",
+      "url": "https://en.wikipedia.org/wiki/Respiratory_rate"
+    }
+  },
+  {
+    "id": "kidney-filtration",
+    "category": "Human Body",
+    "prompt": "About how much blood plasma do your kidneys filter each day?",
+    "unit": "liters",
+    "answer": 180,
+    "sigma": 0.3,
+    "fact": "Almost all of it is reabsorbed. Only 1 to 2 liters leaves as urine.",
+    "source": {
+      "name": "Wikipedia – Glomerular filtration rate",
+      "url": "https://en.wikipedia.org/wiki/Glomerular_filtration_rate"
+    }
+  },
+  {
+    "id": "taste-buds",
+    "category": "Human Body",
+    "prompt": "About how many taste buds does an adult have?",
+    "unit": "taste buds",
+    "answer": 4000,
+    "sigma": 0.4,
+    "fact": "Estimates range from about 2,000 to 8,000.",
+    "source": {
+      "name": "Wikipedia – Taste bud",
+      "url": "https://en.wikipedia.org/wiki/Taste_bud"
+    }
+  },
+  {
+    "id": "heart-pumped-per-day",
+    "category": "Human Body",
+    "prompt": "About how much blood does a resting heart pump in a day?",
+    "unit": "liters",
+    "answer": 7200,
+    "sigma": 0.3,
+    "fact": "About 5 liters a minute at rest.",
+    "source": {
+      "name": "Wikipedia – Cardiac output",
+      "url": "https://en.wikipedia.org/wiki/Cardiac_output"
+    }
+  },
+  {
+    "id": "body-atoms",
+    "category": "Human Body",
+    "prompt": "About how many atoms make up a 70 kg adult?",
+    "unit": "atoms",
+    "answer": 7e+27,
+    "sigma": 0.6,
+    "fact": "About two-thirds of them are hydrogen.",
+    "source": {
+      "name": "Wikipedia – Composition of the human body",
+      "url": "https://en.wikipedia.org/wiki/Composition_of_the_human_body"
+    }
+  },
+  {
+    "id": "blue-whale-heart",
+    "category": "Animals",
+    "prompt": "How much does a blue whale's heart weigh?",
+    "unit": "kilograms",
+    "answer": 180,
+    "sigma": 0.3,
+    "fact": "A heart recovered in Canada in 2014 weighed about 180 kg.",
+    "source": {
+      "name": "Royal Ontario Museum – Blue Whale Heart",
+      "url": "https://www.rom.on.ca/news-releases/blue-whale-heart-arrives-rom"
+    }
+  },
+  {
+    "id": "greenland-shark-age",
+    "category": "Animals",
+    "prompt": "Radiocarbon dating suggested the oldest Greenland shark studied was about how old?",
+    "unit": "years",
+    "answer": 392,
+    "sigma": 0.3,
+    "fact": "The estimate was 392 years, give or take 120. They may be the longest-lived vertebrates.",
+    "source": {
+      "name": "Wikipedia – Greenland shark",
+      "url": "https://en.wikipedia.org/wiki/Greenland_shark"
+    }
+  },
+  {
+    "id": "ant-species",
+    "category": "Animals",
+    "prompt": "About how many species of ants have been described?",
+    "unit": "species",
+    "answer": 14000,
+    "sigma": 0.3,
+    "fact": "They live on every continent except Antarctica.",
+    "source": {
+      "name": "Wikipedia – Ant",
+      "url": "https://en.wikipedia.org/wiki/Ant"
+    }
+  },
+  {
+    "id": "mammal-species",
+    "category": "Animals",
+    "prompt": "About how many living mammal species are known?",
+    "unit": "species",
+    "answer": 6400,
+    "sigma": 0.3,
+    "fact": "About 40% of them are rodents.",
+    "source": {
+      "name": "Wikipedia – Mammal",
+      "url": "https://en.wikipedia.org/wiki/Mammal"
+    }
+  },
+  {
+    "id": "bat-species",
+    "category": "Animals",
+    "prompt": "About how many bat species are there?",
+    "unit": "species",
+    "answer": 1400,
+    "sigma": 0.3,
+    "fact": "About one in five mammal species is a bat.",
+    "source": {
+      "name": "Wikipedia – Bat",
+      "url": "https://en.wikipedia.org/wiki/Bat"
+    }
+  },
+  {
+    "id": "ostrich-speed",
+    "category": "Animals",
+    "prompt": "How fast can an ostrich run?",
+    "unit": "kilometers per hour",
+    "answer": 70,
+    "sigma": 0.25,
+    "fact": "The fastest animal on two legs.",
+    "source": {
+      "name": "Wikipedia – Common ostrich",
+      "url": "https://en.wikipedia.org/wiki/Common_ostrich"
+    }
+  },
+  {
+    "id": "three-gorges-capacity",
+    "category": "Engineering",
+    "prompt": "What is the generating capacity of China's Three Gorges Dam, the world's largest power station?",
+    "unit": "megawatts",
+    "answer": 22500,
+    "sigma": 0.3,
+    "fact": "About 20 large nuclear reactors' worth.",
+    "source": {
+      "name": "Wikipedia – Three Gorges Dam",
+      "url": "https://en.wikipedia.org/wiki/Three_Gorges_Dam"
+    }
+  },
+  {
+    "id": "big-ben-weight",
+    "category": "Engineering",
+    "prompt": "How much does Big Ben, the great bell in London's Elizabeth Tower, weigh?",
+    "unit": "tonnes",
+    "answer": 13.7,
+    "sigma": 0.3,
+    "fact": "It cracked shortly after it was installed in 1859 and has rung with the crack ever since.",
+    "source": {
+      "name": "Wikipedia – Big Ben",
+      "url": "https://en.wikipedia.org/wiki/Big_Ben"
+    }
+  },
+  {
+    "id": "golden-gate-tower-height",
+    "category": "Engineering",
+    "prompt": "How tall are the Golden Gate Bridge's towers above the water?",
+    "unit": "meters",
+    "answer": 227,
+    "sigma": 0.25,
+    "fact": "When it opened in 1937 they were the tallest bridge towers in the world.",
+    "source": {
+      "name": "Wikipedia – Golden Gate Bridge",
+      "url": "https://en.wikipedia.org/wiki/Golden_Gate_Bridge"
+    }
+  },
+  {
+    "id": "suez-canal-length",
+    "category": "Engineering",
+    "prompt": "How long is the Suez Canal?",
+    "unit": "kilometers",
+    "answer": 193,
+    "sigma": 0.3,
+    "fact": "It has no locks, because the Mediterranean and Red Sea are almost level.",
+    "source": {
+      "name": "Wikipedia – Suez Canal",
+      "url": "https://en.wikipedia.org/wiki/Suez_Canal"
+    }
+  },
+  {
+    "id": "ford-carrier-length",
+    "category": "Engineering",
+    "prompt": "How long is the USS Gerald R. Ford, the largest aircraft carrier ever built?",
+    "unit": "meters",
+    "answer": 337,
+    "sigma": 0.25,
+    "fact": "Longer than three football fields.",
+    "source": {
+      "name": "Wikipedia – USS Gerald R. Ford",
+      "url": "https://en.wikipedia.org/wiki/USS_Gerald_R._Ford"
+    }
+  },
+  {
+    "id": "a380-passengers",
+    "category": "Engineering",
+    "prompt": "What is the most passengers an Airbus A380 is certified to carry?",
+    "unit": "passengers",
+    "answer": 853,
+    "sigma": 0.3,
+    "fact": "Airlines usually fit around 500 in a mix of classes.",
+    "source": {
+      "name": "Wikipedia – Airbus A380",
+      "url": "https://en.wikipedia.org/wiki/Airbus_A380"
+    }
+  },
+  {
+    "id": "boeing-747-built",
+    "category": "Engineering",
+    "prompt": "How many Boeing 747s were built?",
+    "unit": "aircraft",
+    "answer": 1574,
+    "sigma": 0.3,
+    "fact": "Production ran from 1968 to 2023.",
+    "source": {
+      "name": "Wikipedia – Boeing 747",
+      "url": "https://en.wikipedia.org/wiki/Boeing_747"
+    }
+  },
+  {
+    "id": "hoover-dam-height",
+    "category": "Engineering",
+    "prompt": "How tall is the Hoover Dam?",
+    "unit": "meters",
+    "answer": 221,
+    "sigma": 0.25,
+    "fact": "It was the world's tallest dam when it was finished in 1936.",
+    "source": {
+      "name": "Wikipedia – Hoover Dam",
+      "url": "https://en.wikipedia.org/wiki/Hoover_Dam"
+    }
+  },
+  {
+    "id": "london-eye-height",
+    "category": "Engineering",
+    "prompt": "How tall is the London Eye?",
+    "unit": "meters",
+    "answer": 135,
+    "sigma": 0.25,
+    "fact": "A full rotation takes about 30 minutes.",
+    "source": {
+      "name": "Wikipedia – London Eye",
+      "url": "https://en.wikipedia.org/wiki/London_Eye"
+    }
+  },
+  {
+    "id": "gotthard-tunnel",
+    "category": "Engineering",
+    "prompt": "How long is the Gotthard Base Tunnel in Switzerland, the world's longest railway tunnel?",
+    "unit": "kilometers",
+    "answer": 57,
+    "sigma": 0.25,
+    "fact": "It opened in 2016 after 17 years of construction.",
+    "source": {
+      "name": "Wikipedia – Gotthard Base Tunnel",
+      "url": "https://en.wikipedia.org/wiki/Gotthard_Base_Tunnel"
+    }
+  },
+  {
+    "id": "rushmore-faces",
+    "category": "Engineering",
+    "prompt": "How tall is each face on Mount Rushmore?",
+    "unit": "meters",
+    "answer": 18,
+    "sigma": 0.25,
+    "fact": "About 60 feet, the height of a six-story building.",
+    "source": {
+      "name": "Wikipedia – Mount Rushmore",
+      "url": "https://en.wikipedia.org/wiki/Mount_Rushmore"
+    }
+  },
+  {
+    "id": "rail-gauge",
+    "category": "Engineering",
+    "prompt": "How far apart are the rails on standard-gauge railway track?",
+    "unit": "millimeters",
+    "answer": 1435,
+    "sigma": 0.2,
+    "fact": "That's 4 feet 8½ inches, used by about 55% of the world's railways.",
+    "source": {
+      "name": "Wikipedia – Standard-gauge railway",
+      "url": "https://en.wikipedia.org/wiki/Standard-gauge_railway"
+    }
+  },
+  {
+    "id": "statue-liberty-copper",
+    "category": "Engineering",
+    "prompt": "How thick is the copper skin of the Statue of Liberty?",
+    "unit": "millimeters",
+    "answer": 2.4,
+    "sigma": 0.3,
+    "fact": "3/32 of an inch, about the thickness of two pennies.",
+    "source": {
+      "name": "National Park Service – Statue Statistics",
+      "url": "https://www.nps.gov/stli/learn/historyculture/statue-statistics.htm"
+    }
+  },
+  {
+    "id": "ascii-characters",
+    "category": "Technology",
+    "prompt": "How many characters are in the original ASCII character set?",
+    "unit": "characters",
+    "answer": 128,
+    "sigma": 0.2,
+    "fact": "ASCII uses 7 bits, and 2⁷ = 128.",
+    "source": {
+      "name": "Wikipedia – ASCII",
+      "url": "https://en.wikipedia.org/wiki/ASCII"
+    }
+  },
+  {
+    "id": "unicode-code-points",
+    "category": "Technology",
+    "prompt": "How many code points does Unicode have room for?",
+    "unit": "code points",
+    "answer": 1114112,
+    "sigma": 0.3,
+    "fact": "Only about 160,000 of them have been assigned characters so far.",
+    "source": {
+      "name": "Wikipedia – Unicode",
+      "url": "https://en.wikipedia.org/wiki/Unicode"
+    }
+  },
+  {
+    "id": "agc-rom",
+    "category": "Technology",
+    "prompt": "About how many kilobytes of read-only memory did the Apollo Guidance Computer have?",
+    "unit": "kilobytes",
+    "answer": 72,
+    "sigma": 0.3,
+    "fact": "36,864 words of 16 bits, woven by hand into core rope memory.",
+    "source": {
+      "name": "Wikipedia – Apollo Guidance Computer",
+      "url": "https://en.wikipedia.org/wiki/Apollo_Guidance_Computer"
+    }
+  },
+  {
+    "id": "ipv6-addresses",
+    "category": "Technology",
+    "prompt": "How many unique IPv6 addresses are possible?",
+    "unit": "addresses",
+    "answer": 3.4e+38,
+    "sigma": 0.5,
+    "fact": "That's 2¹²⁸, compared with about 4.3 billion for IPv4.",
+    "source": {
+      "name": "Wikipedia – IPv6",
+      "url": "https://en.wikipedia.org/wiki/IPv6"
+    }
+  },
+  {
+    "id": "qr-numeric-capacity",
+    "category": "Technology",
+    "prompt": "What is the most digits a single QR code can hold?",
+    "unit": "digits",
+    "answer": 7089,
+    "sigma": 0.3,
+    "fact": "That's for the largest version, 177 × 177 modules, at the lowest error correction.",
+    "source": {
+      "name": "Wikipedia – QR code",
+      "url": "https://en.wikipedia.org/wiki/QR_code"
+    }
+  },
+  {
+    "id": "sms-length",
+    "category": "Technology",
+    "prompt": "How many characters fit in a single standard text message (SMS)?",
+    "unit": "characters",
+    "answer": 160,
+    "sigma": 0.2,
+    "fact": "Longer messages are split into parts and joined back together on the phone.",
+    "source": {
+      "name": "Wikipedia – SMS",
+      "url": "https://en.wikipedia.org/wiki/SMS"
+    }
+  },
+  {
+    "id": "bitcoin-block-time",
+    "category": "Technology",
+    "prompt": "On average, how many minutes apart are new Bitcoin blocks created?",
+    "unit": "minutes",
+    "answer": 10,
+    "sigma": 0.25,
+    "fact": "The network adjusts mining difficulty every 2,016 blocks to keep it near 10 minutes.",
+    "source": {
+      "name": "Wikipedia – Bitcoin",
+      "url": "https://en.wikipedia.org/wiki/Bitcoin"
+    }
+  },
+  {
+    "id": "eniac-tubes",
+    "category": "Technology",
+    "prompt": "About how many vacuum tubes did ENIAC contain?",
+    "unit": "vacuum tubes",
+    "answer": 17468,
+    "sigma": 0.3,
+    "fact": "Tubes failed often. Most failures happened when the machine was being switched on or off.",
+    "source": {
+      "name": "Wikipedia – ENIAC",
+      "url": "https://en.wikipedia.org/wiki/ENIAC"
+    }
+  },
+  {
+    "id": "microwave-frequency",
+    "category": "Technology",
+    "prompt": "At what frequency do most microwave ovens operate?",
+    "unit": "gigahertz",
+    "answer": 2.45,
+    "sigma": 0.25,
+    "fact": "The same band as most Wi-Fi, which is why a running microwave can disrupt it.",
+    "source": {
+      "name": "Wikipedia – Microwave oven",
+      "url": "https://en.wikipedia.org/wiki/Microwave_oven"
+    }
+  },
+  {
+    "id": "saffron-flowers",
+    "category": "Food",
+    "prompt": "About how many crocus flowers does it take to make one gram of dried saffron?",
+    "unit": "flowers",
+    "answer": 150,
+    "sigma": 0.3,
+    "fact": "Each flower has only three threads, all picked by hand.",
+    "source": {
+      "name": "Wikipedia – Saffron",
+      "url": "https://en.wikipedia.org/wiki/Saffron"
+    }
+  },
+  {
+    "id": "golf-ball-dimples",
+    "category": "Sports",
+    "prompt": "About how many dimples are on a typical golf ball?",
+    "unit": "dimples",
+    "answer": 336,
+    "sigma": 0.3,
+    "fact": "Most have between 300 and 500. Dimples help the ball fly about twice as far.",
+    "source": {
+      "name": "Wikipedia – Golf ball",
+      "url": "https://en.wikipedia.org/wiki/Golf_ball"
+    }
+  },
+  {
+    "id": "tour-de-france-distance",
+    "category": "Sports",
+    "prompt": "About how far do riders cover over the three weeks of the Tour de France?",
+    "unit": "kilometers",
+    "answer": 3500,
+    "sigma": 0.2,
+    "fact": "Usually 21 stages with two rest days.",
+    "source": {
+      "name": "Wikipedia – Tour de France",
+      "url": "https://en.wikipedia.org/wiki/Tour_de_France"
+    }
+  },
+  {
+    "id": "mlb-season-games",
+    "category": "Sports",
+    "prompt": "How many games does each MLB team play in a regular season?",
+    "unit": "games",
+    "answer": 162,
+    "sigma": 0.2,
+    "fact": "The schedule has been 162 games since the early 1960s.",
+    "source": {
+      "name": "Wikipedia – Major League Baseball schedule",
+      "url": "https://en.wikipedia.org/wiki/Major_League_Baseball_schedule"
+    }
+  },
+  {
+    "id": "fastest-tennis-serve",
+    "category": "Sports",
+    "prompt": "How fast was the fastest tennis serve ever recorded?",
+    "unit": "kilometers per hour",
+    "answer": 263,
+    "sigma": 0.2,
+    "fact": "Sam Groth hit it in 2012 at a Challenger event in Busan. The ATP doesn't count it as an official record.",
+    "source": {
+      "name": "Wikipedia – Fastest recorded tennis serves",
+      "url": "https://en.wikipedia.org/wiki/Fastest_recorded_tennis_serves"
+    }
+  },
+  {
+    "id": "soccer-ball-panels",
+    "category": "Sports",
+    "prompt": "How many panels make up a classic black-and-white soccer ball?",
+    "unit": "panels",
+    "answer": 32,
+    "sigma": 0.2,
+    "fact": "12 pentagons and 20 hexagons.",
+    "source": {
+      "name": "Wikipedia – Ball (association football)",
+      "url": "https://en.wikipedia.org/wiki/Ball_(association_football)"
+    }
+  },
+  {
+    "id": "long-jump-record",
+    "category": "Sports",
+    "prompt": "What is the men's long jump world record?",
+    "unit": "meters",
+    "answer": 8.95,
+    "sigma": 0.2,
+    "fact": "Set by Mike Powell in 1991 and still unbeaten.",
+    "source": {
+      "name": "Wikipedia – Long jump",
+      "url": "https://en.wikipedia.org/wiki/Long_jump"
+    }
+  },
+  {
+    "id": "cricket-pitch-length",
+    "category": "Sports",
+    "prompt": "How long is a cricket pitch between the two sets of stumps?",
+    "unit": "meters",
+    "answer": 20.12,
+    "sigma": 0.2,
+    "fact": "Exactly 22 yards, or one chain.",
+    "source": {
+      "name": "Wikipedia – Cricket pitch",
+      "url": "https://en.wikipedia.org/wiki/Cricket_pitch"
+    }
+  },
+  {
+    "id": "great-fire-houses",
+    "category": "History",
+    "prompt": "About how many houses did the Great Fire of London destroy in 1666?",
+    "unit": "houses",
+    "answer": 13200,
+    "sigma": 0.3,
+    "fact": "It also destroyed 87 churches, including old St Paul's Cathedral.",
+    "source": {
+      "name": "London Fire Brigade Museum – The Great Fire of London",
+      "url": "https://www.london-fire.gov.uk/museum/history-and-stories/the-great-fire-of-london"
+    }
+  },
+  {
+    "id": "declaration-signers",
+    "category": "History",
+    "prompt": "How many people signed the U.S. Declaration of Independence?",
+    "unit": "signers",
+    "answer": 56,
+    "sigma": 0.2,
+    "fact": "John Hancock signed first, and largest.",
+    "source": {
+      "name": "Wikipedia – Declaration of Independence",
+      "url": "https://en.wikipedia.org/wiki/United_States_Declaration_of_Independence"
+    }
+  },
+  {
+    "id": "mayflower-passengers",
+    "category": "History",
+    "prompt": "How many passengers sailed on the Mayflower in 1620?",
+    "unit": "passengers",
+    "answer": 102,
+    "sigma": 0.2,
+    "fact": "Plus a crew of about 30.",
+    "source": {
+      "name": "Wikipedia – Mayflower",
+      "url": "https://en.wikipedia.org/wiki/Mayflower"
+    }
+  },
+  {
+    "id": "ottoman-empire-years",
+    "category": "History",
+    "prompt": "For about how many years did the Ottoman Empire last?",
+    "unit": "years",
+    "answer": 623,
+    "sigma": 0.2,
+    "fact": "From about 1299 to 1922.",
+    "source": {
+      "name": "Wikipedia – Ottoman Empire",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Empire"
+    }
+  },
+  {
+    "id": "pony-express-days",
+    "category": "History",
+    "prompt": "About how many days did the Pony Express take to carry mail from Missouri to California?",
+    "unit": "days",
+    "answer": 10,
+    "sigma": 0.25,
+    "fact": "It ran for only about 18 months before the telegraph replaced it.",
+    "source": {
+      "name": "Wikipedia – Pony Express",
+      "url": "https://en.wikipedia.org/wiki/Pony_Express"
+    }
+  },
+  {
+    "id": "lindbergh-flight-hours",
+    "category": "History",
+    "prompt": "How many hours did Charles Lindbergh's 1927 nonstop flight from New York to Paris take?",
+    "unit": "hours",
+    "answer": 33.5,
+    "sigma": 0.25,
+    "fact": "He flew alone and stayed awake for the whole trip.",
+    "source": {
+      "name": "Wikipedia – Spirit of St. Louis",
+      "url": "https://en.wikipedia.org/wiki/Spirit_of_St._Louis"
+    }
+  },
+  {
+    "id": "wright-first-flight",
+    "category": "History",
+    "prompt": "How far did the Wright brothers' first powered flight travel in 1903?",
+    "unit": "feet",
+    "answer": 120,
+    "sigma": 0.3,
+    "fact": "It lasted 12 seconds. That's shorter than the wingspan of a Boeing 747.",
+    "source": {
+      "name": "Wikipedia – Wright Flyer",
+      "url": "https://en.wikipedia.org/wiki/Wright_Flyer"
+    }
+  },
+  {
+    "id": "shakespeare-plays",
+    "category": "History",
+    "prompt": "About how many plays did Shakespeare write?",
+    "unit": "plays",
+    "answer": 39,
+    "sigma": 0.2,
+    "fact": "The exact count depends on which co-written plays you include.",
+    "source": {
+      "name": "Wikipedia – Shakespeare's plays",
+      "url": "https://en.wikipedia.org/wiki/Shakespeare%27s_plays"
+    }
+  },
+  {
+    "id": "gettysburg-words",
+    "category": "History",
+    "prompt": "How many words long is Lincoln's Gettysburg Address?",
+    "unit": "words",
+    "answer": 272,
+    "sigma": 0.25,
+    "fact": "Counting the Bliss copy, the version usually quoted. It took about two minutes to deliver.",
+    "source": {
+      "name": "Wikipedia – Gettysburg Address",
+      "url": "https://en.wikipedia.org/wiki/Gettysburg_Address"
+    }
+  },
+  {
+    "id": "hadrians-wall",
+    "category": "History",
+    "prompt": "How long was Hadrian's Wall across northern England?",
+    "unit": "kilometers",
+    "answer": 117,
+    "sigma": 0.25,
+    "fact": "About 73 Roman miles, from coast to coast.",
+    "source": {
+      "name": "Wikipedia – Hadrian's Wall",
+      "url": "https://en.wikipedia.org/wiki/Hadrian%27s_Wall"
+    }
+  },
+  {
+    "id": "googol-digits",
+    "category": "Math",
+    "prompt": "How many digits does a googol (10¹⁰⁰) have when written out?",
+    "unit": "digits",
+    "answer": 101,
+    "sigma": 0.2,
+    "fact": "A 1 followed by 100 zeros. Google's name is a misspelling of it.",
+    "source": {
+      "name": "Wikipedia – Googol",
+      "url": "https://en.wikipedia.org/wiki/Googol"
+    }
+  },
+  {
+    "id": "sudoku-grids",
+    "category": "Math",
+    "prompt": "How many valid completed 9×9 Sudoku grids are there?",
+    "unit": "grids",
+    "answer": 6.67e+21,
+    "sigma": 0.6,
+    "fact": "Counted by computer in 2005. Many are the same grid relabeled or rotated.",
+    "source": {
+      "name": "Wikipedia – Mathematics of Sudoku",
+      "url": "https://en.wikipedia.org/wiki/Mathematics_of_Sudoku"
+    }
+  },
+  {
+    "id": "handshakes-30",
+    "category": "Math",
+    "prompt": "If 30 people each shake hands once with everyone else, how many handshakes is that?",
+    "unit": "handshakes",
+    "answer": 435,
+    "sigma": 0.25,
+    "fact": "30 × 29 ÷ 2. Same as the number of seats in the U.S. House.",
+    "source": {
+      "name": "Wikipedia – Combination",
+      "url": "https://en.wikipedia.org/wiki/Combination"
+    }
+  },
+  {
+    "id": "birthday-problem",
+    "category": "Math",
+    "prompt": "How many people do you need in a room for a better than 50% chance that two share a birthday?",
+    "unit": "people",
+    "answer": 23,
+    "sigma": 0.2,
+    "fact": "With 70 people the chance is over 99.9%.",
+    "source": {
+      "name": "Wikipedia – Birthday problem",
+      "url": "https://en.wikipedia.org/wiki/Birthday_problem"
+    }
+  },
+  {
+    "id": "powerball-odds",
+    "category": "Math",
+    "prompt": "How many possible Powerball number combinations are there? (One ticket's odds of winning the jackpot.)",
+    "unit": "combinations",
+    "answer": 292201338,
+    "sigma": 0.3,
+    "fact": "Buying every combination at $2 each would cost over $580 million.",
+    "source": {
+      "name": "Wikipedia – Powerball",
+      "url": "https://en.wikipedia.org/wiki/Powerball"
+    }
+  },
+  {
+    "id": "paper-folds-moon",
+    "category": "Math",
+    "prompt": "How many times would you have to fold a 0.1 mm sheet of paper in half for it to reach the Moon?",
+    "unit": "folds",
+    "answer": 42,
+    "sigma": 0.2,
+    "fact": "Each fold doubles the thickness: 0.1 mm × 2⁴² is about 440,000 km.",
+    "source": {
+      "name": "Wikipedia – Exponential growth",
+      "url": "https://en.wikipedia.org/wiki/Exponential_growth"
+    }
+  },
+  {
+    "id": "hundred-factorial-digits",
+    "category": "Math",
+    "prompt": "How many digits does 100! (100 factorial) have?",
+    "unit": "digits",
+    "answer": 158,
+    "sigma": 0.25,
+    "fact": "It ends in 24 zeros.",
+    "source": {
+      "name": "Wikipedia – Factorial",
+      "url": "https://en.wikipedia.org/wiki/Factorial"
+    }
+  },
+  {
+    "id": "tic-tac-toe-games",
+    "category": "Math",
+    "prompt": "How many different possible games of tic-tac-toe are there?",
+    "unit": "games",
+    "answer": 255168,
+    "sigma": 0.4,
+    "fact": "Played perfectly by both sides, every game is a draw.",
+    "source": {
+      "name": "Wikipedia – Tic-tac-toe",
+      "url": "https://en.wikipedia.org/wiki/Tic-tac-toe"
+    }
+  },
+  {
+    "id": "chess-two-moves",
+    "category": "Math",
+    "prompt": "How many different chess games are possible after each player has made two moves?",
+    "unit": "games",
+    "answer": 197281,
+    "sigma": 0.4,
+    "fact": "After just one move each there are 400.",
+    "source": {
+      "name": "Wikipedia – Shannon number",
+      "url": "https://en.wikipedia.org/wiki/Shannon_number"
+    }
+  },
+  {
+    "id": "poker-hands",
+    "category": "Math",
+    "prompt": "How many different 5-card hands can be dealt from a standard 52-card deck?",
+    "unit": "hands",
+    "answer": 2598960,
+    "sigma": 0.3,
+    "fact": "Only 4 of them are royal flushes.",
+    "source": {
+      "name": "Wikipedia – Poker probability",
+      "url": "https://en.wikipedia.org/wiki/Poker_probability"
+    }
+  },
+  {
+    "id": "carbon-12-atoms",
+    "category": "Science",
+    "prompt": "How many atoms are in 12 grams of carbon-12?",
+    "unit": "atoms",
+    "answer": 6.022e+23,
+    "sigma": 0.5,
+    "fact": "This is the Avogadro constant, the number of particles in one mole.",
+    "source": {
+      "name": "NIST – Avogadro constant",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?na"
+    }
+  },
+  {
+    "id": "everest-boiling-point",
+    "category": "Science",
+    "prompt": "At what temperature does water boil on the summit of Mount Everest?",
+    "unit": "°C",
+    "answer": 70,
+    "sigma": 0.2,
+    "fact": "Sources give 68 to 72 °C. Air pressure at the summit is about a third of sea level's.",
+    "source": {
+      "name": "Wikipedia – High-altitude cooking",
+      "url": "https://en.wikipedia.org/wiki/High-altitude_cooking"
+    }
+  },
+  {
+    "id": "periodic-table-elements",
+    "category": "Science",
+    "prompt": "How many elements are on the periodic table?",
+    "unit": "elements",
+    "answer": 118,
+    "sigma": 0.2,
+    "fact": "The last four were named in 2016.",
+    "source": {
+      "name": "Wikipedia – Periodic table",
+      "url": "https://en.wikipedia.org/wiki/Periodic_table"
+    }
+  },
+  {
+    "id": "gold-density",
+    "category": "Science",
+    "prompt": "How many grams does one cubic centimeter of gold weigh?",
+    "unit": "grams",
+    "answer": 19.3,
+    "sigma": 0.25,
+    "fact": "A standard gold bar of about 12.4 kg is smaller than a paperback book.",
+    "source": {
+      "name": "Wikipedia – Gold",
+      "url": "https://en.wikipedia.org/wiki/Gold"
+    }
+  },
+  {
+    "id": "proton-electron-mass",
+    "category": "Science",
+    "prompt": "How many times heavier is a proton than an electron?",
+    "unit": "times",
+    "answer": 1836,
+    "sigma": 0.3,
+    "fact": "So almost all of an atom's mass is in its nucleus.",
+    "source": {
+      "name": "NIST – Proton–electron mass ratio",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mpsme"
+    }
+  },
+  {
+    "id": "tungsten-melting-point",
+    "category": "Science",
+    "prompt": "What is the melting point of tungsten, the metal with the highest melting point?",
+    "unit": "°C",
+    "answer": 3422,
+    "sigma": 0.25,
+    "fact": "That's why it was used for light bulb filaments.",
+    "source": {
+      "name": "Wikipedia – Tungsten",
+      "url": "https://en.wikipedia.org/wiki/Tungsten"
+    }
+  },
+  {
+    "id": "carbon-14-half-life",
+    "category": "Science",
+    "prompt": "What is the half-life of carbon-14, used in radiocarbon dating?",
+    "unit": "years",
+    "answer": 5730,
+    "sigma": 0.3,
+    "fact": "Radiocarbon dating works back to about 50,000 years.",
+    "source": {
+      "name": "Wikipedia – Carbon-14",
+      "url": "https://en.wikipedia.org/wiki/Carbon-14"
+    }
+  },
+  {
+    "id": "uranium-238-half-life",
+    "category": "Science",
+    "prompt": "What is the half-life of uranium-238?",
+    "unit": "years",
+    "answer": 4468000000.0,
+    "sigma": 0.3,
+    "fact": "About the age of the Earth, so about half the uranium-238 the planet formed with is still here.",
+    "source": {
+      "name": "Wikipedia – Uranium-238",
+      "url": "https://en.wikipedia.org/wiki/Uranium-238"
+    }
+  },
+  {
+    "id": "lhc-circumference",
+    "category": "Science",
+    "prompt": "How long is the ring of the Large Hadron Collider?",
+    "unit": "kilometers",
+    "answer": 27,
+    "sigma": 0.25,
+    "fact": "It sits about 100 m underground, beneath the border between France and Switzerland.",
+    "source": {
+      "name": "CERN – The Large Hadron Collider",
+      "url": "https://home.cern/science/accelerators/large-hadron-collider"
+    }
+  },
+  {
+    "id": "earth-magnetic-field",
+    "category": "Science",
+    "prompt": "How strong is Earth's magnetic field at the surface?",
+    "unit": "microtesla",
+    "answer": 50,
+    "sigma": 0.3,
+    "fact": "Between about 25 and 65 microtesla. A fridge magnet is roughly 100 times stronger.",
+    "source": {
+      "name": "Wikipedia – Earth's magnetic field",
+      "url": "https://en.wikipedia.org/wiki/Earth%27s_magnetic_field"
+    }
   }
 ]
