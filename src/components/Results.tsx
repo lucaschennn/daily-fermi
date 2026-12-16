@@ -38,8 +38,8 @@ async function fetchDistribution(record: GameRecord): Promise<{ counts: ScoreCou
 }
 
 export function shareText(record: GameRecord, origin: string): string {
-  const marks = record.results.map((r) => verdict(r.points).emoji).join("");
-  return `Daily Fermi #${record.puzzleNumber}: ${record.total}/300\n${marks}\n${origin}`;
+  const points = record.results.map((r) => r.points).join(", ");
+  return `Daily Fermi #${record.puzzleNumber}: ${record.total}/300 (${points})\n${origin}`;
 }
 
 export function Results({
@@ -103,7 +103,7 @@ export function Results({
     <div className="stack" style={{ ["--gap" as string]: "1.5rem" }}>
       <section className="card score-hero rise" aria-labelledby="results-heading">
         <p className="eyebrow" style={{ justifyContent: "center" }}>
-          Puzzle #{record.puzzleNumber} · {formatDateKey(record.date)}
+          Puzzle #{record.puzzleNumber}, {formatDateKey(record.date)}
         </p>
         <h2 id="results-heading" ref={headingRef} tabIndex={-1} style={{ outline: "none", marginTop: "0.5rem" }}>
           <span className="sr-only">
@@ -156,8 +156,9 @@ export function Results({
                 <div>
                   <p className="q">{r.prompt}</p>
                   <p className="muted">
-                    You: <strong className="tabular">{formatFriendly(r.guess)}</strong> · Answer:{" "}
-                    <strong className="tabular">{formatFriendly(r.answer)}</strong> {r.unit}
+                    Your guess: <strong className="tabular">{formatFriendly(r.guess)}</strong>
+                    <br />
+                    Answer: <strong className="tabular">{formatFriendly(r.answer)}</strong> {r.unit}
                   </p>
                 </div>
                 <p className={`pts tone-${v.tone}`} aria-label={`${r.points} points, ${v.label}`}>
@@ -203,8 +204,8 @@ function Distribution({ summary, myScore }: { summary: DistributionSummary; mySc
       </p>
       {summary.average !== null && (
         <p className="muted">
-          {summary.players.toLocaleString("en-US")} {summary.players === 1 ? "player" : "players"} · average score{" "}
-          {Math.round(summary.average)}
+          Average score {Math.round(summary.average)} from {summary.players.toLocaleString("en-US")}{" "}
+          {summary.players === 1 ? "player" : "players"}
         </p>
       )}
       <figure style={{ margin: 0 }}>

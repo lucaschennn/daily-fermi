@@ -167,7 +167,7 @@ function Intro({
     <div className="stack" style={{ ["--gap" as string]: "1.5rem" }}>
       <section className="hero rise" aria-labelledby="hero-title">
         <p className="date-badge">
-          Puzzle #{number} · {formatDateKey(date)}
+          Puzzle #{number}, {formatDateKey(date)}
         </p>
         <h1 id="hero-title" className="display-xl" style={{ marginTop: "1rem" }}>
           Estimate <span>anything.</span>

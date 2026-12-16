@@ -615,6 +615,19 @@ main {
 .points-badge .big {
   font-size: 2rem;
 }
+.points-badge .points-label {
+  margin-left: 0.35rem;
+}
+.qa {
+  display: grid;
+  gap: 0.6rem;
+  padding: 0.25rem 0 0.25rem 1rem;
+  border-left: 4px solid var(--primary);
+}
+.qa-question {
+  margin: 0;
+  font-weight: 700;
+}
 .tone-great {
   background: var(--tone-great);
 }
@@ -1044,12 +1057,6 @@ main {
 }
 
 /* ----- Footer --------------------------------------------------------- */
-.site-footer {
-  padding: 1.25rem 0 2rem;
-  font-size: 0.9rem;
-  color: var(--ink-soft);
-  text-align: center;
-}
 
 /* ----- Loading skeleton ------------------------------------------------- */
 .skeleton {

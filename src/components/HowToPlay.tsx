@@ -80,8 +80,8 @@ export const HowToPlay = forwardRef<HTMLDialogElement>(function HowToPlay(_, ref
           points.
         </p>
         <p className="muted">
-          No account needed. Your history is stored in this browser. Your guesses are sent anonymously to build the
-          daily score chart.
+          There&apos;s no sign-up. Your past games are saved in this browser, and your score is added to the day&apos;s
+          chart without your name.
         </p>
         <button type="button" className="btn btn-block" onClick={close}>
           Close

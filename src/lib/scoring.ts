@@ -30,10 +30,10 @@ export function missFactor(guess: number, answer: number): { factor: number; dir
 
 export type Tone = "great" | "good" | "ok" | "poor" | "miss";
 
-export function verdict(points: number): { label: string; tone: Tone; emoji: string } {
-  if (points >= 95) return { label: "Bullseye", tone: "great", emoji: "🎯" };
-  if (points >= 70) return { label: "Close", tone: "good", emoji: "🟢" };
-  if (points >= 40) return { label: "Not bad", tone: "ok", emoji: "🟡" };
-  if (points >= 10) return { label: "Off", tone: "poor", emoji: "🟠" };
-  return { label: "Way off", tone: "miss", emoji: "🔴" };
+export function verdict(points: number): { label: string; tone: Tone } {
+  if (points >= 95) return { label: "Bullseye", tone: "great" };
+  if (points >= 70) return { label: "Close", tone: "good" };
+  if (points >= 40) return { label: "Not bad", tone: "ok" };
+  if (points >= 10) return { label: "Off", tone: "poor" };
+  return { label: "Way off", tone: "miss" };
 }

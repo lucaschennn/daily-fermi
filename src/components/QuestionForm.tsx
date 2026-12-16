@@ -83,7 +83,7 @@ export function QuestionForm({
             placeholder="e.g. 2,500"
             value={text}
             aria-invalid={error ? true : undefined}
-            aria-describedby={`${id}-hint ${id}-preview${error ? ` ${id}-error` : ""}`}
+            aria-describedby={`${id}-preview${error ? ` ${id}-error` : ""}`}
             onChange={(e) => {
               setText(e.target.value);
               setError(null);
@@ -133,10 +133,6 @@ export function QuestionForm({
           />
         </div>
       )}
-
-      <p id={`${id}-hint`} className="hint">
-        Also accepts <code>40k</code>, <code>2.5 million</code>, <code>3e9</code>, <code>6 x 10^23</code>.
-      </p>
 
       <output id={`${id}-preview`} className="preview" aria-live="polite" htmlFor={`${id}-estimate ${id}-scale`}>
         {full ? (

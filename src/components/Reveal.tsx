@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import type { Question } from "@/lib/questions";
-import { decadeLabel, formatFactor, formatFriendly, formatFull, superscript } from "@/lib/format";
+import { decadeLabel, formatFactor, formatFriendly, formatFull } from "@/lib/format";
 import { DEFAULT_SIGMA, missFactor, scoreGuess, verdict } from "@/lib/scoring";
 import { useCountUp } from "./hooks";
 import { Progress } from "./Progress";
@@ -47,7 +47,8 @@ export function Reveal({
         <Progress index={index} total={total} done />
       </div>
 
-      <p className="muted">{question.prompt}</p>
+      <div className="qa">
+      <p className="qa-question">{question.prompt}</p>
 
       <h2 id="reveal-heading" ref={headingRef} tabIndex={-1} style={{ outline: "none" }}>
         <span className="sr-only">
@@ -63,10 +64,11 @@ export function Reveal({
           {question.unit}
         </span>
       </h2>
+      </div>
 
       <div>
         <p className={`points-badge tone-${v.tone}`}>
-          <span className="big tabular">{points}</span> pts · {v.label}
+          <span className="big tabular">{points}</span> pts <span className="points-label">{v.label}</span>
         </p>
       </div>
 
@@ -163,9 +165,8 @@ export function LogRuler({ guess, answer, sigma, unit }: { guess: number; answer
           <i className="key key-guess" aria-hidden="true" /> Your guess
         </span>
         <span>
-          <i className="key key-band" aria-hidden="true" /> Close zone (60+ pts)
+          <i className="key key-band" aria-hidden="true" /> Zone (60+ pts)
         </span>
-        <span>Ticks are {step === 1 ? "10×" : `10${superscript(step)}×`} apart</span>
       </figcaption>
     </figure>
   );

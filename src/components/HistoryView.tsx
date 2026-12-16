@@ -4,7 +4,6 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { dateKeyFor, formatDateKey } from "@/lib/date";
 import { formatFriendly } from "@/lib/format";
-import { verdict } from "@/lib/scoring";
 import { clearHistory, computeStats, loadHistory, type GameRecord, type PlayerStats } from "@/lib/storage";
 
 export function HistoryView() {
@@ -78,9 +77,8 @@ export function HistoryView() {
                   <details className="game-item">
                     <summary>
                       <span>
-                        <strong>#{g.puzzleNumber}</strong> · {formatDateKey(g.date, "short")} ·{" "}
-                        <strong className="tabular">{g.total}</strong> / 300{" "}
-                        <span aria-hidden="true">{g.results.map((r) => verdict(r.points).emoji).join("")}</span>
+                        <strong>#{g.puzzleNumber}</strong> {formatDateKey(g.date, "short")}:{" "}
+                        <strong className="tabular">{g.total}</strong> / 300
                       </span>
                       <span className="game-meter" aria-hidden="true">
                         <span style={{ width: `${(g.total / 300) * 100}%` }} />

@@ -48,13 +48,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main id="main" tabIndex={-1}>
           <div className="container">{children}</div>
         </main>
-        <footer className="site-footer">
-          <div className="container">
-            <p>
-              New puzzle every day at midnight Eastern.
-            </p>
-          </div>
-        </footer>
       </body>
     </html>
   );
