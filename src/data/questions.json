@@ -1,0 +1,2822 @@
+[
+  {
+    "id": "moon-distance",
+    "category": "Space",
+    "prompt": "What is the average distance from Earth to the Moon?",
+    "unit": "kilometers",
+    "answer": 384400,
+    "fact": "That's about 30 Earths lined up side by side. Light makes the trip in about 1.3 seconds.",
+    "source": {
+      "name": "NASA – Moon Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
+    }
+  },
+  {
+    "id": "earth-sun-distance",
+    "category": "Space",
+    "prompt": "What is the average distance from Earth to the Sun?",
+    "unit": "kilometers",
+    "answer": 149600000,
+    "fact": "This distance is called one astronomical unit (AU), fixed by the IAU in 2012 at exactly 149,597,870,700 m.",
+    "source": {
+      "name": "NASA – Earth Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+    }
+  },
+  {
+    "id": "earths-in-sun",
+    "category": "Space",
+    "prompt": "Roughly how many Earths could fit inside the Sun by volume?",
+    "unit": "Earths",
+    "answer": 1300000,
+    "fact": "The Sun's diameter is about 109 times Earth's, and 109³ is about 1.3 million.",
+    "source": {
+      "name": "NASA Science – Sun Facts",
+      "url": "https://science.nasa.gov/sun/facts/"
+    }
+  },
+  {
+    "id": "sun-diameter",
+    "category": "Space",
+    "prompt": "What is the diameter of the Sun?",
+    "unit": "kilometers",
+    "answer": 1392000,
+    "fact": "About 109 Earths would fit across the face of the Sun.",
+    "source": {
+      "name": "NASA – Sun Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html"
+    }
+  },
+  {
+    "id": "mars-year",
+    "category": "Space",
+    "prompt": "How many Earth days long is one year on Mars?",
+    "unit": "Earth days",
+    "answer": 687,
+    "sigma": 0.3,
+    "fact": "A Martian day (a 'sol') is only about 40 minutes longer than an Earth day, but its year is nearly twice as long.",
+    "source": {
+      "name": "NASA – Mars Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html"
+    }
+  },
+  {
+    "id": "sunlight-travel-time",
+    "category": "Space",
+    "prompt": "How long does sunlight take to travel from the Sun to Earth?",
+    "unit": "seconds",
+    "answer": 499,
+    "fact": "About 8 minutes and 19 seconds. If the Sun vanished, we wouldn't know for over 8 minutes.",
+    "source": {
+      "name": "Wikipedia – Astronomical unit",
+      "url": "https://en.wikipedia.org/wiki/Astronomical_unit"
+    }
+  },
+  {
+    "id": "iss-speed",
+    "category": "Space",
+    "prompt": "How fast does the International Space Station travel in orbit?",
+    "unit": "kilometers per hour",
+    "answer": 28000,
+    "fact": "About 17,500 mph, which is fast enough to circle the Earth roughly every 90 minutes, or 16 times a day.",
+    "source": {
+      "name": "NASA – International Space Station Facts and Figures",
+      "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"
+    }
+  },
+  {
+    "id": "iss-altitude",
+    "category": "Space",
+    "prompt": "About how high above Earth's surface does the International Space Station orbit?",
+    "unit": "kilometers",
+    "answer": 400,
+    "fact": "Its altitude drifts between roughly 370 and 460 km. Thin atmospheric drag pulls it down, so it is boosted periodically.",
+    "source": {
+      "name": "NASA – International Space Station Facts and Figures",
+      "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"
+    }
+  },
+  {
+    "id": "sun-surface-temp",
+    "category": "Space",
+    "prompt": "What is the temperature of the Sun's visible surface (photosphere)?",
+    "unit": "°C",
+    "answer": 5500,
+    "fact": "Oddly, the Sun's outer atmosphere (the corona) is far hotter, reaching over 1 million °C.",
+    "source": {
+      "name": "NASA Science – Sun Facts",
+      "url": "https://science.nasa.gov/sun/facts/"
+    }
+  },
+  {
+    "id": "universe-age",
+    "category": "Space",
+    "prompt": "How old is the universe?",
+    "unit": "years",
+    "answer": 13800000000,
+    "fact": "Measured from the cosmic microwave background by missions like WMAP and Planck: about 13.8 billion years.",
+    "source": {
+      "name": "NASA – WMAP: Age of the Universe",
+      "url": "https://wmap.gsfc.nasa.gov/universe/uni_age.html"
+    }
+  },
+  {
+    "id": "earth-age",
+    "category": "Space",
+    "prompt": "How old is the Earth?",
+    "unit": "years",
+    "answer": 4540000000,
+    "fact": "Dated from meteorites and the oldest Earth and Moon rocks: about 4.54 billion years, give or take 1%.",
+    "source": {
+      "name": "USGS – Age of the Earth",
+      "url": "https://pubs.usgs.gov/gip/geotime/age.html"
+    }
+  },
+  {
+    "id": "earth-diameter",
+    "category": "Space",
+    "prompt": "What is Earth's diameter at the equator?",
+    "unit": "kilometers",
+    "answer": 12756,
+    "fact": "Earth bulges at the equator. Its pole-to-pole diameter is about 43 km shorter.",
+    "source": {
+      "name": "NASA – Earth Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+    }
+  },
+  {
+    "id": "light-year",
+    "category": "Space",
+    "prompt": "How far does light travel in one year (one light-year)?",
+    "unit": "kilometers",
+    "answer": 9460000000000,
+    "fact": "About 9.46 trillion km. The nearest star beyond the Sun, Proxima Centauri, is about 4.2 light-years away.",
+    "source": {
+      "name": "NASA Science – What is a light-year?",
+      "url": "https://science.nasa.gov/exoplanets/what-is-a-light-year/"
+    }
+  },
+  {
+    "id": "escape-velocity",
+    "category": "Space",
+    "prompt": "What is Earth's escape velocity, the speed needed to leave Earth's gravity without further thrust?",
+    "unit": "kilometers per second",
+    "answer": 11.2,
+    "sigma": 0.3,
+    "fact": "That's about 40,000 km/h. On the Moon it's only 2.4 km/s.",
+    "source": {
+      "name": "NASA – Earth Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+    }
+  },
+  {
+    "id": "moon-diameter",
+    "category": "Space",
+    "prompt": "What is the diameter of the Moon?",
+    "unit": "kilometers",
+    "answer": 3475,
+    "fact": "A bit more than a quarter of Earth's diameter, and roughly the width of Australia.",
+    "source": {
+      "name": "NASA – Moon Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
+    }
+  },
+  {
+    "id": "jupiter-diameter",
+    "category": "Space",
+    "prompt": "What is Jupiter's diameter at its equator?",
+    "unit": "kilometers",
+    "answer": 142984,
+    "fact": "About 11 Earths would fit across Jupiter.",
+    "source": {
+      "name": "NASA – Jupiter Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html"
+    }
+  },
+  {
+    "id": "pluto-distance",
+    "category": "Space",
+    "prompt": "What is Pluto's average distance from the Sun?",
+    "unit": "kilometers",
+    "answer": 5906000000,
+    "fact": "About 39.5 times the Earth–Sun distance. Sunlight takes about 5.5 hours to reach it.",
+    "source": {
+      "name": "NASA – Pluto Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/plutofact.html"
+    }
+  },
+  {
+    "id": "apollo11-transit",
+    "category": "Space",
+    "prompt": "How long did Apollo 11 take to travel from launch to entering lunar orbit?",
+    "unit": "hours",
+    "answer": 76,
+    "fact": "Launched July 16, 1969, Apollo 11 entered lunar orbit about 76 hours later, on July 19.",
+    "source": {
+      "name": "NASA – Apollo 11 Mission Overview",
+      "url": "https://www.nasa.gov/mission/apollo-11/"
+    }
+  },
+  {
+    "id": "moonwalkers",
+    "category": "Space",
+    "prompt": "How many people have walked on the Moon?",
+    "unit": "people",
+    "answer": 12,
+    "sigma": 0.25,
+    "fact": "Twelve astronauts on six Apollo missions between 1969 and 1972.",
+    "source": {
+      "name": "NASA – Apollo Program",
+      "url": "https://www.nasa.gov/the-apollo-program/"
+    }
+  },
+  {
+    "id": "sun-luminosity",
+    "category": "Space",
+    "prompt": "What is the Sun's total power output (luminosity)?",
+    "unit": "watts",
+    "answer": 3.828e+26,
+    "sigma": 0.5,
+    "fact": "3.8 × 10²⁶ watts. Earth intercepts less than one billionth of it.",
+    "source": {
+      "name": "NASA – Sun Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html"
+    }
+  },
+  {
+    "id": "earth-mass",
+    "category": "Space",
+    "prompt": "What is the mass of the Earth?",
+    "unit": "kilograms",
+    "answer": 5.972e+24,
+    "sigma": 0.5,
+    "fact": "About 6 × 10²⁴ kg, or 6 trillion trillion kg.",
+    "source": {
+      "name": "NASA – Earth Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+    }
+  },
+  {
+    "id": "everest-height",
+    "category": "Earth",
+    "prompt": "How tall is Mount Everest above sea level?",
+    "unit": "meters",
+    "answer": 8849,
+    "sigma": 0.3,
+    "fact": "8,848.86 m, measured jointly by Nepal and China in 2020.",
+    "source": {
+      "name": "Britannica – Mount Everest",
+      "url": "https://www.britannica.com/place/Mount-Everest"
+    }
+  },
+  {
+    "id": "challenger-deep",
+    "category": "Earth",
+    "prompt": "How deep is the Challenger Deep, the deepest known point in the ocean?",
+    "unit": "meters",
+    "answer": 10935,
+    "fact": "Nearly 11 km down. Put Everest there and its peak would still sit about 2 km underwater.",
+    "source": {
+      "name": "NOAA Ocean Exploration – How deep is the ocean?",
+      "url": "https://oceanexplorer.noaa.gov/facts/ocean-depth.html"
+    }
+  },
+  {
+    "id": "ocean-average-depth",
+    "category": "Earth",
+    "prompt": "What is the average depth of the ocean?",
+    "unit": "meters",
+    "answer": 3682,
+    "fact": "About 3.7 km. Most of the seafloor is a vast abyssal plain.",
+    "source": {
+      "name": "NOAA Ocean Exploration – How deep is the ocean?",
+      "url": "https://oceanexplorer.noaa.gov/facts/ocean-depth.html"
+    }
+  },
+  {
+    "id": "nile-length",
+    "category": "Earth",
+    "prompt": "How long is the Nile River?",
+    "unit": "kilometers",
+    "answer": 6650,
+    "fact": "It is usually counted as the world's longest river, though some measurements put the Amazon ahead.",
+    "source": {
+      "name": "Britannica – Nile River",
+      "url": "https://www.britannica.com/place/Nile-River"
+    }
+  },
+  {
+    "id": "earth-water-percent",
+    "category": "Earth",
+    "prompt": "What percentage of Earth's surface is covered by water?",
+    "unit": "%",
+    "answer": 71,
+    "sigma": 0.25,
+    "fact": "About 71%. Yet nearly all of it, about 96.5%, is salty ocean.",
+    "source": {
+      "name": "USGS – How Much Water is There on Earth?",
+      "url": "https://www.usgs.gov/special-topics/water-science-school/science/how-much-water-there-earth"
+    }
+  },
+  {
+    "id": "freshwater-percent",
+    "category": "Earth",
+    "prompt": "What percentage of all water on Earth is fresh water?",
+    "unit": "%",
+    "answer": 2.5,
+    "fact": "Only about 2.5% is fresh, and most of that is locked in ice caps, glaciers and groundwater.",
+    "source": {
+      "name": "USGS – Where is Earth's Water?",
+      "url": "https://www.usgs.gov/special-topics/water-science-school/science/where-earths-water"
+    }
+  },
+  {
+    "id": "ocean-volume",
+    "category": "Earth",
+    "prompt": "What is the total volume of water in Earth's oceans?",
+    "unit": "cubic kilometers",
+    "answer": 1335000000,
+    "fact": "About 1.3 billion km³. Spread evenly, it would cover a smooth Earth to a depth of about 2.6 km.",
+    "source": {
+      "name": "NOAA – How much water is in the ocean?",
+      "url": "https://oceanservice.noaa.gov/facts/oceanwater.html"
+    }
+  },
+  {
+    "id": "russia-area",
+    "category": "Earth",
+    "prompt": "What is the total area of Russia, the largest country?",
+    "unit": "square kilometers",
+    "answer": 17098242,
+    "fact": "About 17.1 million km², roughly 11% of Earth's land area, spanning 11 time zones.",
+    "source": {
+      "name": "CIA World Factbook – Russia",
+      "url": "https://www.cia.gov/the-world-factbook/countries/russia/"
+    }
+  },
+  {
+    "id": "russia-time-zones",
+    "category": "Earth",
+    "prompt": "How many time zones does Russia span?",
+    "unit": "time zones",
+    "answer": 11,
+    "sigma": 0.25,
+    "fact": "Eleven, from Kaliningrad (UTC+2) to Kamchatka (UTC+12).",
+    "source": {
+      "name": "Britannica – Russia",
+      "url": "https://www.britannica.com/place/Russia"
+    }
+  },
+  {
+    "id": "sahara-area",
+    "category": "Earth",
+    "prompt": "What is the area of the Sahara Desert?",
+    "unit": "square kilometers",
+    "answer": 9200000,
+    "fact": "About 9.2 million km², close to the size of the United States or China.",
+    "source": {
+      "name": "Britannica – Sahara",
+      "url": "https://www.britannica.com/place/Sahara-desert-Africa"
+    }
+  },
+  {
+    "id": "baikal-depth",
+    "category": "Earth",
+    "prompt": "What is the maximum depth of Lake Baikal, the world's deepest lake?",
+    "unit": "meters",
+    "answer": 1642,
+    "fact": "Baikal holds about 20% of the world's unfrozen surface fresh water.",
+    "source": {
+      "name": "UNESCO World Heritage – Lake Baikal",
+      "url": "https://whc.unesco.org/en/list/754/"
+    }
+  },
+  {
+    "id": "angel-falls",
+    "category": "Earth",
+    "prompt": "How tall is Angel Falls in Venezuela, the world's highest uninterrupted waterfall?",
+    "unit": "meters",
+    "answer": 979,
+    "fact": "Its longest single drop is 807 m. Water can turn to mist before reaching the bottom.",
+    "source": {
+      "name": "Britannica – Angel Falls",
+      "url": "https://www.britannica.com/place/Angel-Falls"
+    }
+  },
+  {
+    "id": "lightning-per-second",
+    "category": "Earth",
+    "prompt": "About how many lightning flashes happen on Earth every second?",
+    "unit": "flashes per second",
+    "answer": 44,
+    "fact": "Satellites count about 44 flashes per second, or roughly 1.4 billion a year.",
+    "source": {
+      "name": "NOAA NSSL – Lightning Basics",
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/lightning/"
+    }
+  },
+  {
+    "id": "earthquakes-per-year",
+    "category": "Earth",
+    "prompt": "About how many detectable earthquakes happen worldwide each year?",
+    "unit": "earthquakes",
+    "answer": 500000,
+    "sigma": 0.5,
+    "fact": "Around 500,000 can be detected, about 100,000 can be felt, and about 100 cause damage.",
+    "source": {
+      "name": "USGS – Earthquake Facts & Statistics",
+      "url": "https://www.usgs.gov/programs/earthquake-hazards/lists-maps-and-statistics"
+    }
+  },
+  {
+    "id": "trees-on-earth",
+    "category": "Earth",
+    "prompt": "About how many trees are there on Earth?",
+    "unit": "trees",
+    "answer": 3040000000000,
+    "sigma": 0.5,
+    "fact": "About 3 trillion, or roughly 400 per person, based on a 2015 global satellite and ground survey.",
+    "source": {
+      "name": "Crowther et al., Nature (2015)",
+      "url": "https://www.nature.com/articles/nature14967"
+    }
+  },
+  {
+    "id": "atmosphere-mass",
+    "category": "Earth",
+    "prompt": "What is the total mass of Earth's atmosphere?",
+    "unit": "kilograms",
+    "answer": 5150000000000000000,
+    "sigma": 0.5,
+    "fact": "About 5 × 10¹⁸ kg. That's about a millionth of Earth's mass.",
+    "source": {
+      "name": "Trenberth & Smith, Journal of Climate (2005)",
+      "url": "https://journals.ametsoc.org/view/journals/clim/18/6/jcli-3299.1.xml"
+    }
+  },
+  {
+    "id": "death-valley-record",
+    "category": "Earth",
+    "prompt": "What is the highest air temperature ever officially recorded on Earth (Death Valley, 1913)?",
+    "unit": "°F",
+    "answer": 134,
+    "sigma": 0.2,
+    "fact": "134 °F (56.7 °C) at Furnace Creek on July 10, 1913, as recognized by the World Meteorological Organization.",
+    "source": {
+      "name": "WMO – World Weather & Climate Extremes Archive",
+      "url": "https://wmo.asu.edu/content/world-highest-temperature"
+    }
+  },
+  {
+    "id": "sweden-islands",
+    "category": "Earth",
+    "prompt": "How many islands does Sweden have?",
+    "unit": "islands",
+    "answer": 267570,
+    "sigma": 0.5,
+    "fact": "Statistics Sweden counted 267,570 islands, more than any other country on record. Only about 1,000 are inhabited.",
+    "source": {
+      "name": "Wikipedia – List of islands of Sweden",
+      "url": "https://en.wikipedia.org/wiki/List_of_islands_of_Sweden"
+    }
+  },
+  {
+    "id": "lightning-temperature",
+    "category": "Earth",
+    "prompt": "How hot can a lightning bolt heat the surrounding air?",
+    "unit": "°F",
+    "answer": 50000,
+    "fact": "About 50,000 °F, roughly five times hotter than the surface of the Sun.",
+    "source": {
+      "name": "NOAA National Weather Service – Lightning Science",
+      "url": "https://www.weather.gov/safety/lightning-science-overview"
+    }
+  },
+  {
+    "id": "lightning-voltage",
+    "category": "Earth",
+    "prompt": "A typical lightning flash carries up to how many volts?",
+    "unit": "volts",
+    "answer": 300000000,
+    "sigma": 0.5,
+    "fact": "Up to about 300 million volts and around 30,000 amps.",
+    "source": {
+      "name": "NOAA National Weather Service – Lightning Science",
+      "url": "https://www.weather.gov/safety/lightning-science-overview"
+    }
+  },
+  {
+    "id": "world-population",
+    "category": "Society",
+    "prompt": "What was the world's population in mid-2024?",
+    "unit": "people",
+    "answer": 8160000000,
+    "sigma": 0.3,
+    "fact": "About 8.2 billion. The UN projects a peak of about 10.3 billion in the 2080s.",
+    "source": {
+      "name": "UN World Population Prospects 2024",
+      "url": "https://population.un.org/wpp/"
+    }
+  },
+  {
+    "id": "us-population",
+    "category": "Society",
+    "prompt": "What was the population of the United States in 2024?",
+    "unit": "people",
+    "answer": 340100000,
+    "sigma": 0.3,
+    "fact": "About 340 million, according to Census Bureau estimates for July 1, 2024.",
+    "source": {
+      "name": "U.S. Census Bureau – Population Estimates",
+      "url": "https://www.census.gov/programs-surveys/popest.html"
+    }
+  },
+  {
+    "id": "canada-population",
+    "category": "Society",
+    "prompt": "What is the population of Canada?",
+    "unit": "people",
+    "answer": 41500000,
+    "sigma": 0.3,
+    "fact": "About 41.5 million in 2025, roughly one-eighth of the U.S. population on a slightly larger land area.",
+    "source": {
+      "name": "Statistics Canada – Population clock",
+      "url": "https://www150.statcan.gc.ca/n1/pub/71-607-x/71-607-x2018005-eng.htm"
+    }
+  },
+  {
+    "id": "australia-population",
+    "category": "Society",
+    "prompt": "What is the population of Australia?",
+    "unit": "people",
+    "answer": 27200000,
+    "sigma": 0.3,
+    "fact": "About 27 million people, most of whom live within 50 km of the coast.",
+    "source": {
+      "name": "Australian Bureau of Statistics – Population",
+      "url": "https://www.abs.gov.au/statistics/people/population"
+    }
+  },
+  {
+    "id": "iceland-population",
+    "category": "Society",
+    "prompt": "What is the population of Iceland?",
+    "unit": "people",
+    "answer": 390000,
+    "fact": "About 390,000, smaller than many single cities. Around two-thirds live in the capital region.",
+    "source": {
+      "name": "Statistics Iceland",
+      "url": "https://www.statice.is/statistics/population/inhabitants/"
+    }
+  },
+  {
+    "id": "tokyo-population",
+    "category": "Society",
+    "prompt": "What is the population of Tokyo Metropolis (the prefecture, not the wider metro area)?",
+    "unit": "people",
+    "answer": 14000000,
+    "sigma": 0.3,
+    "fact": "About 14 million. The Greater Tokyo Area is home to over 35 million.",
+    "source": {
+      "name": "Tokyo Metropolitan Government – Population",
+      "url": "https://www.metro.tokyo.lg.jp/english/about/history/history03.html"
+    }
+  },
+  {
+    "id": "un-members",
+    "category": "Society",
+    "prompt": "How many member states does the United Nations have?",
+    "unit": "countries",
+    "answer": 193,
+    "sigma": 0.25,
+    "fact": "193. South Sudan was the most recent to join, in 2011.",
+    "source": {
+      "name": "United Nations – Member States",
+      "url": "https://www.un.org/en/about-us/member-states"
+    }
+  },
+  {
+    "id": "us-gdp-2024",
+    "category": "Society",
+    "prompt": "What was the U.S. gross domestic product (GDP) in 2024?",
+    "unit": "US dollars",
+    "answer": 29180000000000,
+    "sigma": 0.3,
+    "fact": "About $29.2 trillion in current dollars, roughly a quarter of the world economy.",
+    "source": {
+      "name": "U.S. Bureau of Economic Analysis – GDP",
+      "url": "https://www.bea.gov/data/gdp/gross-domestic-product"
+    }
+  },
+  {
+    "id": "mcdonalds-restaurants",
+    "category": "Society",
+    "prompt": "How many McDonald's restaurants are there worldwide?",
+    "unit": "restaurants",
+    "answer": 43000,
+    "fact": "About 43,000 restaurants in over 100 countries as of the end of 2024.",
+    "source": {
+      "name": "McDonald's Corporation – Investor Relations",
+      "url": "https://corporate.mcdonalds.com/corpmcd/investors.html"
+    }
+  },
+  {
+    "id": "starbucks-stores",
+    "category": "Society",
+    "prompt": "How many Starbucks stores are there worldwide?",
+    "unit": "stores",
+    "answer": 40000,
+    "fact": "About 40,000 stores, with the U.S. and China making up about 60% of them.",
+    "source": {
+      "name": "Starbucks – Company Information",
+      "url": "https://about.starbucks.com/"
+    }
+  },
+  {
+    "id": "atl-passengers",
+    "category": "Society",
+    "prompt": "How many passengers passed through Atlanta's Hartsfield-Jackson airport, the world's busiest, in 2024?",
+    "unit": "passengers",
+    "answer": 108000000,
+    "fact": "About 108 million, or nearly 300,000 a day.",
+    "source": {
+      "name": "Wikipedia – Hartsfield–Jackson Atlanta International Airport",
+      "url": "https://en.wikipedia.org/wiki/Hartsfield%E2%80%93Jackson_Atlanta_International_Airport"
+    }
+  },
+  {
+    "id": "vehicles-produced",
+    "category": "Society",
+    "prompt": "About how many motor vehicles (cars, trucks and buses) are produced worldwide each year?",
+    "unit": "vehicles",
+    "answer": 92000000,
+    "sigma": 0.3,
+    "fact": "Roughly 90 million a year. China builds about a third of them.",
+    "source": {
+      "name": "OICA – Production Statistics",
+      "url": "https://www.oica.net/production-statistics/"
+    }
+  },
+  {
+    "id": "languages-spoken",
+    "category": "Society",
+    "prompt": "About how many living languages are spoken in the world today?",
+    "unit": "languages",
+    "answer": 7150,
+    "fact": "About 7,150. Roughly 40% are endangered, often with fewer than 1,000 speakers.",
+    "source": {
+      "name": "Ethnologue – How many languages are there in the world?",
+      "url": "https://www.ethnologue.com/insights/how-many-languages/"
+    }
+  },
+  {
+    "id": "us-national-parks",
+    "category": "Society",
+    "prompt": "How many national parks are in the U.S. National Park System?",
+    "unit": "national parks",
+    "answer": 63,
+    "sigma": 0.25,
+    "fact": "63 sites have the 'National Park' title, among more than 430 units the National Park Service manages.",
+    "source": {
+      "name": "National Park Service – Frequently Asked Questions",
+      "url": "https://www.nps.gov/aboutus/faqs.htm"
+    }
+  },
+  {
+    "id": "us-public-roads",
+    "category": "Society",
+    "prompt": "How many miles of public roads are there in the United States?",
+    "unit": "miles",
+    "answer": 4190000,
+    "fact": "About 4.2 million miles, enough to reach the Moon and back more than 8 times.",
+    "source": {
+      "name": "FHWA – Highway Statistics",
+      "url": "https://www.fhwa.dot.gov/policyinformation/statistics.cfm"
+    }
+  },
+  {
+    "id": "births-per-year",
+    "category": "Society",
+    "prompt": "About how many babies are born worldwide each year?",
+    "unit": "births",
+    "answer": 132000000,
+    "sigma": 0.3,
+    "fact": "About 132 million, or roughly 4 every second.",
+    "source": {
+      "name": "UN World Population Prospects 2024",
+      "url": "https://population.un.org/wpp/"
+    }
+  },
+  {
+    "id": "us-currency-circulation",
+    "category": "Society",
+    "prompt": "What is the total value of U.S. paper currency in circulation?",
+    "unit": "US dollars",
+    "answer": 2300000000000,
+    "fact": "About $2.3 trillion, and most of it is in $100 bills, many of them held overseas.",
+    "source": {
+      "name": "Federal Reserve – Currency in Circulation",
+      "url": "https://www.federalreserve.gov/paymentsystems/coin_currcircvalue.htm"
+    }
+  },
+  {
+    "id": "dollar-bill-lifespan",
+    "category": "Everyday",
+    "prompt": "How long does a U.S. $1 bill last in circulation, on average?",
+    "unit": "years",
+    "answer": 6.6,
+    "fact": "About 6.6 years. A $100 bill, which changes hands far less, lasts about 23 years.",
+    "source": {
+      "name": "Federal Reserve – How long is the life span of U.S. paper money?",
+      "url": "https://www.federalreserve.gov/faqs/how-long-is-the-life-span-of-us-paper-money.htm"
+    }
+  },
+  {
+    "id": "penny-weight",
+    "category": "Everyday",
+    "prompt": "How much does a modern U.S. penny weigh?",
+    "unit": "grams",
+    "answer": 2.5,
+    "sigma": 0.3,
+    "fact": "2.5 grams. Since 1982 pennies have been 97.5% zinc with a thin copper plating.",
+    "source": {
+      "name": "U.S. Mint – Coin Specifications",
+      "url": "https://www.usmint.gov/learn/coins-and-medals/circulating-coins/coin-specifications"
+    }
+  },
+  {
+    "id": "bones-adult",
+    "category": "Human Body",
+    "prompt": "How many bones are in the adult human body?",
+    "unit": "bones",
+    "answer": 206,
+    "sigma": 0.25,
+    "fact": "206. Babies start with around 270, and many fuse together as they grow.",
+    "source": {
+      "name": "Cleveland Clinic – Bones",
+      "url": "https://my.clevelandclinic.org/health/body/25176-bones"
+    }
+  },
+  {
+    "id": "heartbeats-per-day",
+    "category": "Human Body",
+    "prompt": "About how many times does your heart beat in one day?",
+    "unit": "beats",
+    "answer": 100000,
+    "fact": "About 100,000. Roughly 70 beats a minute × 1,440 minutes a day.",
+    "source": {
+      "name": "Cleveland Clinic – Heart",
+      "url": "https://my.clevelandclinic.org/health/body/21704-heart"
+    }
+  },
+  {
+    "id": "human-cells",
+    "category": "Human Body",
+    "prompt": "About how many human cells make up the body of an average adult?",
+    "unit": "cells",
+    "answer": 30000000000000,
+    "sigma": 0.5,
+    "fact": "About 30 trillion, and about 84% of them are red blood cells. You also carry about 38 trillion bacteria.",
+    "source": {
+      "name": "Sender, Fuchs & Milo, PLOS Biology (2016)",
+      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002533"
+    }
+  },
+  {
+    "id": "blood-volume",
+    "category": "Human Body",
+    "prompt": "About how much blood is in an average adult's body?",
+    "unit": "liters",
+    "answer": 5,
+    "sigma": 0.3,
+    "fact": "About 5 liters, roughly 7–8% of body weight.",
+    "source": {
+      "name": "Wikipedia – Blood volume",
+      "url": "https://en.wikipedia.org/wiki/Blood_volume"
+    }
+  },
+  {
+    "id": "scalp-hairs",
+    "category": "Human Body",
+    "prompt": "About how many hairs are on the average person's scalp?",
+    "unit": "hairs",
+    "answer": 100000,
+    "fact": "About 100,000. Losing 50 to 100 a day is normal.",
+    "source": {
+      "name": "American Academy of Dermatology – Hair loss",
+      "url": "https://www.aad.org/public/diseases/hair-loss/insider/shedding"
+    }
+  },
+  {
+    "id": "brain-neurons",
+    "category": "Human Body",
+    "prompt": "About how many neurons are in the human brain?",
+    "unit": "neurons",
+    "answer": 86000000000,
+    "sigma": 0.4,
+    "fact": "About 86 billion, counted in 2009 by dissolving brain tissue into a countable 'soup' of nuclei.",
+    "source": {
+      "name": "Azevedo et al., J. Comparative Neurology (2009)",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/cne.21974"
+    }
+  },
+  {
+    "id": "body-water-percent",
+    "category": "Human Body",
+    "prompt": "What percentage of an adult human body is water?",
+    "unit": "%",
+    "answer": 60,
+    "sigma": 0.25,
+    "fact": "Up to about 60%. The brain and heart are about 73% water.",
+    "source": {
+      "name": "USGS – The Water in You",
+      "url": "https://www.usgs.gov/special-topics/water-science-school/science/water-you-water-and-human-body"
+    }
+  },
+  {
+    "id": "adult-teeth",
+    "category": "Human Body",
+    "prompt": "How many permanent teeth does a typical adult have, including wisdom teeth?",
+    "unit": "teeth",
+    "answer": 32,
+    "sigma": 0.2,
+    "fact": "32, compared with just 20 baby teeth.",
+    "source": {
+      "name": "Wikipedia – Human tooth",
+      "url": "https://en.wikipedia.org/wiki/Human_tooth"
+    }
+  },
+  {
+    "id": "dna-length-per-cell",
+    "category": "Human Body",
+    "prompt": "If you stretched out all the DNA in a single human cell, how long would it be?",
+    "unit": "meters",
+    "answer": 2,
+    "fact": "About 2 meters, packed into a nucleus only about 6 micrometers wide.",
+    "source": {
+      "name": "NHGRI – Deoxyribonucleic Acid (DNA) Fact Sheet",
+      "url": "https://www.genome.gov/about-genomics/fact-sheets/Deoxyribonucleic-Acid-Fact-Sheet"
+    }
+  },
+  {
+    "id": "genome-base-pairs",
+    "category": "Human Body",
+    "prompt": "About how many DNA base pairs make up the human genome?",
+    "unit": "base pairs",
+    "answer": 3100000000,
+    "sigma": 0.3,
+    "fact": "About 3.1 billion. Printed out, it would fill roughly 200 phone books of 1,000 pages each.",
+    "source": {
+      "name": "NHGRI – Human Genome Project FAQ",
+      "url": "https://www.genome.gov/human-genome-project/Completion-FAQ"
+    }
+  },
+  {
+    "id": "protein-coding-genes",
+    "category": "Human Body",
+    "prompt": "About how many protein-coding genes do humans have?",
+    "unit": "genes",
+    "answer": 20000,
+    "fact": "About 20,000, far fewer than the 100,000 scientists once predicted, and similar to a mouse.",
+    "source": {
+      "name": "NHGRI – Human Genome Project FAQ",
+      "url": "https://www.genome.gov/human-genome-project/Completion-FAQ"
+    }
+  },
+  {
+    "id": "skeletal-muscles",
+    "category": "Human Body",
+    "prompt": "About how many skeletal muscles are in the human body?",
+    "unit": "muscles",
+    "answer": 600,
+    "fact": "More than 600, depending on how you count them. They make up about 40% of body weight.",
+    "source": {
+      "name": "Cleveland Clinic – Muscles",
+      "url": "https://my.clevelandclinic.org/health/body/21887-muscle"
+    }
+  },
+  {
+    "id": "blue-whale-length",
+    "category": "Animals",
+    "prompt": "How long can a blue whale, the largest animal ever known, grow?",
+    "unit": "meters",
+    "answer": 30,
+    "sigma": 0.3,
+    "fact": "Up to about 30 meters (nearly 100 feet), and up to roughly 150–200 tonnes.",
+    "source": {
+      "name": "NOAA Fisheries – Blue Whale",
+      "url": "https://www.fisheries.noaa.gov/species/blue-whale"
+    }
+  },
+  {
+    "id": "cheetah-speed",
+    "category": "Animals",
+    "prompt": "What is the top sprinting speed of a cheetah?",
+    "unit": "miles per hour",
+    "answer": 70,
+    "sigma": 0.3,
+    "fact": "About 70 mph (110 km/h), but only in bursts of about 30 seconds.",
+    "source": {
+      "name": "Smithsonian's National Zoo – Cheetah",
+      "url": "https://nationalzoo.si.edu/animals/cheetah"
+    }
+  },
+  {
+    "id": "peregrine-dive",
+    "category": "Animals",
+    "prompt": "How fast can a peregrine falcon dive?",
+    "unit": "miles per hour",
+    "answer": 240,
+    "fact": "Over 200 mph, with recorded dives around 240 mph. That makes it the fastest animal on Earth.",
+    "source": {
+      "name": "Audubon – Peregrine Falcon",
+      "url": "https://www.audubon.org/field-guide/bird/peregrine-falcon"
+    }
+  },
+  {
+    "id": "honey-flowers",
+    "category": "Animals",
+    "prompt": "About how many flowers must honey bees visit to make one pound of honey?",
+    "unit": "flowers",
+    "answer": 2000000,
+    "sigma": 0.5,
+    "fact": "About 2 million. One bee makes only about 1/12 of a teaspoon of honey in its lifetime.",
+    "source": {
+      "name": "National Honey Board",
+      "url": "https://honey.com/"
+    }
+  },
+  {
+    "id": "bird-species",
+    "category": "Animals",
+    "prompt": "About how many bird species are recognized worldwide?",
+    "unit": "species",
+    "answer": 11000,
+    "fact": "About 11,000 species. Roughly 1 in 8 is threatened with extinction.",
+    "source": {
+      "name": "IOC World Bird List",
+      "url": "https://www.worldbirdnames.org/"
+    }
+  },
+  {
+    "id": "african-elephant-weight",
+    "category": "Animals",
+    "prompt": "How much can an adult male African savanna elephant weigh?",
+    "unit": "kilograms",
+    "answer": 6000,
+    "fact": "Up to about 6,000 kg (6 tonnes), making it the largest land animal alive.",
+    "source": {
+      "name": "Wikipedia – African bush elephant",
+      "url": "https://en.wikipedia.org/wiki/African_bush_elephant"
+    }
+  },
+  {
+    "id": "giraffe-height",
+    "category": "Animals",
+    "prompt": "How tall can a giraffe grow?",
+    "unit": "meters",
+    "answer": 5.5,
+    "sigma": 0.3,
+    "fact": "Up to about 5.5 m (18 ft). Its neck alone can be 1.8 m long, yet it has just 7 neck vertebrae, the same as you.",
+    "source": {
+      "name": "Wikipedia – Giraffe",
+      "url": "https://en.wikipedia.org/wiki/Giraffe"
+    }
+  },
+  {
+    "id": "methuselah-age",
+    "category": "Animals",
+    "prompt": "About how old is 'Methuselah', a Great Basin bristlecone pine in California and one of the oldest known living trees?",
+    "unit": "years",
+    "answer": 4850,
+    "fact": "About 4,850 years. It germinated around 2830 BCE, before the Great Pyramid was built.",
+    "source": {
+      "name": "U.S. Forest Service – Ancient Bristlecone Pine Forest",
+      "url": "https://www.fs.usda.gov/recarea/inyo/recarea/?recid=20412"
+    }
+  },
+  {
+    "id": "hyperion-height",
+    "category": "Animals",
+    "prompt": "How tall is Hyperion, a coast redwood and the world's tallest known living tree?",
+    "unit": "meters",
+    "answer": 116,
+    "sigma": 0.3,
+    "fact": "About 116 m (380 ft), taller than the Statue of Liberty including its pedestal.",
+    "source": {
+      "name": "National Park Service – Redwood National and State Parks",
+      "url": "https://www.nps.gov/redw/index.htm"
+    }
+  },
+  {
+    "id": "insect-species",
+    "category": "Animals",
+    "prompt": "About how many insect species have been described by scientists?",
+    "unit": "species",
+    "answer": 1000000,
+    "fact": "About 1 million described, with estimates of up to 5.5 million in total.",
+    "source": {
+      "name": "Smithsonian – Numbers of Insects (Species and Individuals)",
+      "url": "https://www.si.edu/spotlight/buginfo/bugnos"
+    }
+  },
+  {
+    "id": "ants-on-earth",
+    "category": "Animals",
+    "prompt": "About how many ants are alive on Earth at any given time?",
+    "unit": "ants",
+    "answer": 20000000000000000,
+    "sigma": 0.6,
+    "fact": "About 20 quadrillion (2 × 10¹⁶), or roughly 2.5 million ants per person.",
+    "source": {
+      "name": "Schultheiss et al., PNAS (2022)",
+      "url": "https://www.pnas.org/doi/10.1073/pnas.2201550119"
+    }
+  },
+  {
+    "id": "eiffel-height",
+    "category": "Engineering",
+    "prompt": "How tall is the Eiffel Tower, including its antennas?",
+    "unit": "meters",
+    "answer": 330,
+    "sigma": 0.3,
+    "fact": "330 m. It was the world's tallest structure from 1889 until the Chrysler Building in 1930.",
+    "source": {
+      "name": "Official Eiffel Tower website – Figures",
+      "url": "https://www.toureiffel.paris/en/the-monument/key-figures"
+    }
+  },
+  {
+    "id": "eiffel-rivets",
+    "category": "Engineering",
+    "prompt": "About how many rivets hold the Eiffel Tower together?",
+    "unit": "rivets",
+    "answer": 2500000,
+    "fact": "About 2.5 million rivets join its 18,038 metal parts.",
+    "source": {
+      "name": "Official Eiffel Tower website – Figures",
+      "url": "https://www.toureiffel.paris/en/the-monument/key-figures"
+    }
+  },
+  {
+    "id": "eiffel-paint",
+    "category": "Engineering",
+    "prompt": "About how much paint is used each time the Eiffel Tower is repainted?",
+    "unit": "tonnes",
+    "answer": 60,
+    "fact": "About 60 tonnes, applied by hand roughly every 7 years.",
+    "source": {
+      "name": "Official Eiffel Tower website – Figures",
+      "url": "https://www.toureiffel.paris/en/the-monument/key-figures"
+    }
+  },
+  {
+    "id": "eiffel-mass",
+    "category": "Engineering",
+    "prompt": "What is the total weight of the Eiffel Tower?",
+    "unit": "tonnes",
+    "answer": 10100,
+    "fact": "About 10,100 tonnes in total, of which the iron frame is about 7,300.",
+    "source": {
+      "name": "Official Eiffel Tower website – Figures",
+      "url": "https://www.toureiffel.paris/en/the-monument/key-figures"
+    }
+  },
+  {
+    "id": "burj-khalifa",
+    "category": "Engineering",
+    "prompt": "How tall is the Burj Khalifa in Dubai, the world's tallest building?",
+    "unit": "meters",
+    "answer": 828,
+    "sigma": 0.3,
+    "fact": "828 m, with more than 160 stories.",
+    "source": {
+      "name": "CTBUH Skyscraper Center – Burj Khalifa",
+      "url": "https://www.skyscrapercenter.com/building/burj-khalifa/3"
+    }
+  },
+  {
+    "id": "golden-gate-span",
+    "category": "Engineering",
+    "prompt": "How long is the main span of the Golden Gate Bridge, between its two towers?",
+    "unit": "meters",
+    "answer": 1280,
+    "fact": "1,280 m (4,200 ft). It was the world's longest suspension span when it opened in 1937.",
+    "source": {
+      "name": "Golden Gate Bridge – Bridge Design & Construction Statistics",
+      "url": "https://www.goldengate.org/bridge/history-research/statistics-data/design-construction-stats/"
+    }
+  },
+  {
+    "id": "statue-liberty",
+    "category": "Engineering",
+    "prompt": "How tall is the Statue of Liberty from the ground to the tip of its torch?",
+    "unit": "meters",
+    "answer": 93,
+    "sigma": 0.3,
+    "fact": "About 93 m (305 ft) including the pedestal. The statue alone is about 46 m.",
+    "source": {
+      "name": "National Park Service – Statue of Liberty Statistics",
+      "url": "https://www.nps.gov/stli/learn/historyculture/statue-statistics.htm"
+    }
+  },
+  {
+    "id": "great-pyramid-height",
+    "category": "Engineering",
+    "prompt": "What was the original height of the Great Pyramid of Giza?",
+    "unit": "meters",
+    "answer": 146.6,
+    "sigma": 0.3,
+    "fact": "About 146.6 m (481 ft). It was the tallest human-made structure for about 3,800 years.",
+    "source": {
+      "name": "Britannica – Pyramids of Giza",
+      "url": "https://www.britannica.com/topic/Pyramids-of-Giza"
+    }
+  },
+  {
+    "id": "great-pyramid-blocks",
+    "category": "Engineering",
+    "prompt": "About how many stone blocks were used to build the Great Pyramid of Giza?",
+    "unit": "blocks",
+    "answer": 2300000,
+    "fact": "About 2.3 million blocks averaging about 2.5 tonnes each.",
+    "source": {
+      "name": "Britannica – Pyramids of Giza",
+      "url": "https://www.britannica.com/topic/Pyramids-of-Giza"
+    }
+  },
+  {
+    "id": "empire-state-height",
+    "category": "Engineering",
+    "prompt": "How tall is the Empire State Building to the tip of its antenna?",
+    "unit": "meters",
+    "answer": 443,
+    "sigma": 0.3,
+    "fact": "443 m (1,454 ft). It is struck by lightning about 20 times a year.",
+    "source": {
+      "name": "Empire State Building – Official Fact Sheet",
+      "url": "https://www.esbnyc.com/about/facts-figures"
+    }
+  },
+  {
+    "id": "empire-state-build-days",
+    "category": "Engineering",
+    "prompt": "How many days did it take to build the Empire State Building?",
+    "unit": "days",
+    "answer": 410,
+    "fact": "410 days, finished in 1931. At times it rose more than four floors a week.",
+    "source": {
+      "name": "Empire State Building – Official Fact Sheet",
+      "url": "https://www.esbnyc.com/about/facts-figures"
+    }
+  },
+  {
+    "id": "panama-canal-length",
+    "category": "Engineering",
+    "prompt": "How long is the Panama Canal from ocean to ocean?",
+    "unit": "kilometers",
+    "answer": 82,
+    "fact": "About 82 km. A transit takes 8–10 hours, and ships are lifted 26 m by locks.",
+    "source": {
+      "name": "Britannica – Panama Canal",
+      "url": "https://www.britannica.com/topic/Panama-Canal"
+    }
+  },
+  {
+    "id": "channel-tunnel",
+    "category": "Engineering",
+    "prompt": "How long is the Channel Tunnel between England and France?",
+    "unit": "kilometers",
+    "answer": 50.5,
+    "sigma": 0.3,
+    "fact": "About 50.5 km, with 38 km under the sea, the longest undersea section of any tunnel in the world.",
+    "source": {
+      "name": "Britannica – Channel Tunnel",
+      "url": "https://www.britannica.com/topic/Channel-Tunnel"
+    }
+  },
+  {
+    "id": "hoover-dam-concrete",
+    "category": "Engineering",
+    "prompt": "About how much concrete went into building the Hoover Dam?",
+    "unit": "cubic meters",
+    "answer": 2500000,
+    "fact": "About 2.5 million m³ (3.25 million cubic yards), enough to pave a two-lane highway from San Francisco to New York.",
+    "source": {
+      "name": "U.S. Bureau of Reclamation – Hoover Dam Facts",
+      "url": "https://www.usbr.gov/lc/hooverdam/faqs/damfaqs.html"
+    }
+  },
+  {
+    "id": "trans-siberian",
+    "category": "Engineering",
+    "prompt": "How long is the Trans-Siberian Railway from Moscow to Vladivostok?",
+    "unit": "kilometers",
+    "answer": 9289,
+    "fact": "About 9,289 km, crossing 8 time zones. The trip takes about a week.",
+    "source": {
+      "name": "Britannica – Trans-Siberian Railroad",
+      "url": "https://www.britannica.com/topic/Trans-Siberian-Railroad"
+    }
+  },
+  {
+    "id": "saturn-v-height",
+    "category": "Engineering",
+    "prompt": "How tall was the Saturn V rocket that launched the Apollo missions?",
+    "unit": "meters",
+    "answer": 110.6,
+    "sigma": 0.3,
+    "fact": "About 110.6 m (363 ft), roughly the height of a 36-story building.",
+    "source": {
+      "name": "Wikipedia – Saturn V",
+      "url": "https://en.wikipedia.org/wiki/Saturn_V"
+    }
+  },
+  {
+    "id": "danyang-bridge",
+    "category": "Engineering",
+    "prompt": "How long is the Danyang–Kunshan Grand Bridge in China, the world's longest bridge?",
+    "unit": "kilometers",
+    "answer": 164.8,
+    "fact": "About 164.8 km, part of the Beijing–Shanghai high-speed railway.",
+    "source": {
+      "name": "Guinness World Records – Longest bridge",
+      "url": "https://www.guinnessworldrecords.com/world-records/longest-bridge"
+    }
+  },
+  {
+    "id": "tokyo-skytree",
+    "category": "Engineering",
+    "prompt": "How tall is Tokyo Skytree, the world's tallest tower?",
+    "unit": "meters",
+    "answer": 634,
+    "sigma": 0.3,
+    "fact": "634 m. The number can be read as 'Musashi', the historical name of the region.",
+    "source": {
+      "name": "Tokyo Skytree – Official Site",
+      "url": "https://www.tokyo-skytree.jp/en/about/"
+    }
+  },
+  {
+    "id": "great-wall-length",
+    "category": "Engineering",
+    "prompt": "How long is the Great Wall of China, counting all of its branches?",
+    "unit": "kilometers",
+    "answer": 21196,
+    "sigma": 0.5,
+    "fact": "About 21,196 km according to a 2012 Chinese government survey, about half of Earth's circumference.",
+    "source": {
+      "name": "Britannica – Great Wall of China",
+      "url": "https://www.britannica.com/topic/Great-Wall-of-China"
+    }
+  },
+  {
+    "id": "eniac-weight",
+    "category": "Technology",
+    "prompt": "How much did ENIAC, one of the first general-purpose electronic computers (1945), weigh?",
+    "unit": "kilograms",
+    "answer": 27000,
+    "fact": "About 27 tonnes (30 short tons), with about 18,000 vacuum tubes in a room-sized machine.",
+    "source": {
+      "name": "Britannica – ENIAC",
+      "url": "https://www.britannica.com/technology/ENIAC"
+    }
+  },
+  {
+    "id": "intel-4004-transistors",
+    "category": "Technology",
+    "prompt": "How many transistors were on the Intel 4004 (1971), the first commercial microprocessor?",
+    "unit": "transistors",
+    "answer": 2300,
+    "fact": "About 2,300. Modern chips pack tens of billions.",
+    "source": {
+      "name": "Intel – The Story of the Intel 4004",
+      "url": "https://www.intel.com/content/www/us/en/history/museum-story-of-intel-4004.html"
+    }
+  },
+  {
+    "id": "apple-m1-transistors",
+    "category": "Technology",
+    "prompt": "How many transistors are on Apple's M1 chip (2020)?",
+    "unit": "transistors",
+    "answer": 16000000000,
+    "fact": "16 billion, about 7 million times as many as the Intel 4004 from 50 years earlier.",
+    "source": {
+      "name": "Apple Newsroom – Apple unleashes M1",
+      "url": "https://www.apple.com/newsroom/2020/11/apple-unleashes-m1/"
+    }
+  },
+  {
+    "id": "ipv4-addresses",
+    "category": "Technology",
+    "prompt": "How many unique IPv4 internet addresses are possible?",
+    "unit": "addresses",
+    "answer": 4294967296,
+    "sigma": 0.3,
+    "fact": "2³² = 4,294,967,296. That's fewer than one per person, which is why IPv6 has 2¹²⁸.",
+    "source": {
+      "name": "IETF RFC 791 – Internet Protocol",
+      "url": "https://www.rfc-editor.org/rfc/rfc791"
+    }
+  },
+  {
+    "id": "youtube-upload-rate",
+    "category": "Technology",
+    "prompt": "About how many hours of video are uploaded to YouTube every minute?",
+    "unit": "hours of video",
+    "answer": 500,
+    "sigma": 0.5,
+    "fact": "More than 500 hours per minute, or over 80 years of video every day.",
+    "source": {
+      "name": "YouTube Official Blog – YouTube by the numbers",
+      "url": "https://blog.youtube/press/"
+    }
+  },
+  {
+    "id": "undersea-cables",
+    "category": "Technology",
+    "prompt": "What is the total length of all active submarine internet cables?",
+    "unit": "kilometers",
+    "answer": 1400000,
+    "sigma": 0.5,
+    "fact": "Over 1.4 million km, enough to wrap around Earth about 35 times. They carry over 99% of intercontinental data.",
+    "source": {
+      "name": "TeleGeography – Submarine Cable FAQs",
+      "url": "https://www2.telegeography.com/submarine-cable-faqs-frequently-asked-questions"
+    }
+  },
+  {
+    "id": "bitcoin-supply-cap",
+    "category": "Technology",
+    "prompt": "What is the maximum number of bitcoins that can ever exist?",
+    "unit": "bitcoins",
+    "answer": 21000000,
+    "sigma": 0.3,
+    "fact": "21 million, a hard cap built into the protocol. The last fraction should be mined around the year 2140.",
+    "source": {
+      "name": "Bitcoin.org – FAQ",
+      "url": "https://bitcoin.org/en/faq"
+    }
+  },
+  {
+    "id": "us-household-electricity",
+    "category": "Everyday",
+    "prompt": "How much electricity does the average U.S. home use in a year?",
+    "unit": "kilowatt-hours",
+    "answer": 10791,
+    "sigma": 0.3,
+    "fact": "About 10,800 kWh, or about 900 kWh a month. Louisiana homes use the most, Hawaii homes the least.",
+    "source": {
+      "name": "U.S. EIA – How much electricity does an American home use?",
+      "url": "https://www.eia.gov/tools/faqs/faq.php?id=97&t=3"
+    }
+  },
+  {
+    "id": "olympic-pool-volume",
+    "category": "Everyday",
+    "prompt": "How much water does an Olympic-size swimming pool hold (50 m × 25 m × 2 m deep)?",
+    "unit": "liters",
+    "answer": 2500000,
+    "sigma": 0.3,
+    "fact": "50 × 25 × 2 = 2,500 m³, which is 2.5 million liters.",
+    "source": {
+      "name": "World Aquatics – Facilities Rules (FR 2)",
+      "url": "https://www.worldaquatics.com/rules/competition-regulations"
+    }
+  },
+  {
+    "id": "coke-sugar",
+    "category": "Food",
+    "prompt": "How many grams of sugar are in a 12 oz (355 mL) can of Coca-Cola?",
+    "unit": "grams",
+    "answer": 39,
+    "sigma": 0.3,
+    "fact": "39 g, about 10 teaspoons.",
+    "source": {
+      "name": "Coca-Cola – Coca-Cola Original",
+      "url": "https://www.coca-cola.com/us/en/brands/coca-cola"
+    }
+  },
+  {
+    "id": "banana-calories",
+    "category": "Food",
+    "prompt": "How many calories are in a medium banana?",
+    "unit": "calories (kcal)",
+    "answer": 105,
+    "sigma": 0.3,
+    "fact": "About 105 kcal, mostly from carbohydrates.",
+    "source": {
+      "name": "Wikipedia – Banana",
+      "url": "https://en.wikipedia.org/wiki/Banana"
+    }
+  },
+  {
+    "id": "coffee-caffeine",
+    "category": "Food",
+    "prompt": "About how much caffeine is in an 8 oz (240 mL) cup of brewed coffee?",
+    "unit": "milligrams",
+    "answer": 95,
+    "sigma": 0.3,
+    "fact": "About 95 mg. The FDA cites 400 mg a day as safe for most healthy adults.",
+    "source": {
+      "name": "Mayo Clinic – Caffeine content for coffee, tea, soda and more",
+      "url": "https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/caffeine/art-20049372"
+    }
+  },
+  {
+    "id": "beef-water-footprint",
+    "category": "Food",
+    "prompt": "About how much water does it take, on average, to produce 1 kg of beef?",
+    "unit": "liters",
+    "answer": 15400,
+    "sigma": 0.5,
+    "fact": "About 15,400 L, mostly rain and irrigation used to grow feed.",
+    "source": {
+      "name": "Water Footprint Network – Product gallery",
+      "url": "https://www.waterfootprint.org/resources/interactive-tools/product-gallery/"
+    }
+  },
+  {
+    "id": "tshirt-water",
+    "category": "Everyday",
+    "prompt": "About how much water does it take to make one cotton T-shirt?",
+    "unit": "liters",
+    "answer": 2700,
+    "sigma": 0.5,
+    "fact": "About 2,700 L, roughly what one person drinks in 2.5 years.",
+    "source": {
+      "name": "WWF – The impact of a cotton T-shirt",
+      "url": "https://www.worldwildlife.org/stories/the-impact-of-a-cotton-t-shirt"
+    }
+  },
+  {
+    "id": "hot-dogs-us",
+    "category": "Food",
+    "prompt": "About how many hot dogs do Americans eat per year?",
+    "unit": "hot dogs",
+    "answer": 20000000000,
+    "sigma": 0.5,
+    "fact": "About 20 billion, or about 60 per person.",
+    "source": {
+      "name": "National Hot Dog and Sausage Council – Consumption Stats",
+      "url": "https://www.hot-dog.org/media/consumption-stats"
+    }
+  },
+  {
+    "id": "maple-sap-ratio",
+    "category": "Food",
+    "prompt": "About how many gallons of maple sap does it take to make one gallon of maple syrup?",
+    "unit": "gallons of sap",
+    "answer": 40,
+    "sigma": 0.3,
+    "fact": "About 40 gallons, boiled down until it's about 66% sugar.",
+    "source": {
+      "name": "Vermont Maple Sugar Makers' Association",
+      "url": "https://vermontmaple.org/"
+    }
+  },
+  {
+    "id": "apple-varieties",
+    "category": "Food",
+    "prompt": "About how many apple varieties are grown around the world?",
+    "unit": "varieties",
+    "answer": 7500,
+    "sigma": 0.5,
+    "fact": "About 7,500. Eating a different one every day would take more than 20 years.",
+    "source": {
+      "name": "USApple – Apple Varieties",
+      "url": "https://usapple.org/apple-varieties"
+    }
+  },
+  {
+    "id": "strawberry-seeds",
+    "category": "Food",
+    "prompt": "About how many seeds are on the outside of an average strawberry?",
+    "unit": "seeds",
+    "answer": 200,
+    "fact": "About 200. They're actually tiny fruits called achenes, each holding a seed.",
+    "source": {
+      "name": "California Strawberry Commission",
+      "url": "https://www.californiastrawberries.com/"
+    }
+  },
+  {
+    "id": "corn-kernels",
+    "category": "Food",
+    "prompt": "About how many kernels are on an average ear of corn?",
+    "unit": "kernels",
+    "answer": 800,
+    "fact": "About 800 kernels in 16 rows, and there is always an even number of rows.",
+    "source": {
+      "name": "Nebraska Corn Board – Corn 101",
+      "url": "https://nebraskacorn.gov/corn-101/"
+    }
+  },
+  {
+    "id": "carolina-reaper",
+    "category": "Food",
+    "prompt": "What is the average heat of a Carolina Reaper pepper on the Scoville scale?",
+    "unit": "Scoville heat units",
+    "answer": 1641183,
+    "sigma": 0.5,
+    "fact": "About 1.64 million SHU. It held the Guinness record from 2013 until Pepper X in 2023. A jalapeño is about 2,500–8,000.",
+    "source": {
+      "name": "Guinness World Records – Hottest chili pepper",
+      "url": "https://www.guinnessworldrecords.com/world-records/hottest-chili"
+    }
+  },
+  {
+    "id": "milk-per-cow",
+    "category": "Food",
+    "prompt": "About how much milk does an average U.S. dairy cow produce in a year?",
+    "unit": "pounds",
+    "answer": 24000,
+    "fact": "About 24,000 lb (about 11,000 L), roughly 8 gallons a day.",
+    "source": {
+      "name": "USDA NASS – Milk Production and Milk Cows",
+      "url": "https://www.nass.usda.gov/Charts_and_Maps/Milk_Production_and_Milk_Cows/"
+    }
+  },
+  {
+    "id": "big-mac-calories",
+    "category": "Food",
+    "prompt": "How many calories are in a U.S. McDonald's Big Mac?",
+    "unit": "calories (kcal)",
+    "answer": 590,
+    "sigma": 0.3,
+    "fact": "About 590 kcal, close to a third of a typical 2,000-calorie daily reference diet.",
+    "source": {
+      "name": "McDonald's – Big Mac Nutrition",
+      "url": "https://www.mcdonalds.com/us/en-us/product/big-mac.html"
+    }
+  },
+  {
+    "id": "fat-calories-per-gram",
+    "category": "Food",
+    "prompt": "How many calories does one gram of dietary fat provide?",
+    "unit": "calories (kcal)",
+    "answer": 9,
+    "sigma": 0.25,
+    "fact": "9 kcal per gram, compared with 4 for protein and carbohydrates.",
+    "source": {
+      "name": "USDA National Agricultural Library – How many calories are in one gram of fat?",
+      "url": "https://www.nal.usda.gov/programs/fnic"
+    }
+  },
+  {
+    "id": "michigan-stadium",
+    "category": "Sports",
+    "prompt": "What is the official seating capacity of Michigan Stadium ('The Big House'), the largest stadium in the U.S.?",
+    "unit": "seats",
+    "answer": 107601,
+    "sigma": 0.3,
+    "fact": "107,601 seats, and attendance has topped 115,000.",
+    "source": {
+      "name": "University of Michigan Athletics – Michigan Stadium",
+      "url": "https://mgoblue.com/facilities/michigan-stadium/6"
+    }
+  },
+  {
+    "id": "wembley-capacity",
+    "category": "Sports",
+    "prompt": "What is the seating capacity of Wembley Stadium in London?",
+    "unit": "seats",
+    "answer": 90000,
+    "sigma": 0.3,
+    "fact": "90,000. Its arch is 133 m tall and can be seen from across London.",
+    "source": {
+      "name": "Wembley Stadium",
+      "url": "https://www.wembleystadium.com/"
+    }
+  },
+  {
+    "id": "bolt-top-speed",
+    "category": "Sports",
+    "prompt": "What top speed did Usain Bolt reach during his 9.58 s 100 m world record in 2009?",
+    "unit": "kilometers per hour",
+    "answer": 44.7,
+    "sigma": 0.25,
+    "fact": "About 44.7 km/h (27.8 mph), between 60 and 80 m into the race.",
+    "source": {
+      "name": "World Athletics – Biomechanical analysis, Berlin 2009",
+      "url": "https://worldathletics.org/about-iaaf/documents/research-centre"
+    }
+  },
+  {
+    "id": "marathon-record",
+    "category": "Sports",
+    "prompt": "How long is the men's marathon world record (Kelvin Kiptum, 2023)?",
+    "unit": "minutes",
+    "answer": 120.58,
+    "sigma": 0.2,
+    "fact": "2:00:35, about 120.6 minutes, which averages 2:52 per kilometer for 42.195 km.",
+    "source": {
+      "name": "World Athletics – Marathon records",
+      "url": "https://worldathletics.org/records/by-discipline/road-running/marathon/outdoor/men"
+    }
+  },
+  {
+    "id": "baseball-stitches",
+    "category": "Sports",
+    "prompt": "How many double stitches are on an official MLB baseball?",
+    "unit": "stitches",
+    "answer": 108,
+    "sigma": 0.3,
+    "fact": "108 double stitches, all sewn by hand with red waxed thread.",
+    "source": {
+      "name": "MLB.com – Official baseball facts",
+      "url": "https://www.mlb.com/glossary/miscellaneous"
+    }
+  },
+  {
+    "id": "paris-2024-events",
+    "category": "Sports",
+    "prompt": "How many medal events were held at the Paris 2024 Summer Olympics?",
+    "unit": "events",
+    "answer": 329,
+    "sigma": 0.3,
+    "fact": "329 events in 32 sports, with about 10,500 athletes.",
+    "source": {
+      "name": "Olympics.com – Paris 2024",
+      "url": "https://www.olympics.com/en/olympic-games/paris-2024"
+    }
+  },
+  {
+    "id": "paris-2024-gold-medal-weight",
+    "category": "Sports",
+    "prompt": "How much did a Paris 2024 Olympic gold medal weigh?",
+    "unit": "grams",
+    "answer": 529,
+    "fact": "About 529 g, mostly silver with about 6 g of gold plating, and a piece of original Eiffel Tower iron set in the center.",
+    "source": {
+      "name": "Olympics.com – Paris 2024 medals",
+      "url": "https://www.olympics.com/en/news/paris-2024-olympic-medals-design-eiffel-tower"
+    }
+  },
+  {
+    "id": "marathon-distance",
+    "category": "Sports",
+    "prompt": "How long is an official marathon?",
+    "unit": "kilometers",
+    "answer": 42.195,
+    "sigma": 0.2,
+    "fact": "42.195 km (26.2 miles). The odd length was set by the 1908 London Olympics route.",
+    "source": {
+      "name": "World Athletics – Competition Rules",
+      "url": "https://worldathletics.org/about-iaaf/documents/book-of-rules"
+    }
+  },
+  {
+    "id": "hundred-years-war",
+    "category": "History",
+    "prompt": "How many years did the Hundred Years' War between England and France actually last?",
+    "unit": "years",
+    "answer": 116,
+    "sigma": 0.25,
+    "fact": "116 years, from 1337 to 1453, with long truces in between.",
+    "source": {
+      "name": "Britannica – Hundred Years' War",
+      "url": "https://www.britannica.com/event/Hundred-Years-War"
+    }
+  },
+  {
+    "id": "woodstock-attendance",
+    "category": "History",
+    "prompt": "About how many people attended the Woodstock music festival in 1969?",
+    "unit": "people",
+    "answer": 400000,
+    "fact": "About 400,000, far more than the 50,000 organizers expected.",
+    "source": {
+      "name": "Britannica – Woodstock",
+      "url": "https://www.britannica.com/event/Woodstock"
+    }
+  },
+  {
+    "id": "titanic-aboard",
+    "category": "History",
+    "prompt": "About how many people were aboard the Titanic on its maiden voyage?",
+    "unit": "people",
+    "answer": 2224,
+    "sigma": 0.3,
+    "fact": "About 2,224 passengers and crew. About 1,500 died.",
+    "source": {
+      "name": "Britannica – Titanic",
+      "url": "https://www.britannica.com/topic/Titanic"
+    }
+  },
+  {
+    "id": "terracotta-army",
+    "category": "History",
+    "prompt": "About how many soldier figures make up China's Terracotta Army?",
+    "unit": "figures",
+    "answer": 8000,
+    "fact": "About 8,000, and no two faces are alike. It was discovered by farmers digging a well in 1974.",
+    "source": {
+      "name": "UNESCO World Heritage – Mausoleum of the First Qin Emperor",
+      "url": "https://whc.unesco.org/en/list/441/"
+    }
+  },
+  {
+    "id": "berlin-wall-length",
+    "category": "History",
+    "prompt": "How long was the Berlin Wall's full border around West Berlin?",
+    "unit": "kilometers",
+    "answer": 155,
+    "fact": "About 155 km. It stood from 1961 to 1989.",
+    "source": {
+      "name": "Berlin.de – The Berlin Wall",
+      "url": "https://www.berlin.de/en/attractions-and-sights/3560266-3558930-berlin-wall.en.html"
+    }
+  },
+  {
+    "id": "louis-xiv-reign",
+    "category": "History",
+    "prompt": "How many years did Louis XIV reign as King of France?",
+    "unit": "years",
+    "answer": 72,
+    "sigma": 0.25,
+    "fact": "72 years (1643–1715), the longest recorded reign of any sovereign monarch. He became king at age 4.",
+    "source": {
+      "name": "Britannica – Louis XIV",
+      "url": "https://www.britannica.com/biography/Louis-XIV-king-of-France"
+    }
+  },
+  {
+    "id": "hiroshima-yield",
+    "category": "History",
+    "prompt": "What was the explosive yield of the atomic bomb dropped on Hiroshima in 1945?",
+    "unit": "kilotons of TNT",
+    "answer": 15,
+    "fact": "About 15 kilotons. Modern strategic warheads are often 10–30 times larger.",
+    "source": {
+      "name": "U.S. Department of Energy – The Manhattan Project",
+      "url": "https://www.osti.gov/opennet/manhattan-project-history/Events/1945/hiroshima.htm"
+    }
+  },
+  {
+    "id": "seconds-in-year",
+    "category": "Math",
+    "prompt": "How many seconds are in a (non-leap) year?",
+    "unit": "seconds",
+    "answer": 31536000,
+    "sigma": 0.25,
+    "fact": "365 × 24 × 60 × 60 = 31,536,000. A handy approximation is π × 10⁷.",
+    "source": {
+      "name": "NIST – SI definition of the second (365 × 86,400 s)",
+      "url": "https://www.nist.gov/si-redefinition/second"
+    }
+  },
+  {
+    "id": "billion-seconds",
+    "category": "Math",
+    "prompt": "How many years is one billion seconds?",
+    "unit": "years",
+    "answer": 31.7,
+    "sigma": 0.3,
+    "fact": "About 31.7 years. A million seconds is only about 11.6 days.",
+    "source": {
+      "name": "NIST – SI definition of the second (10⁹ ÷ 31,557,600 s per year)",
+      "url": "https://www.nist.gov/si-redefinition/second"
+    }
+  },
+  {
+    "id": "chessboard-rice",
+    "category": "Math",
+    "prompt": "One grain of rice on the first square of a chessboard, two on the next, four on the next, doubling for all 64 squares. How many grains in total?",
+    "unit": "grains",
+    "answer": 18446744073709552000,
+    "sigma": 0.6,
+    "fact": "2⁶⁴ − 1 ≈ 18.4 quintillion grains, more rice than the world has ever produced.",
+    "source": {
+      "name": "Wolfram MathWorld – Wheat and Chessboard Problem",
+      "url": "https://mathworld.wolfram.com/WheatandChessboardProblem.html"
+    }
+  },
+  {
+    "id": "primes-below-million",
+    "category": "Math",
+    "prompt": "How many prime numbers are there below one million?",
+    "unit": "primes",
+    "answer": 78498,
+    "fact": "78,498. The estimate N / ln N gives about 72,382, which is not bad for a formula you can do in your head.",
+    "source": {
+      "name": "The Prime Pages (University of Tennessee at Martin) – How many primes are there?",
+      "url": "https://t5k.org/howmany.html"
+    }
+  },
+  {
+    "id": "ten-books-arrangements",
+    "category": "Math",
+    "prompt": "In how many different orders can you arrange 10 different books on a shelf?",
+    "unit": "arrangements",
+    "answer": 3628800,
+    "sigma": 0.4,
+    "fact": "10! = 3,628,800. At one arrangement per second, trying them all would take about 42 days.",
+    "source": {
+      "name": "Wolfram MathWorld – Factorial",
+      "url": "https://mathworld.wolfram.com/Factorial.html"
+    }
+  },
+  {
+    "id": "card-shuffles",
+    "category": "Math",
+    "prompt": "How many different ways can a standard 52-card deck be shuffled?",
+    "unit": "orderings",
+    "answer": 8.0658e+67,
+    "sigma": 1.5,
+    "fact": "52! ≈ 8 × 10⁶⁷. A well-shuffled deck has almost certainly never been in that exact order before.",
+    "source": {
+      "name": "Wolfram MathWorld – Factorial",
+      "url": "https://mathworld.wolfram.com/Factorial.html"
+    }
+  },
+  {
+    "id": "rubiks-cube",
+    "category": "Math",
+    "prompt": "How many possible configurations does a standard 3×3×3 Rubik's Cube have?",
+    "unit": "configurations",
+    "answer": 43252003274489860000,
+    "sigma": 0.8,
+    "fact": "About 43 quintillion, yet any of them can be solved in 20 moves or fewer (proven in 2010).",
+    "source": {
+      "name": "Cube20.org – God's Number is 20",
+      "url": "https://www.cube20.org/"
+    }
+  },
+  {
+    "id": "shannon-number",
+    "category": "Math",
+    "prompt": "Claude Shannon estimated the number of possible chess games. What was his famous lower-bound estimate?",
+    "unit": "games",
+    "answer": 1e+120,
+    "sigma": 4,
+    "fact": "10¹²⁰, the 'Shannon number'. For comparison, there are only about 10⁸⁰ atoms in the observable universe.",
+    "source": {
+      "name": "Shannon, 'Programming a Computer for Playing Chess' (1950)",
+      "url": "https://www.computerhistory.org/chess/doc-431614f453dde/"
+    }
+  },
+  {
+    "id": "molecules-glass-water",
+    "category": "Science",
+    "prompt": "About how many water molecules are in a 250 mL glass of water?",
+    "unit": "molecules",
+    "answer": 8.36e+24,
+    "sigma": 0.8,
+    "fact": "250 g ÷ 18 g/mol × 6.022 × 10²³ ≈ 8.4 × 10²⁴ molecules.",
+    "source": {
+      "name": "NIST – Avogadro constant (CODATA)",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?na"
+    }
+  },
+  {
+    "id": "speed-of-light",
+    "category": "Science",
+    "prompt": "What is the speed of light in a vacuum?",
+    "unit": "kilometers per second",
+    "answer": 299792,
+    "sigma": 0.3,
+    "fact": "Exactly 299,792.458 km/s. Since 1983 the meter has been defined by it.",
+    "source": {
+      "name": "NIST – Speed of light in vacuum (CODATA)",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?c"
+    }
+  },
+  {
+    "id": "speed-of-sound-air",
+    "category": "Science",
+    "prompt": "What is the speed of sound in dry air at 20 °C?",
+    "unit": "meters per second",
+    "answer": 343,
+    "sigma": 0.3,
+    "fact": "About 343 m/s. Count seconds between lightning and thunder and divide by 3 to get kilometers.",
+    "source": {
+      "name": "NASA Glenn – Speed of Sound",
+      "url": "https://www.grc.nasa.gov/www/k-12/airplane/sound.html"
+    }
+  },
+  {
+    "id": "speed-of-sound-water",
+    "category": "Science",
+    "prompt": "About how fast does sound travel through seawater?",
+    "unit": "meters per second",
+    "answer": 1500,
+    "sigma": 0.3,
+    "fact": "About 1,500 m/s, more than four times faster than in air.",
+    "source": {
+      "name": "Wikipedia – Speed of sound",
+      "url": "https://en.wikipedia.org/wiki/Speed_of_sound"
+    }
+  },
+  {
+    "id": "trench-pressure",
+    "category": "Science",
+    "prompt": "At the bottom of the Mariana Trench, the water pressure is how many times normal sea-level atmospheric pressure?",
+    "unit": "times",
+    "answer": 1000,
+    "fact": "About 1,000 times, or about 8 tons per square inch.",
+    "source": {
+      "name": "NOAA – How deep is the ocean?",
+      "url": "https://oceanservice.noaa.gov/facts/oceandepth.html"
+    }
+  },
+  {
+    "id": "piano-keys",
+    "category": "Everyday",
+    "prompt": "How many keys are on a standard modern piano?",
+    "unit": "keys",
+    "answer": 88,
+    "sigma": 0.2,
+    "fact": "88: 52 white and 36 black, spanning just over 7 octaves.",
+    "source": {
+      "name": "Britannica – Piano",
+      "url": "https://www.britannica.com/art/piano"
+    }
+  },
+  {
+    "id": "ream-paper",
+    "category": "Everyday",
+    "prompt": "How many sheets of paper are in a standard ream?",
+    "unit": "sheets",
+    "answer": 500,
+    "sigma": 0.3,
+    "fact": "500 sheets. Historically a ream was 480 or 516 sheets.",
+    "source": {
+      "name": "Britannica – Ream",
+      "url": "https://www.britannica.com/science/ream"
+    }
+  },
+  {
+    "id": "airliner-cruise-altitude",
+    "category": "Everyday",
+    "prompt": "At about what altitude do commercial jet airliners typically cruise?",
+    "unit": "feet",
+    "answer": 35000,
+    "sigma": 0.3,
+    "fact": "Around 35,000 ft (about 10.7 km). The thinner air means less drag and better fuel efficiency.",
+    "source": {
+      "name": "FAA – Pilot's Handbook of Aeronautical Knowledge",
+      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+    }
+  },
+  {
+    "id": "concorde-speed",
+    "category": "Engineering",
+    "prompt": "What was the Concorde's typical cruising speed?",
+    "unit": "kilometers per hour",
+    "answer": 2180,
+    "sigma": 0.3,
+    "fact": "About 2,180 km/h (Mach 2.04). London to New York took about 3.5 hours.",
+    "source": {
+      "name": "British Airways – Concorde history",
+      "url": "https://www.britishairways.com/content/information/about-ba/history-and-heritage/celebrating-concorde"
+    }
+  },
+  {
+    "id": "solar-energy-earth",
+    "category": "Science",
+    "prompt": "About how much solar power continuously strikes the top of Earth's atmosphere?",
+    "unit": "watts",
+    "answer": 174000000000000000,
+    "sigma": 0.6,
+    "fact": "About 174 petawatts, roughly 10,000 times humanity's total energy use.",
+    "source": {
+      "name": "NASA Earth Observatory – Climate and Earth's Energy Budget",
+      "url": "https://earthobservatory.nasa.gov/features/EnergyBalance"
+    }
+  },
+  {
+    "id": "solar-constant",
+    "category": "Science",
+    "prompt": "How much solar power falls on one square meter at the top of Earth's atmosphere, facing the Sun?",
+    "unit": "watts per square meter",
+    "answer": 1361,
+    "sigma": 0.3,
+    "fact": "About 1,361 W/m², known as the 'solar constant', though it varies by about 0.1% over the solar cycle.",
+    "source": {
+      "name": "NASA Earth Observatory – Climate and Earth's Energy Budget",
+      "url": "https://earthobservatory.nasa.gov/features/EnergyBalance"
+    }
+  },
+  {
+    "id": "golden-gate-cable-wire",
+    "category": "Engineering",
+    "prompt": "What is the total length of wire in the Golden Gate Bridge's two main cables?",
+    "unit": "kilometers",
+    "answer": 129000,
+    "sigma": 0.5,
+    "fact": "About 129,000 km (80,000 miles) of wire, enough to wrap around Earth more than 3 times.",
+    "source": {
+      "name": "Golden Gate Bridge – Bridge Design & Construction Statistics",
+      "url": "https://www.goldengate.org/bridge/history-research/statistics-data/design-construction-stats/"
+    }
+  },
+  {
+    "id": "amazon-river-discharge",
+    "category": "Earth",
+    "prompt": "About how much water does the Amazon River discharge into the Atlantic every second?",
+    "unit": "cubic meters per second",
+    "answer": 209000,
+    "sigma": 0.5,
+    "fact": "About 209,000 m³/s, about one-fifth of all river water flowing into the world's oceans.",
+    "source": {
+      "name": "Britannica – Amazon River",
+      "url": "https://www.britannica.com/place/Amazon-River"
+    }
+  },
+  {
+    "id": "greenland-ice-area",
+    "category": "Earth",
+    "prompt": "About what area does the Greenland ice sheet cover?",
+    "unit": "square kilometers",
+    "answer": 1710000,
+    "fact": "About 1.7 million km². If it all melted, sea level would rise about 7 m.",
+    "source": {
+      "name": "National Snow and Ice Data Center – Ice sheets",
+      "url": "https://nsidc.org/learn/parts-cryosphere/ice-sheets/ice-sheet-quick-facts"
+    }
+  },
+  {
+    "id": "antarctica-ice-thickness",
+    "category": "Earth",
+    "prompt": "What is the average thickness of the Antarctic ice sheet?",
+    "unit": "meters",
+    "answer": 2160,
+    "fact": "About 2.2 km on average and nearly 4.8 km at its thickest. It holds about 90% of Earth's ice.",
+    "source": {
+      "name": "National Snow and Ice Data Center – Ice sheets",
+      "url": "https://nsidc.org/learn/parts-cryosphere/ice-sheets/ice-sheet-quick-facts"
+    }
+  },
+  {
+    "id": "mississippi-length",
+    "category": "Earth",
+    "prompt": "How long is the Mississippi River from its source at Lake Itasca to the Gulf?",
+    "unit": "miles",
+    "answer": 2340,
+    "fact": "About 2,340 miles (3,770 km). A raindrop takes about 90 days to travel its full length.",
+    "source": {
+      "name": "National Park Service – Mississippi River Facts",
+      "url": "https://www.nps.gov/miss/riverfacts.htm"
+    }
+  },
+  {
+    "id": "great-lakes-water-share",
+    "category": "Earth",
+    "prompt": "What percentage of the world's surface fresh water is held in the Great Lakes?",
+    "unit": "%",
+    "answer": 21,
+    "fact": "About 21%. Spread evenly, it would cover the lower 48 U.S. states about 3 m deep.",
+    "source": {
+      "name": "U.S. EPA – Facts and Figures about the Great Lakes",
+      "url": "https://www.epa.gov/greatlakes/facts-and-figures-about-great-lakes"
+    }
+  },
+  {
+    "id": "lake-superior-volume",
+    "category": "Earth",
+    "prompt": "About how much water does Lake Superior hold?",
+    "unit": "cubic kilometers",
+    "answer": 12100,
+    "fact": "About 12,100 km³, enough to hold all the other Great Lakes plus three more Lake Eries.",
+    "source": {
+      "name": "U.S. EPA – Facts and Figures about the Great Lakes",
+      "url": "https://www.epa.gov/greatlakes/facts-and-figures-about-great-lakes"
+    }
+  },
+  {
+    "id": "grand-canyon-depth",
+    "category": "Earth",
+    "prompt": "About how deep is the Grand Canyon at its deepest?",
+    "unit": "meters",
+    "answer": 1800,
+    "sigma": 0.3,
+    "fact": "About 1,800 m (6,000 ft). It is 446 km long.",
+    "source": {
+      "name": "National Park Service – Grand Canyon Park Statistics",
+      "url": "https://www.nps.gov/grca/learn/management/statistics.htm"
+    }
+  },
+  {
+    "id": "yellowstone-area",
+    "category": "Earth",
+    "prompt": "How large is Yellowstone National Park?",
+    "unit": "square kilometers",
+    "answer": 8991,
+    "fact": "About 8,991 km² (3,472 sq mi), larger than Rhode Island and Delaware combined.",
+    "source": {
+      "name": "National Park Service – Yellowstone Park Facts",
+      "url": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm"
+    }
+  },
+  {
+    "id": "old-faithful-interval",
+    "category": "Earth",
+    "prompt": "About how many minutes typically pass between eruptions of Old Faithful?",
+    "unit": "minutes",
+    "answer": 90,
+    "sigma": 0.3,
+    "fact": "About 60–110 minutes, averaging roughly 90. Rangers predict each eruption from the length of the last one.",
+    "source": {
+      "name": "National Park Service – Old Faithful",
+      "url": "https://www.nps.gov/yell/planyourvisit/exploreoldfaithful.htm"
+    }
+  },
+  {
+    "id": "honeybee-colony",
+    "category": "Animals",
+    "prompt": "About how many honey bees live in a strong hive at the peak of summer?",
+    "unit": "bees",
+    "answer": 60000,
+    "sigma": 0.4,
+    "fact": "Around 60,000, and only one is the queen.",
+    "source": {
+      "name": "Wikipedia – Western honey bee",
+      "url": "https://en.wikipedia.org/wiki/Western_honey_bee"
+    }
+  },
+  {
+    "id": "ostrich-egg-weight",
+    "category": "Animals",
+    "prompt": "About how much does an ostrich egg weigh?",
+    "unit": "grams",
+    "answer": 1400,
+    "fact": "About 1.4 kg, roughly the weight of two dozen chicken eggs.",
+    "source": {
+      "name": "San Diego Zoo Wildlife Alliance – Ostrich",
+      "url": "https://animals.sandiegozoo.org/animals/ostrich"
+    }
+  },
+  {
+    "id": "elephant-pregnancy",
+    "category": "Animals",
+    "prompt": "How long is an African elephant's pregnancy?",
+    "unit": "months",
+    "answer": 22,
+    "sigma": 0.3,
+    "fact": "About 22 months, the longest of any land mammal.",
+    "source": {
+      "name": "Wikipedia – African bush elephant",
+      "url": "https://en.wikipedia.org/wiki/African_bush_elephant"
+    }
+  },
+  {
+    "id": "giant-panda-bamboo",
+    "category": "Animals",
+    "prompt": "How many kilograms of bamboo can a giant panda eat in a single day?",
+    "unit": "kilograms",
+    "answer": 38,
+    "fact": "Up to about 38 kg (84 lb). Pandas spend 10–16 hours a day eating.",
+    "source": {
+      "name": "Smithsonian's National Zoo – Giant Panda",
+      "url": "https://nationalzoo.si.edu/animals/giant-panda"
+    }
+  },
+  {
+    "id": "hummingbird-wingbeats",
+    "category": "Animals",
+    "prompt": "About how many times per second does a ruby-throated hummingbird beat its wings?",
+    "unit": "beats per second",
+    "answer": 53,
+    "sigma": 0.3,
+    "fact": "About 53 times per second, so fast that it hums.",
+    "source": {
+      "name": "Cornell Lab of Ornithology – Ruby-throated Hummingbird",
+      "url": "https://www.allaboutbirds.org/guide/Ruby-throated_Hummingbird/lifehistory"
+    }
+  },
+  {
+    "id": "arctic-tern-migration",
+    "category": "Animals",
+    "prompt": "About how far does an Arctic tern fly on its annual round-trip migration?",
+    "unit": "kilometers",
+    "answer": 70900,
+    "sigma": 0.4,
+    "fact": "About 71,000 km a year. Over a 30-year life, that's like three round trips to the Moon.",
+    "source": {
+      "name": "Egevang et al., PNAS (2010)",
+      "url": "https://www.pnas.org/doi/10.1073/pnas.0909493107"
+    }
+  },
+  {
+    "id": "us-dams",
+    "category": "Engineering",
+    "prompt": "About how many dams are listed in the U.S. National Inventory of Dams?",
+    "unit": "dams",
+    "answer": 92000,
+    "sigma": 0.4,
+    "fact": "Over 92,000, with an average age of about 60 years.",
+    "source": {
+      "name": "U.S. Army Corps of Engineers – National Inventory of Dams",
+      "url": "https://nid.sec.usace.army.mil/"
+    }
+  },
+  {
+    "id": "interstate-miles",
+    "category": "Engineering",
+    "prompt": "What is the total length of the U.S. Interstate Highway System?",
+    "unit": "miles",
+    "answer": 48890,
+    "sigma": 0.3,
+    "fact": "About 48,900 miles. It carries about a quarter of all U.S. vehicle traffic on about 1% of its road miles.",
+    "source": {
+      "name": "Wikipedia – Interstate Highway System (citing FHWA)",
+      "url": "https://en.wikipedia.org/wiki/Interstate_Highway_System"
+    }
+  },
+  {
+    "id": "space-shuttle-launches",
+    "category": "Space",
+    "prompt": "How many missions did NASA's Space Shuttle program fly from 1981 to 2011?",
+    "unit": "missions",
+    "answer": 135,
+    "sigma": 0.3,
+    "fact": "135 missions with 5 orbiters, carrying 355 different people to space.",
+    "source": {
+      "name": "NASA – Space Shuttle",
+      "url": "https://www.nasa.gov/space-shuttle/"
+    }
+  },
+  {
+    "id": "hubble-orbits",
+    "category": "Space",
+    "prompt": "How many minutes does the Hubble Space Telescope take to complete one orbit of Earth?",
+    "unit": "minutes",
+    "answer": 95,
+    "sigma": 0.25,
+    "fact": "About 95 minutes, at about 27,000 km/h.",
+    "source": {
+      "name": "NASA – Hubble Space Telescope",
+      "url": "https://science.nasa.gov/mission/hubble/"
+    }
+  },
+  {
+    "id": "jwst-mirror",
+    "category": "Space",
+    "prompt": "How wide is the James Webb Space Telescope's primary mirror?",
+    "unit": "meters",
+    "answer": 6.5,
+    "sigma": 0.3,
+    "fact": "6.5 m across, made of 18 gold-coated hexagonal segments. Hubble's is 2.4 m.",
+    "source": {
+      "name": "NASA – James Webb Space Telescope",
+      "url": "https://science.nasa.gov/mission/webb/"
+    }
+  },
+  {
+    "id": "moon-surface-gravity",
+    "category": "Space",
+    "prompt": "If you weigh 100 kg on Earth, how much would a scale show on the Moon?",
+    "unit": "kilograms",
+    "answer": 16.5,
+    "sigma": 0.3,
+    "fact": "About 16.5 kg. Moon gravity is about 1/6 of Earth's.",
+    "source": {
+      "name": "NASA – Moon Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
+    }
+  },
+  {
+    "id": "venus-surface-temp",
+    "category": "Space",
+    "prompt": "What is the average surface temperature on Venus?",
+    "unit": "°C",
+    "answer": 464,
+    "sigma": 0.3,
+    "fact": "About 464 °C, hot enough to melt lead. A thick CO₂ atmosphere traps the heat.",
+    "source": {
+      "name": "NASA – Venus Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html"
+    }
+  },
+  {
+    "id": "jupiter-day",
+    "category": "Space",
+    "prompt": "How many hours long is a day on Jupiter (one rotation)?",
+    "unit": "hours",
+    "answer": 9.9,
+    "sigma": 0.3,
+    "fact": "About 9.9 hours, the shortest day of any planet, despite Jupiter being the biggest.",
+    "source": {
+      "name": "NASA – Jupiter Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html"
+    }
+  },
+  {
+    "id": "olympus-mons-width",
+    "category": "Space",
+    "prompt": "About how wide is Olympus Mons, the largest volcano in the solar system, on Mars?",
+    "unit": "kilometers",
+    "answer": 600,
+    "fact": "About 600 km across, roughly the size of Arizona. It stands about 2.5 times as high as Everest.",
+    "source": {
+      "name": "Wikipedia – Olympus Mons",
+      "url": "https://en.wikipedia.org/wiki/Olympus_Mons"
+    }
+  },
+  {
+    "id": "human-walking-speed",
+    "category": "Human Body",
+    "prompt": "What is a typical adult's comfortable walking speed?",
+    "unit": "kilometers per hour",
+    "answer": 5,
+    "sigma": 0.25,
+    "fact": "About 5 km/h (1.4 m/s), or roughly 12 minutes per kilometer.",
+    "source": {
+      "name": "Bohannon, Age and Ageing (1997) – Comfortable and maximum walking speed",
+      "url": "https://academic.oup.com/ageing/article/26/1/15/40562"
+    }
+  },
+  {
+    "id": "brain-energy-share",
+    "category": "Human Body",
+    "prompt": "The brain is about 2% of body weight. What percentage of the body's resting energy does it use?",
+    "unit": "%",
+    "answer": 20,
+    "sigma": 0.3,
+    "fact": "About 20%. That's roughly 20 watts, the power of a dim light bulb.",
+    "source": {
+      "name": "Raichle & Gusnard, PNAS (2002) – Appraising the brain's energy budget",
+      "url": "https://www.pnas.org/doi/10.1073/pnas.172399499"
+    }
+  },
+  {
+    "id": "red-blood-cell-lifespan",
+    "category": "Human Body",
+    "prompt": "About how many days does a human red blood cell live?",
+    "unit": "days",
+    "answer": 120,
+    "sigma": 0.3,
+    "fact": "About 120 days. Your body makes about 2 million new red blood cells every second.",
+    "source": {
+      "name": "Wikipedia – Red blood cell",
+      "url": "https://en.wikipedia.org/wiki/Red_blood_cell"
+    }
+  },
+  {
+    "id": "us-hospitals",
+    "category": "Society",
+    "prompt": "About how many hospitals are there in the United States?",
+    "unit": "hospitals",
+    "answer": 6100,
+    "fact": "About 6,100, according to the American Hospital Association.",
+    "source": {
+      "name": "American Hospital Association – Fast Facts on U.S. Hospitals",
+      "url": "https://www.aha.org/statistics/fast-facts-us-hospitals"
+    }
+  },
+  {
+    "id": "nyc-subway-stations",
+    "category": "Society",
+    "prompt": "How many stations does the New York City Subway have?",
+    "unit": "stations",
+    "answer": 472,
+    "sigma": 0.3,
+    "fact": "472 stations, the most of any rapid transit system in the world, and it runs 24/7.",
+    "source": {
+      "name": "MTA – Subway and bus facts",
+      "url": "https://www.mta.info/agency/new-york-city-transit/subway-bus-facts-2019"
+    }
+  },
+  {
+    "id": "library-of-congress-items",
+    "category": "Society",
+    "prompt": "About how many items are in the Library of Congress collections?",
+    "unit": "items",
+    "answer": 178000000,
+    "sigma": 0.4,
+    "fact": "More than 175 million items, including books, maps, recordings and manuscripts, on about 1,350 km of shelving.",
+    "source": {
+      "name": "Library of Congress – General Information",
+      "url": "https://www.loc.gov/about/general-information/"
+    }
+  },
+  {
+    "id": "louvre-artworks",
+    "category": "Society",
+    "prompt": "About how many works of art are on display at the Louvre?",
+    "unit": "works",
+    "answer": 35000,
+    "fact": "About 35,000 works on display, out of a collection of nearly 500,000.",
+    "source": {
+      "name": "Musée du Louvre – Collections",
+      "url": "https://www.louvre.fr/en/explore"
+    }
+  },
+  {
+    "id": "eiffel-visitors",
+    "category": "Society",
+    "prompt": "About how many people visit the Eiffel Tower each year?",
+    "unit": "visitors",
+    "answer": 6000000,
+    "sigma": 0.3,
+    "fact": "About 6 million a year, and over 300 million since it opened in 1889.",
+    "source": {
+      "name": "Official Eiffel Tower website – Figures",
+      "url": "https://www.toureiffel.paris/en/the-monument/key-figures"
+    }
+  },
+  {
+    "id": "us-coffee-cups-day",
+    "category": "Food",
+    "prompt": "About how many cups of coffee does the average American coffee drinker have per day?",
+    "unit": "cups",
+    "answer": 3,
+    "sigma": 0.3,
+    "fact": "About 3 cups, and about two-thirds of American adults drink coffee every day.",
+    "source": {
+      "name": "National Coffee Association – National Coffee Data Trends",
+      "url": "https://www.ncausa.org/Research-Trends/Market-Research"
+    }
+  },
+  {
+    "id": "chocolate-cacao-beans",
+    "category": "Food",
+    "prompt": "About how many cacao beans are in a single cacao pod?",
+    "unit": "beans",
+    "answer": 40,
+    "sigma": 0.3,
+    "fact": "About 30–50 beans. It takes about 400 beans to make one pound of chocolate.",
+    "source": {
+      "name": "Wikipedia – Cocoa bean",
+      "url": "https://en.wikipedia.org/wiki/Cocoa_bean"
+    }
+  },
+  {
+    "id": "egg-hen-year",
+    "category": "Food",
+    "prompt": "About how many eggs does a modern commercial laying hen produce per year?",
+    "unit": "eggs",
+    "answer": 300,
+    "sigma": 0.3,
+    "fact": "About 300 a year, far more than the 12–20 eggs a year of its wild ancestor, the red junglefowl.",
+    "source": {
+      "name": "USDA NASS – Chickens and Eggs",
+      "url": "https://www.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/Chickens_and_Eggs/"
+    }
+  },
+  {
+    "id": "potato-chips-us",
+    "category": "Food",
+    "prompt": "How many pounds of potatoes does it take to make one pound of potato chips?",
+    "unit": "pounds of potatoes",
+    "answer": 4,
+    "sigma": 0.3,
+    "fact": "About 4 pounds, because potatoes are about 80% water.",
+    "source": {
+      "name": "Potatoes USA – Potato facts",
+      "url": "https://potatogoodness.com/potato-fun-facts-history/"
+    }
+  },
+  {
+    "id": "pizza-slices-second",
+    "category": "Food",
+    "prompt": "About how many slices of pizza do Americans eat every second?",
+    "unit": "slices",
+    "answer": 350,
+    "sigma": 0.4,
+    "fact": "About 350 slices per second, or roughly 3 billion pizzas a year.",
+    "source": {
+      "name": "Library of Congress – Everyday Mysteries: Pizza",
+      "url": "https://www.loc.gov/everyday-mysteries/food-and-nutrition/item/who-invented-pizza/"
+    }
+  },
+  {
+    "id": "credit-card-length",
+    "category": "Everyday",
+    "prompt": "How long is a standard credit card?",
+    "unit": "millimeters",
+    "answer": 85.6,
+    "sigma": 0.2,
+    "fact": "85.60 mm × 53.98 mm, set by the ISO/IEC 7810 ID-1 standard. A handy pocket ruler.",
+    "source": {
+      "name": "ISO/IEC 7810 – Identification cards",
+      "url": "https://www.iso.org/standard/70483.html"
+    }
+  },
+  {
+    "id": "us-mail-pieces",
+    "category": "Everyday",
+    "prompt": "About how many pieces of mail does the U.S. Postal Service handle in a year?",
+    "unit": "pieces of mail",
+    "answer": 112000000000,
+    "sigma": 0.3,
+    "fact": "About 112 billion pieces, roughly 300 million a day.",
+    "source": {
+      "name": "USPS – Postal Facts",
+      "url": "https://facts.usps.com/"
+    }
+  },
+  {
+    "id": "toilet-paper-lifetime",
+    "category": "Everyday",
+    "prompt": "About how many trees' worth of wood does one person's lifetime of toilet paper use? (Assume about 1 tree per 1,000 rolls and 100 rolls per year for 80 years.)",
+    "unit": "trees",
+    "answer": 8,
+    "sigma": 0.35,
+    "fact": "100 rolls × 80 years = 8,000 rolls, which is about 8 trees. That's a Fermi estimate built from the given assumptions.",
+    "source": {
+      "name": "Derived from the stated assumptions (100 × 80 ÷ 1,000)",
+      "url": "https://en.wikipedia.org/wiki/Fermi_problem"
+    }
+  },
+  {
+    "id": "us-dogs",
+    "category": "Society",
+    "prompt": "About how many pet dogs live in U.S. households?",
+    "unit": "dogs",
+    "answer": 90000000,
+    "sigma": 0.3,
+    "fact": "Roughly 90 million, and about 45% of U.S. households have at least one dog.",
+    "source": {
+      "name": "AVMA – U.S. pet ownership statistics",
+      "url": "https://www.avma.org/resources-tools/reports-statistics/us-pet-ownership-statistics"
+    }
+  },
+  {
+    "id": "airline-passengers-year",
+    "category": "Society",
+    "prompt": "About how many airline passenger trips were taken worldwide in 2024?",
+    "unit": "passenger trips",
+    "answer": 4900000000,
+    "sigma": 0.3,
+    "fact": "About 4.9 billion, a new record after the pandemic dip.",
+    "source": {
+      "name": "IATA – Global Outlook for Air Transport",
+      "url": "https://www.iata.org/en/publications/economics/"
+    }
+  },
+  {
+    "id": "nfl-field-area",
+    "category": "Sports",
+    "prompt": "What is the total area of an American football field, including both end zones?",
+    "unit": "square feet",
+    "answer": 57600,
+    "sigma": 0.3,
+    "fact": "360 ft × 160 ft = 57,600 sq ft, about 1.32 acres.",
+    "source": {
+      "name": "Wikipedia – American football field",
+      "url": "https://en.wikipedia.org/wiki/American_football_field"
+    }
+  },
+  {
+    "id": "wimbledon-balls",
+    "category": "Sports",
+    "prompt": "About how many tennis balls are used during the two weeks of the Wimbledon Championships?",
+    "unit": "tennis balls",
+    "answer": 55000,
+    "sigma": 0.4,
+    "fact": "About 55,000. Balls are replaced after every 7–9 games.",
+    "source": {
+      "name": "Wimbledon – Facts and figures",
+      "url": "https://www.wimbledon.com/en_GB/atoz/faq_and_facts_and_figures.html"
+    }
+  },
+  {
+    "id": "nba-court-length",
+    "category": "Sports",
+    "prompt": "How long is an NBA basketball court?",
+    "unit": "feet",
+    "answer": 94,
+    "sigma": 0.2,
+    "fact": "94 ft long by 50 ft wide.",
+    "source": {
+      "name": "NBA – Official Rule Book (Rule 1)",
+      "url": "https://official.nba.com/rule-no-1-court-dimensions-equipment/"
+    }
+  },
+  {
+    "id": "gutenberg-bible-copies",
+    "category": "History",
+    "prompt": "About how many copies of the Gutenberg Bible were originally printed (c. 1455)?",
+    "unit": "copies",
+    "answer": 180,
+    "sigma": 0.3,
+    "fact": "About 180 copies (some sources say 158). Only 49 are known to survive, some of them incomplete.",
+    "source": {
+      "name": "Britannica – Gutenberg Bible",
+      "url": "https://www.britannica.com/topic/Gutenberg-Bible"
+    }
+  },
+  {
+    "id": "colosseum-capacity",
+    "category": "History",
+    "prompt": "About how many spectators could the Roman Colosseum hold?",
+    "unit": "spectators",
+    "answer": 50000,
+    "sigma": 0.3,
+    "fact": "About 50,000. It opened in 80 CE with 100 days of games.",
+    "source": {
+      "name": "Britannica – Colosseum",
+      "url": "https://www.britannica.com/topic/Colosseum"
+    }
+  },
+  {
+    "id": "magellan-voyage",
+    "category": "History",
+    "prompt": "Magellan's expedition left Spain with about 270 men in 1519. How many returned in 1522 on the one surviving ship?",
+    "unit": "men",
+    "answer": 18,
+    "sigma": 0.3,
+    "fact": "Just 18 men returned on the Victoria. Magellan himself was killed in the Philippines in 1521.",
+    "source": {
+      "name": "Britannica – Ferdinand Magellan",
+      "url": "https://www.britannica.com/biography/Ferdinand-Magellan"
+    }
+  },
+  {
+    "id": "ww2-liberty-ships",
+    "category": "History",
+    "prompt": "About how many Liberty cargo ships did the United States build during World War II?",
+    "unit": "ships",
+    "answer": 2710,
+    "sigma": 0.3,
+    "fact": "2,710 ships. At peak production one was finished about every 2–3 days.",
+    "source": {
+      "name": "Wikipedia – Liberty ship",
+      "url": "https://en.wikipedia.org/wiki/Liberty_ship"
+    }
+  },
+  {
+    "id": "us-constitution-words",
+    "category": "History",
+    "prompt": "About how many words are in the original U.S. Constitution, not counting amendments?",
+    "unit": "words",
+    "answer": 4400,
+    "sigma": 0.3,
+    "fact": "About 4,400 words, making it the shortest written national constitution still in use.",
+    "source": {
+      "name": "National Archives – The Constitution: How Did it Happen?",
+      "url": "https://www.archives.gov/founding-docs/constitution/how-did-it-happen"
+    }
+  },
+  {
+    "id": "lifetime-asleep",
+    "category": "Human Body",
+    "prompt": "If you sleep 8 hours a night, how many years of an 80-year life would you spend asleep?",
+    "unit": "years",
+    "answer": 26.7,
+    "sigma": 0.25,
+    "fact": "8/24 × 80 ≈ 26.7 years, a third of your life.",
+    "source": {
+      "name": "Derived: 80 years × (8 ÷ 24)",
+      "url": "https://en.wikipedia.org/wiki/Fermi_problem"
+    }
+  },
+  {
+    "id": "earth-circumference",
+    "category": "Earth",
+    "prompt": "What is Earth's circumference at the equator?",
+    "unit": "kilometers",
+    "answer": 40075,
+    "sigma": 0.3,
+    "fact": "About 40,075 km. The meter was originally defined as one ten-millionth of the distance from the North Pole to the equator.",
+    "source": {
+      "name": "NASA – Earth Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+    }
+  },
+  {
+    "id": "earth-rotation-speed",
+    "category": "Earth",
+    "prompt": "How fast is a person standing on the equator moving because of Earth's rotation?",
+    "unit": "kilometers per hour",
+    "answer": 1670,
+    "sigma": 0.3,
+    "fact": "About 1,670 km/h, which is 40,075 km every 24 hours.",
+    "source": {
+      "name": "NASA – Earth Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+    }
+  },
+  {
+    "id": "earth-orbital-speed",
+    "category": "Space",
+    "prompt": "How fast does Earth travel in its orbit around the Sun?",
+    "unit": "kilometers per second",
+    "answer": 29.8,
+    "sigma": 0.3,
+    "fact": "About 29.8 km/s, or about 107,000 km/h.",
+    "source": {
+      "name": "NASA – Earth Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+    }
+  },
+  {
+    "id": "mount-kilimanjaro",
+    "category": "Earth",
+    "prompt": "How tall is Mount Kilimanjaro, Africa's highest peak?",
+    "unit": "meters",
+    "answer": 5895,
+    "sigma": 0.3,
+    "fact": "5,895 m, the world's tallest free-standing mountain.",
+    "source": {
+      "name": "UNESCO World Heritage – Kilimanjaro National Park",
+      "url": "https://whc.unesco.org/en/list/403/"
+    }
+  },
+  {
+    "id": "dead-sea-salinity",
+    "category": "Earth",
+    "prompt": "About how many times saltier than the ocean is the Dead Sea?",
+    "unit": "times",
+    "answer": 9.6,
+    "sigma": 0.3,
+    "fact": "About 9.6 times (about 34% salt), which is why swimmers float so easily.",
+    "source": {
+      "name": "Britannica – Dead Sea",
+      "url": "https://www.britannica.com/place/Dead-Sea"
+    }
+  },
+  {
+    "id": "volcanoes-active",
+    "category": "Earth",
+    "prompt": "About how many potentially active volcanoes are there on land worldwide?",
+    "unit": "volcanoes",
+    "answer": 1350,
+    "sigma": 0.3,
+    "fact": "About 1,350, and about 500 have erupted in recorded history.",
+    "source": {
+      "name": "USGS – How many active volcanoes are there on Earth?",
+      "url": "https://www.usgs.gov/faqs/how-many-active-volcanoes-are-there-earth"
+    }
+  },
+  {
+    "id": "amazon-rainforest-area",
+    "category": "Earth",
+    "prompt": "About how large is the Amazon rainforest?",
+    "unit": "square kilometers",
+    "answer": 5500000,
+    "sigma": 0.3,
+    "fact": "About 5.5 million km², about 60% of it in Brazil.",
+    "source": {
+      "name": "Britannica – Amazon Rainforest",
+      "url": "https://www.britannica.com/place/Amazon-Rainforest"
+    }
+  },
+  {
+    "id": "smartphones-shipped",
+    "category": "Technology",
+    "prompt": "How many smartphones were shipped worldwide in 2024?",
+    "unit": "smartphones",
+    "answer": 1220000000,
+    "sigma": 0.3,
+    "fact": "About 1.22 billion, roughly one for every 6–7 people on Earth in a single year.",
+    "source": {
+      "name": "IDC – Worldwide Smartphone Shipments 2024",
+      "url": "https://www.idc.com/promo/smartphone-market-share"
+    }
+  },
+  {
+    "id": "first-hard-drive",
+    "category": "Technology",
+    "prompt": "IBM's first hard drive, the 350 Disk Storage Unit (1956), stored how many megabytes?",
+    "unit": "megabytes",
+    "answer": 3.75,
+    "sigma": 0.4,
+    "fact": "About 3.75 MB on fifty 24-inch platters, in a cabinet the size of two refrigerators.",
+    "source": {
+      "name": "IBM – The IBM 350 RAMAC disk file",
+      "url": "https://www.ibm.com/history/ramac"
+    }
+  },
+  {
+    "id": "gps-satellites",
+    "category": "Technology",
+    "prompt": "How many satellites does the U.S. GPS constellation need to provide full worldwide coverage?",
+    "unit": "satellites",
+    "answer": 24,
+    "sigma": 0.25,
+    "fact": "24, in six orbital planes. The constellation usually has about 31 working satellites for redundancy.",
+    "source": {
+      "name": "GPS.gov – Space Segment",
+      "url": "https://www.gps.gov/space-segment"
+    }
+  },
+  {
+    "id": "gps-altitude",
+    "category": "Technology",
+    "prompt": "At what altitude do GPS satellites orbit?",
+    "unit": "kilometers",
+    "answer": 20200,
+    "sigma": 0.3,
+    "fact": "About 20,200 km, completing two orbits per day.",
+    "source": {
+      "name": "GPS.gov – Space Segment",
+      "url": "https://www.gps.gov/space-segment"
+    }
+  },
+  {
+    "id": "type-war-and-peace",
+    "category": "Technology",
+    "prompt": "A typical person types about 40 words per minute. About how many hours would it take to type the roughly 580,000 words of 'War and Peace'?",
+    "unit": "hours",
+    "answer": 242,
+    "sigma": 0.3,
+    "fact": "580,000 ÷ 40 ≈ 14,500 minutes, about 242 hours, or six 40-hour work weeks.",
+    "source": {
+      "name": "Derived: 580,000 words ÷ 40 wpm ÷ 60",
+      "url": "https://en.wikipedia.org/wiki/Fermi_problem"
+    }
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "name": "daily-fermi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A daily estimation game: three Fermi questions a day, scored on a log scale.",
+  "scripts": {
+    "dev": "next dev",
+    "prebuild": "node scripts/validate-questions.mjs",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "validate": "node scripts/validate-questions.mjs",
+    "check-sources": "node scripts/check-sources.mjs",
+    "sources-doc": "node scripts/generate-sources-doc.mjs"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "dependencies": {
+    "next": "^16.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
