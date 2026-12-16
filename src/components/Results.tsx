@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import { formatDateKey, nextResetAt } from "@/lib/date";
 import { bucketIndex, summarize, type DistributionSummary, type ScoreCounts } from "@/lib/distribution";
 import { formatFriendly } from "@/lib/format";
-import { rankTitle, verdict } from "@/lib/scoring";
+import { verdict } from "@/lib/scoring";
 import { getClientId, saveRecord, type GameRecord } from "@/lib/storage";
 import { useCountUp, useNow } from "./hooks";
 
@@ -85,9 +85,9 @@ export function Results({
         return;
       }
       await navigator.clipboard.writeText(text);
-      setToast("Results copied to clipboard");
+      setToast("Copied");
     } catch (err) {
-      if ((err as Error)?.name !== "AbortError") setToast("Couldn't share. Try copying manually.");
+      if ((err as Error)?.name !== "AbortError") setToast("Couldn't copy");
     }
   };
 
@@ -107,29 +107,26 @@ export function Results({
         </p>
         <h2 id="results-heading" ref={headingRef} tabIndex={-1} style={{ outline: "none", marginTop: "0.5rem" }}>
           <span className="sr-only">
-            Your score: {record.total} out of 300. {rankTitle(record.total)}.
+            Your score: {record.total} out of 300.
           </span>
           <span className="score-total tabular" aria-hidden="true">
             {shownTotal}
             <small> / 300</small>
           </span>
         </h2>
-        <p className="rank" aria-hidden="true">
-          {rankTitle(record.total)}
-        </p>
         <div className="actions" style={{ justifyContent: "center", marginTop: "1.25rem" }}>
           <button type="button" className="btn" onClick={share}>
-            Share results <span aria-hidden="true">↗</span>
+            Share
           </button>
           <Link href="/history" className="btn btn-secondary">
-            My history
+            History
           </Link>
         </div>
       </section>
 
       <section className="card stack rise" style={{ ["--d" as string]: 1 }} aria-labelledby="rank-heading">
         <h2 id="rank-heading" className="display-m">
-          How everyone did today
+          Today&apos;s scores
         </h2>
         {dist.status === "loading" && (
           <p className="muted" aria-live="polite">
@@ -138,8 +135,7 @@ export function Results({
         )}
         {dist.status === "error" && (
           <p className="muted" role="status">
-            We couldn&apos;t reach the scoreboard right now. Your result is saved on this device. Check back later to
-            see how you rank.
+            Couldn&apos;t load today&apos;s scores. Your result is still saved.
           </p>
         )}
         {summary && <Distribution summary={summary} myScore={record.total} />}
@@ -178,7 +174,6 @@ export function Results({
           Next puzzle in
         </h2>
         <Countdown onDone={onNewDay} />
-        <p className="hint">New questions unlock at midnight Eastern Time.</p>
       </section>
 
       {toast && (
@@ -196,7 +191,7 @@ function Distribution({ summary, myScore }: { summary: DistributionSummary; mySc
   const others = summary.players - 1;
   const headline =
     summary.percentile === null
-      ? "You're the first to finish today! Check back later to see how you compare."
+      ? "You're the first to finish today."
       : `You scored higher than ${summary.percentile}% of the ${others.toLocaleString("en-US")} other ${
           others === 1 ? "player" : "players"
         } today.`;

@@ -72,7 +72,7 @@ export function Reveal({
 
       <div className="compare">
         <div className="stat">
-          <p className="stat-label">Your estimate</p>
+          <p className="stat-label">Your guess</p>
           <p className="stat-value tabular">{formatFriendly(guess)}</p>
         </div>
         <div className="stat">
@@ -93,7 +93,7 @@ export function Reveal({
       </p>
 
       <button type="button" className="btn btn-block" onClick={onNext}>
-        {isLast ? "See my results" : "Next question"} <span aria-hidden="true">→</span>
+        {isLast ? "See results" : "Next question"} <span aria-hidden="true">→</span>
       </button>
     </section>
   );
@@ -160,12 +160,12 @@ export function LogRuler({ guess, answer, sigma, unit }: { guess: number; answer
           <i className="key key-answer" aria-hidden="true" /> Answer
         </span>
         <span>
-          <i className="key key-guess" aria-hidden="true" /> Your estimate
+          <i className="key key-guess" aria-hidden="true" /> Your guess
         </span>
         <span>
           <i className="key key-band" aria-hidden="true" /> Close zone (60+ pts)
         </span>
-        <span>Each tick is {step === 1 ? "10×" : `10${superscript(step)}×`} the last</span>
+        <span>Ticks are {step === 1 ? "10×" : `10${superscript(step)}×`} apart</span>
       </figcaption>
     </figure>
   );

@@ -29,32 +29,32 @@ export const HowToPlay = forwardRef<HTMLDialogElement>(function HowToPlay(_, ref
           </button>
         </div>
         <p>
-          A <strong>Fermi problem</strong> asks you to estimate something that sounds impossible to know, like how
-          many Earths fit inside the Sun, using reasoning and rough numbers.
+          A Fermi problem is a question you can&apos;t look up but can reason your way to with rough numbers, like how
+          many Earths fit inside the Sun.
         </p>
         <ol className="steps">
           <li>
             <span className="step-num" aria-hidden="true">1</span>
-            <span>Every day at <strong>midnight Eastern Time</strong> there are three new questions, the same for every player.</span>
+            <span>Three new questions every day at midnight Eastern. Everyone gets the same ones.</span>
           </li>
           <li>
             <span className="step-num" aria-hidden="true">2</span>
             <span>
-              Type your best estimate. Shorthand works: <code>2.5k</code>, <code>3 million</code>, <code>4e9</code>, or
-              pick a multiplier from the list.
+              Type a number. <code>2.5k</code>, <code>3 million</code> and <code>4e9</code> all work, or pick a
+              multiplier from the dropdown.
             </span>
           </li>
           <li>
             <span className="step-num" aria-hidden="true">3</span>
-            <span>Each estimate locks in once you submit it. You get up to 100 points per question, 300 per day.</span>
+            <span>You can&apos;t change a guess after submitting it. Each question is worth up to 100 points.</span>
           </li>
         </ol>
         <h3 className="display-m" style={{ fontSize: "1.2rem" }}>
           Scoring
         </h3>
         <p>
-          What counts is <strong>how many times off</strong> you are, not the raw difference. Guessing twice the
-          answer scores the same as guessing half of it. A typical question scores like this:
+          Scoring goes by ratio, not difference: guessing double the answer scores the same as guessing half. For a
+          typical question:
         </p>
         <table className="table">
           <caption className="sr-only">Points for a typical question by how many times off the estimate is</caption>
@@ -76,16 +76,15 @@ export const HowToPlay = forwardRef<HTMLDialogElement>(function HowToPlay(_, ref
           </tbody>
         </table>
         <p className="muted">
-          Questions with well-known answers are scored more strictly. Wildly uncertain ones, like astronomical
-          numbers, are scored more generously. The green band on each answer&apos;s ruler shows that question&apos;s
-          &ldquo;close&rdquo; zone.
+          Some questions are graded tighter than others. The green band on the answer ruler is the range worth 60+
+          points.
         </p>
         <p className="muted">
-          No account is needed. Your history stays in this browser. Only an anonymous total score is sent so you can
-          see how you rank against everyone else today.
+          No account needed. Your history is stored in this browser. Your guesses are sent anonymously to build the
+          daily score chart.
         </p>
         <button type="button" className="btn btn-block" onClick={close}>
-          Got it
+          Close
         </button>
       </div>
     </dialog>

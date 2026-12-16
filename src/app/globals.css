@@ -778,17 +778,6 @@ main {
   color: var(--ink-soft);
   letter-spacing: 0;
 }
-.rank {
-  display: inline-block;
-  margin-top: 0.5rem;
-  padding: 0.3rem 0.9rem;
-  border: var(--border);
-  border-radius: 999px;
-  background: var(--sun);
-  color: #1c1838;
-  font-weight: 700;
-  transform: rotate(-1.5deg);
-}
 .result-list {
   list-style: none;
   margin: 0;

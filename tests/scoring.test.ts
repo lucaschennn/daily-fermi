@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { DEFAULT_SIGMA, missFactor, rankTitle, scoreGuess, verdict } from "@/lib/scoring";
+import { DEFAULT_SIGMA, missFactor, scoreGuess, verdict } from "@/lib/scoring";
 
 describe("scoreGuess", () => {
   it("gives 100 for an exact answer", () => {
@@ -31,7 +31,7 @@ describe("scoreGuess", () => {
   });
 });
 
-describe("missFactor / verdict / rank", () => {
+describe("missFactor / verdict", () => {
   it("reports direction and factor", () => {
     expect(missFactor(300, 100)).toEqual({ factor: 3, direction: "high" });
     expect(missFactor(25, 100)).toEqual({ factor: 4, direction: "low" });
@@ -43,9 +43,5 @@ describe("missFactor / verdict / rank", () => {
     expect(verdict(50).tone).toBe("ok");
     expect(verdict(15).tone).toBe("poor");
     expect(verdict(2).tone).toBe("miss");
-  });
-  it("titles totals", () => {
-    expect(rankTitle(300)).toBe("Fermi Laureate");
-    expect(rankTitle(0)).toBe("Bold Guesser");
   });
 });

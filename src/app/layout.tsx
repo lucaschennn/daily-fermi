@@ -17,13 +17,13 @@ const body = Atkinson_Hyperlegible({
 });
 
 export const metadata: Metadata = {
-  title: "Daily Fermi — estimate anything",
+  title: "Daily Fermi",
   description:
-    "A daily estimation game. Three Fermi questions a day, scored by how many times off you are. New puzzle every midnight Eastern.",
+    "Three estimation questions a day. New puzzle at midnight Eastern.",
   applicationName: "Daily Fermi",
   openGraph: {
     title: "Daily Fermi",
-    description: "Three Fermi questions a day. How close can you get?",
+    description: "Three estimation questions a day.",
     type: "website",
   },
 };
@@ -51,7 +51,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <footer className="site-footer">
           <div className="container">
             <p>
-              A new puzzle unlocks every day at midnight Eastern Time. Every answer cites its source.
+              New puzzle every day at midnight Eastern.
             </p>
           </div>
         </footer>

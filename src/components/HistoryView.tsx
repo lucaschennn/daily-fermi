@@ -31,13 +31,12 @@ export function HistoryView() {
     <div className="stack" style={{ ["--gap" as string]: "1.5rem" }}>
       <header className="rise">
         <h1 className="display-l">Your history</h1>
-        <p className="muted">Saved in this browser only. Nothing here leaves your device.</p>
+        <p className="muted">Stored in this browser.</p>
       </header>
 
       {games.length === 0 ? (
         <section className="card empty rise stack">
           <p className="display-m">No games yet</p>
-          <p className="muted">Finish today&apos;s puzzle and it will show up here.</p>
           <p>
             <Link href="/" className="btn">
               Play today&apos;s puzzle
@@ -133,13 +132,13 @@ export function HistoryView() {
               type="button"
               className="btn btn-ghost btn-small"
               onClick={() => {
-                if (window.confirm("Delete all of your saved games from this browser? This can't be undone.")) {
+                if (window.confirm("Delete all saved games? This can't be undone.")) {
                   clearHistory();
                   refresh();
                 }
               }}
             >
-              Clear my history
+              Clear history
             </button>
           </section>
         </>

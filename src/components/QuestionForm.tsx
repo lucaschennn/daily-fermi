@@ -40,8 +40,8 @@ export function QuestionForm({
     if (!valid || value === null) {
       setError(
         text.trim() === ""
-          ? "Enter an estimate first. Any positive number works."
-          : "That isn't a number we can read. Try something like 250, 3.5 million or 4e9.",
+          ? "Enter a number."
+          : "Couldn't read that. Try 250, 3.5 million or 4e9.",
       );
       inputRef.current?.focus();
       return;
@@ -67,7 +67,7 @@ export function QuestionForm({
 
       <div>
         <label className="field-label" htmlFor={`${id}-estimate`}>
-          Your estimate, in <span style={{ color: "var(--primary)" }}>{question.unit}</span>
+          Answer in <span style={{ color: "var(--primary)" }}>{question.unit}</span>
         </label>
         <div className="estimate-row">
           <input
@@ -135,19 +135,19 @@ export function QuestionForm({
       )}
 
       <p id={`${id}-hint`} className="hint">
-        Shorthand works too: <code>40k</code>, <code>2.5 million</code>, <code>3e9</code>, <code>6 x 10^23</code>.
+        Also accepts <code>40k</code>, <code>2.5 million</code>, <code>3e9</code>, <code>6 x 10^23</code>.
       </p>
 
       <output id={`${id}-preview`} className="preview" aria-live="polite" htmlFor={`${id}-estimate ${id}-scale`}>
         {full ? (
           <>
-            You&apos;re guessing <strong className="tabular">{full}</strong> {question.unit}
+            Your guess: <strong className="tabular">{full}</strong> {question.unit}
             {friendly && friendly !== full ? <span className="muted"> ({friendly})</span> : null}
           </>
         ) : text.trim() ? (
-          <span className="muted">Keep typing: we can&apos;t read that as a number yet.</span>
+          <span className="muted">Not a number yet</span>
         ) : (
-          <span className="muted">Your estimate will appear here.</span>
+          <span aria-hidden="true">&nbsp;</span>
         )}
       </output>
 
@@ -158,7 +158,7 @@ export function QuestionForm({
       )}
 
       <button type="submit" className="btn btn-block">
-        Lock in estimate <span aria-hidden="true">🔒</span>
+        Submit
       </button>
     </form>
   );

@@ -31,19 +31,9 @@ export function missFactor(guess: number, answer: number): { factor: number; dir
 export type Tone = "great" | "good" | "ok" | "poor" | "miss";
 
 export function verdict(points: number): { label: string; tone: Tone; emoji: string } {
-  if (points >= 95) return { label: "Bullseye!", tone: "great", emoji: "🎯" };
-  if (points >= 70) return { label: "Very close", tone: "good", emoji: "🟢" };
-  if (points >= 40) return { label: "Same ballpark", tone: "ok", emoji: "🟡" };
-  if (points >= 10) return { label: "Right neighborhood", tone: "poor", emoji: "🟠" };
+  if (points >= 95) return { label: "Bullseye", tone: "great", emoji: "🎯" };
+  if (points >= 70) return { label: "Close", tone: "good", emoji: "🟢" };
+  if (points >= 40) return { label: "Not bad", tone: "ok", emoji: "🟡" };
+  if (points >= 10) return { label: "Off", tone: "poor", emoji: "🟠" };
   return { label: "Way off", tone: "miss", emoji: "🔴" };
-}
-
-export function rankTitle(total: number, max = 300): string {
-  const r = total / max;
-  if (r >= 0.9) return "Fermi Laureate";
-  if (r >= 0.75) return "Order-of-Magnitude Oracle";
-  if (r >= 0.55) return "Back-of-the-Envelope Pro";
-  if (r >= 0.35) return "Promising Estimator";
-  if (r >= 0.15) return "Ballpark Wanderer";
-  return "Bold Guesser";
 }

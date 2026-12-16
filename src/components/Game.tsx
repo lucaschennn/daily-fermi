@@ -167,13 +167,13 @@ function Intro({
     <div className="stack" style={{ ["--gap" as string]: "1.5rem" }}>
       <section className="hero rise" aria-labelledby="hero-title">
         <p className="date-badge">
-          <span aria-hidden="true">📅</span> Puzzle #{number} · {formatDateKey(date)}
+          Puzzle #{number} · {formatDateKey(date)}
         </p>
         <h1 id="hero-title" className="display-xl" style={{ marginTop: "1rem" }}>
           Estimate <span>anything.</span>
         </h1>
         <p className="hero-sub">
-          Three questions. No calculators, no searching. Just your gut, some rough numbers and a little arithmetic.
+          Three questions a day. Work them out in your head, no looking things up.
         </p>
       </section>
 
@@ -193,25 +193,24 @@ function Intro({
           <li>
             <span className="step-num" aria-hidden="true">1</span>
             <span>
-              <strong>Read the question</strong> and estimate the answer in the unit shown.
+              Estimate the answer in the unit given.
             </span>
           </li>
           <li>
             <span className="step-num" aria-hidden="true">2</span>
             <span>
-              <strong>Lock in your estimate.</strong> You can&apos;t change it afterward.
+              Once you submit a guess, it&apos;s final.
             </span>
           </li>
           <li>
             <span className="step-num" aria-hidden="true">3</span>
             <span>
-              <strong>Score up to 100 points</strong> per question based on how many times off you are. Then see how
-              you rank today.
+              Up to 100 points per question, depending on how far off you are.
             </span>
           </li>
         </ol>
         <button type="button" className="btn btn-block" onClick={onStart}>
-          {answered > 0 ? `Resume: question ${answered + 1} of ${QUESTIONS_PER_DAY}` : "Start today's puzzle"}
+          {answered > 0 ? `Continue (question ${answered + 1} of ${QUESTIONS_PER_DAY})` : "Start"}
           <span aria-hidden="true">→</span>
         </button>
       </section>

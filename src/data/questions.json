@@ -102,7 +102,7 @@
     "prompt": "What is the temperature of the Sun's visible surface (photosphere)?",
     "unit": "°C",
     "answer": 5500,
-    "fact": "Oddly, the Sun's outer atmosphere (the corona) is far hotter, reaching over 1 million °C.",
+    "fact": "The Sun's outer atmosphere (the corona) is far hotter, reaching over 1 million °C.",
     "source": {
       "name": "NASA Science – Sun Facts",
       "url": "https://science.nasa.gov/sun/facts/"
@@ -287,7 +287,7 @@
     "prompt": "What is the average depth of the ocean?",
     "unit": "meters",
     "answer": 3682,
-    "fact": "About 3.7 km. Most of the seafloor is a vast abyssal plain.",
+    "fact": "About 3.7 km. Most of the seafloor is flat abyssal plain.",
     "source": {
       "name": "NOAA Ocean Exploration – How deep is the ocean?",
       "url": "https://oceanexplorer.noaa.gov/facts/ocean-depth.html"
