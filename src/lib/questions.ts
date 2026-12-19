@@ -9,6 +9,13 @@ export interface Question {
   /** Stable slug. Never change an id once it has been scheduled: history entries reference it. */
   id: string;
   category: string;
+  /**
+   * How a player gets to the answer:
+   * - reason: a short chain of everyday estimates (people × rate × time)
+   * - anchor: one widely known fact, then reasoning
+   * - recall: you know the specific fact or you guess
+   */
+  kind: "reason" | "anchor" | "recall";
   prompt: string;
   /** Unit the player answers in, e.g. "kilometers". */
   unit: string;

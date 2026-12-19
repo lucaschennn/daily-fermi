@@ -2,6 +2,7 @@
   {
     "id": "moon-distance",
     "category": "Space",
+    "kind": "anchor",
     "prompt": "What is the average distance from Earth to the Moon?",
     "unit": "kilometers",
     "answer": 384400,
@@ -14,6 +15,7 @@
   {
     "id": "earth-sun-distance",
     "category": "Space",
+    "kind": "anchor",
     "prompt": "What is the average distance from Earth to the Sun?",
     "unit": "kilometers",
     "answer": 149600000,
@@ -26,6 +28,7 @@
   {
     "id": "earths-in-sun",
     "category": "Space",
+    "kind": "anchor",
     "prompt": "Roughly how many Earths could fit inside the Sun by volume?",
     "unit": "Earths",
     "answer": 1300000,
@@ -38,6 +41,7 @@
   {
     "id": "sun-diameter",
     "category": "Space",
+    "kind": "recall",
     "prompt": "What is the diameter of the Sun?",
     "unit": "kilometers",
     "answer": 1392000,
@@ -50,6 +54,7 @@
   {
     "id": "mars-year",
     "category": "Space",
+    "kind": "anchor",
     "prompt": "How many Earth days long is one year on Mars?",
     "unit": "Earth days",
     "answer": 687,
@@ -63,6 +68,7 @@
   {
     "id": "sunlight-travel-time",
     "category": "Space",
+    "kind": "anchor",
     "prompt": "How long does sunlight take to travel from the Sun to Earth?",
     "unit": "seconds",
     "answer": 499,
@@ -75,6 +81,7 @@
   {
     "id": "iss-speed",
     "category": "Space",
+    "kind": "anchor",
     "prompt": "How fast does the International Space Station travel in orbit?",
     "unit": "kilometers per hour",
     "answer": 28000,
@@ -87,6 +94,7 @@
   {
     "id": "iss-altitude",
     "category": "Space",
+    "kind": "anchor",
     "prompt": "About how high above Earth's surface does the International Space Station orbit?",
     "unit": "kilometers",
     "answer": 400,
@@ -99,6 +107,7 @@
   {
     "id": "sun-surface-temp",
     "category": "Space",
+    "kind": "recall",
     "prompt": "What is the temperature of the Sun's visible surface (photosphere)?",
     "unit": "°C",
     "answer": 5500,
@@ -111,6 +120,7 @@
   {
     "id": "universe-age",
     "category": "Space",
+    "kind": "recall",
     "prompt": "How old is the universe?",
     "unit": "years",
     "answer": 13800000000,
@@ -123,6 +133,7 @@
   {
     "id": "earth-age",
     "category": "Space",
+    "kind": "recall",
     "prompt": "How old is the Earth?",
     "unit": "years",
     "answer": 4540000000,
@@ -135,6 +146,7 @@
   {
     "id": "earth-diameter",
     "category": "Space",
+    "kind": "anchor",
     "prompt": "What is Earth's diameter at the equator?",
     "unit": "kilometers",
     "answer": 12756,
@@ -147,6 +159,7 @@
   {
     "id": "light-year",
     "category": "Space",
+    "kind": "anchor",
     "prompt": "How far does light travel in one year (one light-year)?",
     "unit": "kilometers",
     "answer": 9460000000000,
@@ -159,6 +172,7 @@
   {
     "id": "escape-velocity",
     "category": "Space",
+    "kind": "recall",
     "prompt": "What is Earth's escape velocity, the speed needed to leave Earth's gravity without further thrust?",
     "unit": "kilometers per second",
     "answer": 11.2,
@@ -172,6 +186,7 @@
   {
     "id": "moon-diameter",
     "category": "Space",
+    "kind": "anchor",
     "prompt": "What is the diameter of the Moon?",
     "unit": "kilometers",
     "answer": 3475,
@@ -184,6 +199,7 @@
   {
     "id": "jupiter-diameter",
     "category": "Space",
+    "kind": "recall",
     "prompt": "What is Jupiter's diameter at its equator?",
     "unit": "kilometers",
     "answer": 142984,
@@ -196,6 +212,7 @@
   {
     "id": "pluto-distance",
     "category": "Space",
+    "kind": "recall",
     "prompt": "What is Pluto's average distance from the Sun?",
     "unit": "kilometers",
     "answer": 5906000000,
@@ -208,6 +225,7 @@
   {
     "id": "apollo11-transit",
     "category": "Space",
+    "kind": "recall",
     "prompt": "How long did Apollo 11 take to travel from launch to entering lunar orbit?",
     "unit": "hours",
     "answer": 76,
@@ -220,6 +238,7 @@
   {
     "id": "moonwalkers",
     "category": "Space",
+    "kind": "recall",
     "prompt": "How many people have walked on the Moon?",
     "unit": "people",
     "answer": 12,
@@ -233,6 +252,7 @@
   {
     "id": "sun-luminosity",
     "category": "Space",
+    "kind": "recall",
     "prompt": "What is the Sun's total power output (luminosity)?",
     "unit": "watts",
     "answer": 3.828e+26,
@@ -246,6 +266,7 @@
   {
     "id": "earth-mass",
     "category": "Space",
+    "kind": "recall",
     "prompt": "What is the mass of the Earth?",
     "unit": "kilograms",
     "answer": 5.972e+24,
@@ -259,6 +280,7 @@
   {
     "id": "everest-height",
     "category": "Earth",
+    "kind": "recall",
     "prompt": "How tall is Mount Everest above sea level?",
     "unit": "meters",
     "answer": 8849,
@@ -272,6 +294,7 @@
   {
     "id": "challenger-deep",
     "category": "Earth",
+    "kind": "recall",
     "prompt": "How deep is the Challenger Deep, the deepest known point in the ocean?",
     "unit": "meters",
     "answer": 10935,
@@ -284,6 +307,7 @@
   {
     "id": "ocean-average-depth",
     "category": "Earth",
+    "kind": "recall",
     "prompt": "What is the average depth of the ocean?",
     "unit": "meters",
     "answer": 3682,
@@ -296,6 +320,7 @@
   {
     "id": "nile-length",
     "category": "Earth",
+    "kind": "recall",
     "prompt": "How long is the Nile River?",
     "unit": "kilometers",
     "answer": 6650,
@@ -308,6 +333,7 @@
   {
     "id": "earth-water-percent",
     "category": "Earth",
+    "kind": "anchor",
     "prompt": "What percentage of Earth's surface is covered by water?",
     "unit": "%",
     "answer": 71,
@@ -321,6 +347,7 @@
   {
     "id": "freshwater-percent",
     "category": "Earth",
+    "kind": "recall",
     "prompt": "What percentage of all water on Earth is fresh water?",
     "unit": "%",
     "answer": 2.5,
@@ -333,6 +360,7 @@
   {
     "id": "ocean-volume",
     "category": "Earth",
+    "kind": "reason",
     "prompt": "What is the total volume of water in Earth's oceans?",
     "unit": "cubic kilometers",
     "answer": 1335000000,
@@ -345,6 +373,7 @@
   {
     "id": "russia-area",
     "category": "Earth",
+    "kind": "anchor",
     "prompt": "What is the total area of Russia, the largest country?",
     "unit": "square kilometers",
     "answer": 17098242,
@@ -357,6 +386,7 @@
   {
     "id": "russia-time-zones",
     "category": "Earth",
+    "kind": "recall",
     "prompt": "How many time zones does Russia span?",
     "unit": "time zones",
     "answer": 11,
@@ -370,6 +400,7 @@
   {
     "id": "sahara-area",
     "category": "Earth",
+    "kind": "anchor",
     "prompt": "What is the area of the Sahara Desert?",
     "unit": "square kilometers",
     "answer": 9200000,
@@ -382,6 +413,7 @@
   {
     "id": "baikal-depth",
     "category": "Earth",
+    "kind": "recall",
     "prompt": "What is the maximum depth of Lake Baikal, the world's deepest lake?",
     "unit": "meters",
     "answer": 1642,
@@ -394,6 +426,7 @@
   {
     "id": "angel-falls",
     "category": "Earth",
+    "kind": "recall",
     "prompt": "How tall is Angel Falls in Venezuela, the world's highest uninterrupted waterfall?",
     "unit": "meters",
     "answer": 979,
@@ -406,6 +439,7 @@
   {
     "id": "lightning-per-second",
     "category": "Earth",
+    "kind": "anchor",
     "prompt": "About how many lightning flashes happen on Earth every second?",
     "unit": "flashes per second",
     "answer": 44,
@@ -418,6 +452,7 @@
   {
     "id": "earthquakes-per-year",
     "category": "Earth",
+    "kind": "recall",
     "prompt": "About how many detectable earthquakes happen worldwide each year?",
     "unit": "earthquakes",
     "answer": 500000,
@@ -431,6 +466,7 @@
   {
     "id": "trees-on-earth",
     "category": "Earth",
+    "kind": "reason",
     "prompt": "About how many trees are there on Earth?",
     "unit": "trees",
     "answer": 3040000000000,
@@ -444,6 +480,7 @@
   {
     "id": "atmosphere-mass",
     "category": "Earth",
+    "kind": "anchor",
     "prompt": "What is the total mass of Earth's atmosphere?",
     "unit": "kilograms",
     "answer": 5150000000000000000,
@@ -457,6 +494,7 @@
   {
     "id": "death-valley-record",
     "category": "Earth",
+    "kind": "recall",
     "prompt": "What is the highest air temperature ever officially recorded on Earth (Death Valley, 1913)?",
     "unit": "°F",
     "answer": 134,
@@ -470,6 +508,7 @@
   {
     "id": "sweden-islands",
     "category": "Earth",
+    "kind": "recall",
     "prompt": "How many islands does Sweden have?",
     "unit": "islands",
     "answer": 267570,
@@ -483,6 +522,7 @@
   {
     "id": "lightning-temperature",
     "category": "Earth",
+    "kind": "recall",
     "prompt": "How hot can a lightning bolt heat the surrounding air?",
     "unit": "°F",
     "answer": 50000,
@@ -495,6 +535,7 @@
   {
     "id": "lightning-voltage",
     "category": "Earth",
+    "kind": "recall",
     "prompt": "A typical lightning flash carries up to how many volts?",
     "unit": "volts",
     "answer": 300000000,
@@ -508,6 +549,7 @@
   {
     "id": "world-population",
     "category": "Society",
+    "kind": "anchor",
     "prompt": "What was the world's population in mid-2024?",
     "unit": "people",
     "answer": 8160000000,
@@ -521,6 +563,7 @@
   {
     "id": "us-population",
     "category": "Society",
+    "kind": "anchor",
     "prompt": "What was the population of the United States in 2024?",
     "unit": "people",
     "answer": 340100000,
@@ -534,6 +577,7 @@
   {
     "id": "canada-population",
     "category": "Society",
+    "kind": "anchor",
     "prompt": "What is the population of Canada?",
     "unit": "people",
     "answer": 41500000,
@@ -547,6 +591,7 @@
   {
     "id": "australia-population",
     "category": "Society",
+    "kind": "anchor",
     "prompt": "What is the population of Australia?",
     "unit": "people",
     "answer": 27200000,
@@ -560,6 +605,7 @@
   {
     "id": "iceland-population",
     "category": "Society",
+    "kind": "recall",
     "prompt": "What is the population of Iceland?",
     "unit": "people",
     "answer": 390000,
@@ -572,6 +618,7 @@
   {
     "id": "tokyo-population",
     "category": "Society",
+    "kind": "recall",
     "prompt": "What is the population of Tokyo Metropolis (the prefecture, not the wider metro area)?",
     "unit": "people",
     "answer": 14000000,
@@ -585,6 +632,7 @@
   {
     "id": "un-members",
     "category": "Society",
+    "kind": "anchor",
     "prompt": "How many member states does the United Nations have?",
     "unit": "countries",
     "answer": 193,
@@ -598,6 +646,7 @@
   {
     "id": "us-gdp-2024",
     "category": "Society",
+    "kind": "anchor",
     "prompt": "What was the U.S. gross domestic product (GDP) in 2024?",
     "unit": "US dollars",
     "answer": 29180000000000,
@@ -611,6 +660,7 @@
   {
     "id": "mcdonalds-restaurants",
     "category": "Society",
+    "kind": "reason",
     "prompt": "How many McDonald's restaurants are there worldwide?",
     "unit": "restaurants",
     "answer": 43000,
@@ -623,6 +673,7 @@
   {
     "id": "starbucks-stores",
     "category": "Society",
+    "kind": "reason",
     "prompt": "How many Starbucks stores are there worldwide?",
     "unit": "stores",
     "answer": 40000,
@@ -635,6 +686,7 @@
   {
     "id": "atl-passengers",
     "category": "Society",
+    "kind": "reason",
     "prompt": "How many passengers passed through Atlanta's Hartsfield-Jackson airport, the world's busiest, in 2024?",
     "unit": "passengers",
     "answer": 108000000,
@@ -647,6 +699,7 @@
   {
     "id": "vehicles-produced",
     "category": "Society",
+    "kind": "anchor",
     "prompt": "About how many motor vehicles (cars, trucks and buses) are produced worldwide each year?",
     "unit": "vehicles",
     "answer": 92000000,
@@ -660,6 +713,7 @@
   {
     "id": "languages-spoken",
     "category": "Society",
+    "kind": "recall",
     "prompt": "About how many living languages are spoken in the world today?",
     "unit": "languages",
     "answer": 7150,
@@ -672,6 +726,7 @@
   {
     "id": "us-national-parks",
     "category": "Society",
+    "kind": "recall",
     "prompt": "How many national parks are in the U.S. National Park System?",
     "unit": "national parks",
     "answer": 63,
@@ -685,6 +740,7 @@
   {
     "id": "us-public-roads",
     "category": "Society",
+    "kind": "anchor",
     "prompt": "How many miles of public roads are there in the United States?",
     "unit": "miles",
     "answer": 4190000,
@@ -697,6 +753,7 @@
   {
     "id": "births-per-year",
     "category": "Society",
+    "kind": "reason",
     "prompt": "About how many babies are born worldwide each year?",
     "unit": "births",
     "answer": 132000000,
@@ -710,6 +767,7 @@
   {
     "id": "us-currency-circulation",
     "category": "Society",
+    "kind": "anchor",
     "prompt": "What is the total value of U.S. paper currency in circulation?",
     "unit": "US dollars",
     "answer": 2300000000000,
@@ -722,6 +780,7 @@
   {
     "id": "dollar-bill-lifespan",
     "category": "Everyday",
+    "kind": "recall",
     "prompt": "How long does a U.S. $1 bill last in circulation, on average?",
     "unit": "years",
     "answer": 6.6,
@@ -734,6 +793,7 @@
   {
     "id": "penny-weight",
     "category": "Everyday",
+    "kind": "anchor",
     "prompt": "How much does a modern U.S. penny weigh?",
     "unit": "grams",
     "answer": 2.5,
@@ -747,6 +807,7 @@
   {
     "id": "bones-adult",
     "category": "Human Body",
+    "kind": "anchor",
     "prompt": "How many bones are in the adult human body?",
     "unit": "bones",
     "answer": 206,
@@ -760,6 +821,7 @@
   {
     "id": "heartbeats-per-day",
     "category": "Human Body",
+    "kind": "reason",
     "prompt": "About how many times does your heart beat in one day?",
     "unit": "beats",
     "answer": 100000,
@@ -772,6 +834,7 @@
   {
     "id": "human-cells",
     "category": "Human Body",
+    "kind": "anchor",
     "prompt": "About how many human cells make up the body of an average adult?",
     "unit": "cells",
     "answer": 30000000000000,
@@ -785,6 +848,7 @@
   {
     "id": "blood-volume",
     "category": "Human Body",
+    "kind": "anchor",
     "prompt": "About how much blood is in an average adult's body?",
     "unit": "liters",
     "answer": 5,
@@ -798,6 +862,7 @@
   {
     "id": "scalp-hairs",
     "category": "Human Body",
+    "kind": "anchor",
     "prompt": "About how many hairs are on the average person's scalp?",
     "unit": "hairs",
     "answer": 100000,
@@ -810,6 +875,7 @@
   {
     "id": "brain-neurons",
     "category": "Human Body",
+    "kind": "recall",
     "prompt": "About how many neurons are in the human brain?",
     "unit": "neurons",
     "answer": 86000000000,
@@ -823,6 +889,7 @@
   {
     "id": "body-water-percent",
     "category": "Human Body",
+    "kind": "anchor",
     "prompt": "What percentage of an adult human body is water?",
     "unit": "%",
     "answer": 60,
@@ -836,6 +903,7 @@
   {
     "id": "adult-teeth",
     "category": "Human Body",
+    "kind": "anchor",
     "prompt": "How many permanent teeth does a typical adult have, including wisdom teeth?",
     "unit": "teeth",
     "answer": 32,
@@ -849,6 +917,7 @@
   {
     "id": "dna-length-per-cell",
     "category": "Human Body",
+    "kind": "recall",
     "prompt": "If you stretched out all the DNA in a single human cell, how long would it be?",
     "unit": "meters",
     "answer": 2,
@@ -861,6 +930,7 @@
   {
     "id": "genome-base-pairs",
     "category": "Human Body",
+    "kind": "recall",
     "prompt": "About how many DNA base pairs make up the human genome?",
     "unit": "base pairs",
     "answer": 3100000000,
@@ -874,6 +944,7 @@
   {
     "id": "protein-coding-genes",
     "category": "Human Body",
+    "kind": "recall",
     "prompt": "About how many protein-coding genes do humans have?",
     "unit": "genes",
     "answer": 20000,
@@ -886,6 +957,7 @@
   {
     "id": "skeletal-muscles",
     "category": "Human Body",
+    "kind": "recall",
     "prompt": "About how many skeletal muscles are in the human body?",
     "unit": "muscles",
     "answer": 600,
@@ -898,6 +970,7 @@
   {
     "id": "blue-whale-length",
     "category": "Animals",
+    "kind": "recall",
     "prompt": "How long can a blue whale, the largest animal ever known, grow?",
     "unit": "meters",
     "answer": 30,
@@ -911,6 +984,7 @@
   {
     "id": "cheetah-speed",
     "category": "Animals",
+    "kind": "anchor",
     "prompt": "What is the top sprinting speed of a cheetah?",
     "unit": "miles per hour",
     "answer": 70,
@@ -924,6 +998,7 @@
   {
     "id": "peregrine-dive",
     "category": "Animals",
+    "kind": "recall",
     "prompt": "How fast can a peregrine falcon dive?",
     "unit": "miles per hour",
     "answer": 240,
@@ -936,6 +1011,7 @@
   {
     "id": "honey-flowers",
     "category": "Animals",
+    "kind": "recall",
     "prompt": "About how many flowers must honey bees visit to make one pound of honey?",
     "unit": "flowers",
     "answer": 2000000,
@@ -949,6 +1025,7 @@
   {
     "id": "bird-species",
     "category": "Animals",
+    "kind": "recall",
     "prompt": "About how many bird species are recognized worldwide?",
     "unit": "species",
     "answer": 11000,
@@ -961,6 +1038,7 @@
   {
     "id": "african-elephant-weight",
     "category": "Animals",
+    "kind": "recall",
     "prompt": "How much can an adult male African savanna elephant weigh?",
     "unit": "kilograms",
     "answer": 6000,
@@ -973,6 +1051,7 @@
   {
     "id": "giraffe-height",
     "category": "Animals",
+    "kind": "anchor",
     "prompt": "How tall can a giraffe grow?",
     "unit": "meters",
     "answer": 5.5,
@@ -986,6 +1065,7 @@
   {
     "id": "methuselah-age",
     "category": "Animals",
+    "kind": "recall",
     "prompt": "About how old is 'Methuselah', a Great Basin bristlecone pine in California and one of the oldest known living trees?",
     "unit": "years",
     "answer": 4850,
@@ -998,6 +1078,7 @@
   {
     "id": "hyperion-height",
     "category": "Animals",
+    "kind": "recall",
     "prompt": "How tall is Hyperion, a coast redwood and the world's tallest known living tree?",
     "unit": "meters",
     "answer": 116,
@@ -1011,6 +1092,7 @@
   {
     "id": "insect-species",
     "category": "Animals",
+    "kind": "recall",
     "prompt": "About how many insect species have been described by scientists?",
     "unit": "species",
     "answer": 1000000,
@@ -1023,6 +1105,7 @@
   {
     "id": "ants-on-earth",
     "category": "Animals",
+    "kind": "recall",
     "prompt": "About how many ants are alive on Earth at any given time?",
     "unit": "ants",
     "answer": 20000000000000000,
@@ -1036,6 +1119,7 @@
   {
     "id": "eiffel-height",
     "category": "Engineering",
+    "kind": "recall",
     "prompt": "How tall is the Eiffel Tower, including its antennas?",
     "unit": "meters",
     "answer": 330,
@@ -1049,6 +1133,7 @@
   {
     "id": "eiffel-rivets",
     "category": "Engineering",
+    "kind": "recall",
     "prompt": "About how many rivets hold the Eiffel Tower together?",
     "unit": "rivets",
     "answer": 2500000,
@@ -1061,6 +1146,7 @@
   {
     "id": "eiffel-paint",
     "category": "Engineering",
+    "kind": "recall",
     "prompt": "About how much paint is used each time the Eiffel Tower is repainted?",
     "unit": "tonnes",
     "answer": 60,
@@ -1073,6 +1159,7 @@
   {
     "id": "eiffel-mass",
     "category": "Engineering",
+    "kind": "recall",
     "prompt": "What is the total weight of the Eiffel Tower?",
     "unit": "tonnes",
     "answer": 10100,
@@ -1085,6 +1172,7 @@
   {
     "id": "burj-khalifa",
     "category": "Engineering",
+    "kind": "recall",
     "prompt": "How tall is the Burj Khalifa in Dubai, the world's tallest building?",
     "unit": "meters",
     "answer": 828,
@@ -1098,6 +1186,7 @@
   {
     "id": "golden-gate-span",
     "category": "Engineering",
+    "kind": "recall",
     "prompt": "How long is the main span of the Golden Gate Bridge, between its two towers?",
     "unit": "meters",
     "answer": 1280,
@@ -1110,6 +1199,7 @@
   {
     "id": "statue-liberty",
     "category": "Engineering",
+    "kind": "recall",
     "prompt": "How tall is the Statue of Liberty from the ground to the tip of its torch?",
     "unit": "meters",
     "answer": 93,
@@ -1123,6 +1213,7 @@
   {
     "id": "great-pyramid-height",
     "category": "Engineering",
+    "kind": "recall",
     "prompt": "What was the original height of the Great Pyramid of Giza?",
     "unit": "meters",
     "answer": 146.6,
@@ -1136,6 +1227,7 @@
   {
     "id": "great-pyramid-blocks",
     "category": "Engineering",
+    "kind": "recall",
     "prompt": "About how many stone blocks were used to build the Great Pyramid of Giza?",
     "unit": "blocks",
     "answer": 2300000,
@@ -1148,6 +1240,7 @@
   {
     "id": "empire-state-height",
     "category": "Engineering",
+    "kind": "recall",
     "prompt": "How tall is the Empire State Building to the tip of its antenna?",
     "unit": "meters",
     "answer": 443,
@@ -1161,6 +1254,7 @@
   {
     "id": "empire-state-build-days",
     "category": "Engineering",
+    "kind": "recall",
     "prompt": "How many days did it take to build the Empire State Building?",
     "unit": "days",
     "answer": 410,
@@ -1173,6 +1267,7 @@
   {
     "id": "panama-canal-length",
     "category": "Engineering",
+    "kind": "recall",
     "prompt": "How long is the Panama Canal from ocean to ocean?",
     "unit": "kilometers",
     "answer": 82,
@@ -1185,6 +1280,7 @@
   {
     "id": "channel-tunnel",
     "category": "Engineering",
+    "kind": "recall",
     "prompt": "How long is the Channel Tunnel between England and France?",
     "unit": "kilometers",
     "answer": 50.5,
@@ -1198,6 +1294,7 @@
   {
     "id": "hoover-dam-concrete",
     "category": "Engineering",
+    "kind": "recall",
     "prompt": "About how much concrete went into building the Hoover Dam?",
     "unit": "cubic meters",
     "answer": 2500000,
@@ -1210,6 +1307,7 @@
   {
     "id": "trans-siberian",
     "category": "Engineering",
+    "kind": "recall",
     "prompt": "How long is the Trans-Siberian Railway from Moscow to Vladivostok?",
     "unit": "kilometers",
     "answer": 9289,
@@ -1222,6 +1320,7 @@
   {
     "id": "saturn-v-height",
     "category": "Engineering",
+    "kind": "recall",
     "prompt": "How tall was the Saturn V rocket that launched the Apollo missions?",
     "unit": "meters",
     "answer": 110.6,
@@ -1235,6 +1334,7 @@
   {
     "id": "danyang-bridge",
     "category": "Engineering",
+    "kind": "recall",
     "prompt": "How long is the Danyang–Kunshan Grand Bridge in China, the world's longest bridge?",
     "unit": "kilometers",
     "answer": 164.8,
@@ -1247,6 +1347,7 @@
   {
     "id": "tokyo-skytree",
     "category": "Engineering",
+    "kind": "recall",
     "prompt": "How tall is Tokyo Skytree, the world's tallest tower?",
     "unit": "meters",
     "answer": 634,
@@ -1260,6 +1361,7 @@
   {
     "id": "great-wall-length",
     "category": "Engineering",
+    "kind": "recall",
     "prompt": "How long is the Great Wall of China, counting all of its branches?",
     "unit": "kilometers",
     "answer": 21196,
@@ -1273,6 +1375,7 @@
   {
     "id": "eniac-weight",
     "category": "Technology",
+    "kind": "recall",
     "prompt": "How much did ENIAC, one of the first general-purpose electronic computers (1945), weigh?",
     "unit": "kilograms",
     "answer": 27000,
@@ -1285,6 +1388,7 @@
   {
     "id": "intel-4004-transistors",
     "category": "Technology",
+    "kind": "recall",
     "prompt": "How many transistors were on the Intel 4004 (1971), the first commercial microprocessor?",
     "unit": "transistors",
     "answer": 2300,
@@ -1297,6 +1401,7 @@
   {
     "id": "apple-m1-transistors",
     "category": "Technology",
+    "kind": "recall",
     "prompt": "How many transistors are on Apple's M1 chip (2020)?",
     "unit": "transistors",
     "answer": 16000000000,
@@ -1309,6 +1414,7 @@
   {
     "id": "ipv4-addresses",
     "category": "Technology",
+    "kind": "anchor",
     "prompt": "How many unique IPv4 internet addresses are possible?",
     "unit": "addresses",
     "answer": 4294967296,
@@ -1322,6 +1428,7 @@
   {
     "id": "youtube-upload-rate",
     "category": "Technology",
+    "kind": "recall",
     "prompt": "About how many hours of video are uploaded to YouTube every minute?",
     "unit": "hours of video",
     "answer": 500,
@@ -1335,6 +1442,7 @@
   {
     "id": "undersea-cables",
     "category": "Technology",
+    "kind": "recall",
     "prompt": "What is the total length of all active submarine internet cables?",
     "unit": "kilometers",
     "answer": 1400000,
@@ -1348,6 +1456,7 @@
   {
     "id": "bitcoin-supply-cap",
     "category": "Technology",
+    "kind": "recall",
     "prompt": "What is the maximum number of bitcoins that can ever exist?",
     "unit": "bitcoins",
     "answer": 21000000,
@@ -1361,6 +1470,7 @@
   {
     "id": "us-household-electricity",
     "category": "Everyday",
+    "kind": "reason",
     "prompt": "How much electricity does the average U.S. home use in a year?",
     "unit": "kilowatt-hours",
     "answer": 10791,
@@ -1374,6 +1484,7 @@
   {
     "id": "olympic-pool-volume",
     "category": "Everyday",
+    "kind": "reason",
     "prompt": "How much water does an Olympic-size swimming pool hold (50 m × 25 m × 2 m deep)?",
     "unit": "liters",
     "answer": 2500000,
@@ -1387,6 +1498,7 @@
   {
     "id": "coke-sugar",
     "category": "Food",
+    "kind": "anchor",
     "prompt": "How many grams of sugar are in a 12 oz (355 mL) can of Coca-Cola?",
     "unit": "grams",
     "answer": 39,
@@ -1400,6 +1512,7 @@
   {
     "id": "banana-calories",
     "category": "Food",
+    "kind": "anchor",
     "prompt": "How many calories are in a medium banana?",
     "unit": "calories (kcal)",
     "answer": 105,
@@ -1413,6 +1526,7 @@
   {
     "id": "coffee-caffeine",
     "category": "Food",
+    "kind": "anchor",
     "prompt": "About how much caffeine is in an 8 oz (240 mL) cup of brewed coffee?",
     "unit": "milligrams",
     "answer": 95,
@@ -1426,6 +1540,7 @@
   {
     "id": "beef-water-footprint",
     "category": "Food",
+    "kind": "recall",
     "prompt": "About how much water does it take, on average, to produce 1 kg of beef?",
     "unit": "liters",
     "answer": 15400,
@@ -1439,6 +1554,7 @@
   {
     "id": "tshirt-water",
     "category": "Everyday",
+    "kind": "recall",
     "prompt": "About how much water does it take to make one cotton T-shirt?",
     "unit": "liters",
     "answer": 2700,
@@ -1452,6 +1568,7 @@
   {
     "id": "hot-dogs-us",
     "category": "Food",
+    "kind": "reason",
     "prompt": "About how many hot dogs do Americans eat per year?",
     "unit": "hot dogs",
     "answer": 20000000000,
@@ -1465,6 +1582,7 @@
   {
     "id": "maple-sap-ratio",
     "category": "Food",
+    "kind": "recall",
     "prompt": "About how many gallons of maple sap does it take to make one gallon of maple syrup?",
     "unit": "gallons of sap",
     "answer": 40,
@@ -1478,6 +1596,7 @@
   {
     "id": "apple-varieties",
     "category": "Food",
+    "kind": "recall",
     "prompt": "About how many apple varieties are grown around the world?",
     "unit": "varieties",
     "answer": 7500,
@@ -1491,6 +1610,7 @@
   {
     "id": "strawberry-seeds",
     "category": "Food",
+    "kind": "reason",
     "prompt": "About how many seeds are on the outside of an average strawberry?",
     "unit": "seeds",
     "answer": 200,
@@ -1503,6 +1623,7 @@
   {
     "id": "corn-kernels",
     "category": "Food",
+    "kind": "reason",
     "prompt": "About how many kernels are on an average ear of corn?",
     "unit": "kernels",
     "answer": 800,
@@ -1515,6 +1636,7 @@
   {
     "id": "carolina-reaper",
     "category": "Food",
+    "kind": "recall",
     "prompt": "What is the average heat of a Carolina Reaper pepper on the Scoville scale?",
     "unit": "Scoville heat units",
     "answer": 1641183,
@@ -1528,6 +1650,7 @@
   {
     "id": "milk-per-cow",
     "category": "Food",
+    "kind": "reason",
     "prompt": "About how much milk does an average U.S. dairy cow produce in a year?",
     "unit": "pounds",
     "answer": 24000,
@@ -1540,6 +1663,7 @@
   {
     "id": "big-mac-calories",
     "category": "Food",
+    "kind": "anchor",
     "prompt": "How many calories are in a U.S. McDonald's Big Mac?",
     "unit": "calories (kcal)",
     "answer": 590,
@@ -1553,6 +1677,7 @@
   {
     "id": "fat-calories-per-gram",
     "category": "Food",
+    "kind": "anchor",
     "prompt": "How many calories does one gram of dietary fat provide?",
     "unit": "calories (kcal)",
     "answer": 9,
@@ -1566,6 +1691,7 @@
   {
     "id": "michigan-stadium",
     "category": "Sports",
+    "kind": "recall",
     "prompt": "What is the official seating capacity of Michigan Stadium ('The Big House'), the largest stadium in the U.S.?",
     "unit": "seats",
     "answer": 107601,
@@ -1579,6 +1705,7 @@
   {
     "id": "wembley-capacity",
     "category": "Sports",
+    "kind": "recall",
     "prompt": "What is the seating capacity of Wembley Stadium in London?",
     "unit": "seats",
     "answer": 90000,
@@ -1592,6 +1719,7 @@
   {
     "id": "bolt-top-speed",
     "category": "Sports",
+    "kind": "recall",
     "prompt": "What top speed did Usain Bolt reach during his 9.58 s 100 m world record in 2009?",
     "unit": "kilometers per hour",
     "answer": 44.7,
@@ -1605,6 +1733,7 @@
   {
     "id": "marathon-record",
     "category": "Sports",
+    "kind": "recall",
     "prompt": "How long is the men's marathon world record (Kelvin Kiptum, 2023)?",
     "unit": "minutes",
     "answer": 120.58,
@@ -1618,6 +1747,7 @@
   {
     "id": "baseball-stitches",
     "category": "Sports",
+    "kind": "recall",
     "prompt": "How many double stitches are on an official MLB baseball?",
     "unit": "stitches",
     "answer": 108,
@@ -1631,6 +1761,7 @@
   {
     "id": "paris-2024-events",
     "category": "Sports",
+    "kind": "recall",
     "prompt": "How many medal events were held at the Paris 2024 Summer Olympics?",
     "unit": "events",
     "answer": 329,
@@ -1644,6 +1775,7 @@
   {
     "id": "paris-2024-gold-medal-weight",
     "category": "Sports",
+    "kind": "recall",
     "prompt": "How much did a Paris 2024 Olympic gold medal weigh?",
     "unit": "grams",
     "answer": 529,
@@ -1656,6 +1788,7 @@
   {
     "id": "marathon-distance",
     "category": "Sports",
+    "kind": "anchor",
     "prompt": "How long is an official marathon?",
     "unit": "kilometers",
     "answer": 42.195,
@@ -1669,6 +1802,7 @@
   {
     "id": "hundred-years-war",
     "category": "History",
+    "kind": "recall",
     "prompt": "How many years did the Hundred Years' War between England and France actually last?",
     "unit": "years",
     "answer": 116,
@@ -1682,6 +1816,7 @@
   {
     "id": "woodstock-attendance",
     "category": "History",
+    "kind": "recall",
     "prompt": "About how many people attended the Woodstock music festival in 1969?",
     "unit": "people",
     "answer": 400000,
@@ -1694,6 +1829,7 @@
   {
     "id": "titanic-aboard",
     "category": "History",
+    "kind": "recall",
     "prompt": "About how many people were aboard the Titanic on its maiden voyage?",
     "unit": "people",
     "answer": 2224,
@@ -1707,6 +1843,7 @@
   {
     "id": "terracotta-army",
     "category": "History",
+    "kind": "recall",
     "prompt": "About how many soldier figures make up China's Terracotta Army?",
     "unit": "figures",
     "answer": 8000,
@@ -1719,6 +1856,7 @@
   {
     "id": "berlin-wall-length",
     "category": "History",
+    "kind": "recall",
     "prompt": "How long was the Berlin Wall's full border around West Berlin?",
     "unit": "kilometers",
     "answer": 155,
@@ -1731,6 +1869,7 @@
   {
     "id": "louis-xiv-reign",
     "category": "History",
+    "kind": "recall",
     "prompt": "How many years did Louis XIV reign as King of France?",
     "unit": "years",
     "answer": 72,
@@ -1744,6 +1883,7 @@
   {
     "id": "hiroshima-yield",
     "category": "History",
+    "kind": "recall",
     "prompt": "What was the explosive yield of the atomic bomb dropped on Hiroshima in 1945?",
     "unit": "kilotons of TNT",
     "answer": 15,
@@ -1756,6 +1896,7 @@
   {
     "id": "seconds-in-year",
     "category": "Math",
+    "kind": "reason",
     "prompt": "How many seconds are in a (non-leap) year?",
     "unit": "seconds",
     "answer": 31536000,
@@ -1769,6 +1910,7 @@
   {
     "id": "billion-seconds",
     "category": "Math",
+    "kind": "reason",
     "prompt": "How many years is one billion seconds?",
     "unit": "years",
     "answer": 31.7,
@@ -1782,6 +1924,7 @@
   {
     "id": "chessboard-rice",
     "category": "Math",
+    "kind": "reason",
     "prompt": "One grain of rice on the first square of a chessboard, two on the next, four on the next, doubling for all 64 squares. How many grains in total?",
     "unit": "grains",
     "answer": 18446744073709552000,
@@ -1795,6 +1938,7 @@
   {
     "id": "primes-below-million",
     "category": "Math",
+    "kind": "anchor",
     "prompt": "How many prime numbers are there below one million?",
     "unit": "primes",
     "answer": 78498,
@@ -1807,6 +1951,7 @@
   {
     "id": "ten-books-arrangements",
     "category": "Math",
+    "kind": "reason",
     "prompt": "In how many different orders can you arrange 10 different books on a shelf?",
     "unit": "arrangements",
     "answer": 3628800,
@@ -1820,6 +1965,7 @@
   {
     "id": "card-shuffles",
     "category": "Math",
+    "kind": "anchor",
     "prompt": "How many different ways can a standard 52-card deck be shuffled?",
     "unit": "orderings",
     "answer": 8.0658e+67,
@@ -1833,6 +1979,7 @@
   {
     "id": "rubiks-cube",
     "category": "Math",
+    "kind": "anchor",
     "prompt": "How many possible configurations does a standard 3×3×3 Rubik's Cube have?",
     "unit": "configurations",
     "answer": 43252003274489860000,
@@ -1846,6 +1993,7 @@
   {
     "id": "shannon-number",
     "category": "Math",
+    "kind": "recall",
     "prompt": "Claude Shannon estimated the number of possible chess games. What was his famous lower-bound estimate?",
     "unit": "games",
     "answer": 1e+120,
@@ -1859,6 +2007,7 @@
   {
     "id": "molecules-glass-water",
     "category": "Science",
+    "kind": "anchor",
     "prompt": "About how many water molecules are in a 250 mL glass of water?",
     "unit": "molecules",
     "answer": 8.36e+24,
@@ -1872,6 +2021,7 @@
   {
     "id": "speed-of-light",
     "category": "Science",
+    "kind": "anchor",
     "prompt": "What is the speed of light in a vacuum?",
     "unit": "kilometers per second",
     "answer": 299792,
@@ -1885,6 +2035,7 @@
   {
     "id": "speed-of-sound-air",
     "category": "Science",
+    "kind": "anchor",
     "prompt": "What is the speed of sound in dry air at 20 °C?",
     "unit": "meters per second",
     "answer": 343,
@@ -1898,6 +2049,7 @@
   {
     "id": "speed-of-sound-water",
     "category": "Science",
+    "kind": "recall",
     "prompt": "About how fast does sound travel through seawater?",
     "unit": "meters per second",
     "answer": 1500,
@@ -1911,6 +2063,7 @@
   {
     "id": "trench-pressure",
     "category": "Science",
+    "kind": "recall",
     "prompt": "At the bottom of the Mariana Trench, the water pressure is how many times normal sea-level atmospheric pressure?",
     "unit": "times",
     "answer": 1000,
@@ -1923,6 +2076,7 @@
   {
     "id": "piano-keys",
     "category": "Everyday",
+    "kind": "anchor",
     "prompt": "How many keys are on a standard modern piano?",
     "unit": "keys",
     "answer": 88,
@@ -1936,6 +2090,7 @@
   {
     "id": "ream-paper",
     "category": "Everyday",
+    "kind": "anchor",
     "prompt": "How many sheets of paper are in a standard ream?",
     "unit": "sheets",
     "answer": 500,
@@ -1949,6 +2104,7 @@
   {
     "id": "airliner-cruise-altitude",
     "category": "Everyday",
+    "kind": "anchor",
     "prompt": "At about what altitude do commercial jet airliners typically cruise?",
     "unit": "feet",
     "answer": 35000,
@@ -1962,6 +2118,7 @@
   {
     "id": "concorde-speed",
     "category": "Engineering",
+    "kind": "recall",
     "prompt": "What was the Concorde's typical cruising speed?",
     "unit": "kilometers per hour",
     "answer": 2180,
@@ -1975,6 +2132,7 @@
   {
     "id": "solar-energy-earth",
     "category": "Science",
+    "kind": "anchor",
     "prompt": "About how much solar power continuously strikes the top of Earth's atmosphere?",
     "unit": "watts",
     "answer": 174000000000000000,
@@ -1988,6 +2146,7 @@
   {
     "id": "solar-constant",
     "category": "Science",
+    "kind": "recall",
     "prompt": "How much solar power falls on one square meter at the top of Earth's atmosphere, facing the Sun?",
     "unit": "watts per square meter",
     "answer": 1361,
@@ -2001,6 +2160,7 @@
   {
     "id": "golden-gate-cable-wire",
     "category": "Engineering",
+    "kind": "recall",
     "prompt": "What is the total length of wire in the Golden Gate Bridge's two main cables?",
     "unit": "kilometers",
     "answer": 129000,
@@ -2014,6 +2174,7 @@
   {
     "id": "amazon-river-discharge",
     "category": "Earth",
+    "kind": "recall",
     "prompt": "About how much water does the Amazon River discharge into the Atlantic every second?",
     "unit": "cubic meters per second",
     "answer": 209000,
@@ -2027,6 +2188,7 @@
   {
     "id": "greenland-ice-area",
     "category": "Earth",
+    "kind": "recall",
     "prompt": "About what area does the Greenland ice sheet cover?",
     "unit": "square kilometers",
     "answer": 1710000,
@@ -2039,6 +2201,7 @@
   {
     "id": "antarctica-ice-thickness",
     "category": "Earth",
+    "kind": "recall",
     "prompt": "What is the average thickness of the Antarctic ice sheet?",
     "unit": "meters",
     "answer": 2160,
@@ -2051,6 +2214,7 @@
   {
     "id": "mississippi-length",
     "category": "Earth",
+    "kind": "recall",
     "prompt": "How long is the Mississippi River from its source at Lake Itasca to the Gulf?",
     "unit": "miles",
     "answer": 2340,
@@ -2063,6 +2227,7 @@
   {
     "id": "great-lakes-water-share",
     "category": "Earth",
+    "kind": "recall",
     "prompt": "What percentage of the world's surface fresh water is held in the Great Lakes?",
     "unit": "%",
     "answer": 21,
@@ -2075,6 +2240,7 @@
   {
     "id": "lake-superior-volume",
     "category": "Earth",
+    "kind": "recall",
     "prompt": "About how much water does Lake Superior hold?",
     "unit": "cubic kilometers",
     "answer": 12100,
@@ -2087,6 +2253,7 @@
   {
     "id": "grand-canyon-depth",
     "category": "Earth",
+    "kind": "recall",
     "prompt": "About how deep is the Grand Canyon at its deepest?",
     "unit": "meters",
     "answer": 1800,
@@ -2100,6 +2267,7 @@
   {
     "id": "yellowstone-area",
     "category": "Earth",
+    "kind": "recall",
     "prompt": "How large is Yellowstone National Park?",
     "unit": "square kilometers",
     "answer": 8991,
@@ -2112,6 +2280,7 @@
   {
     "id": "old-faithful-interval",
     "category": "Earth",
+    "kind": "recall",
     "prompt": "About how many minutes typically pass between eruptions of Old Faithful?",
     "unit": "minutes",
     "answer": 90,
@@ -2125,6 +2294,7 @@
   {
     "id": "honeybee-colony",
     "category": "Animals",
+    "kind": "recall",
     "prompt": "About how many honey bees live in a strong hive at the peak of summer?",
     "unit": "bees",
     "answer": 60000,
@@ -2138,6 +2308,7 @@
   {
     "id": "ostrich-egg-weight",
     "category": "Animals",
+    "kind": "recall",
     "prompt": "About how much does an ostrich egg weigh?",
     "unit": "grams",
     "answer": 1400,
@@ -2150,6 +2321,7 @@
   {
     "id": "elephant-pregnancy",
     "category": "Animals",
+    "kind": "anchor",
     "prompt": "How long is an African elephant's pregnancy?",
     "unit": "months",
     "answer": 22,
@@ -2163,6 +2335,7 @@
   {
     "id": "giant-panda-bamboo",
     "category": "Animals",
+    "kind": "recall",
     "prompt": "How many kilograms of bamboo can a giant panda eat in a single day?",
     "unit": "kilograms",
     "answer": 38,
@@ -2175,6 +2348,7 @@
   {
     "id": "hummingbird-wingbeats",
     "category": "Animals",
+    "kind": "recall",
     "prompt": "About how many times per second does a ruby-throated hummingbird beat its wings?",
     "unit": "beats per second",
     "answer": 53,
@@ -2188,6 +2362,7 @@
   {
     "id": "arctic-tern-migration",
     "category": "Animals",
+    "kind": "recall",
     "prompt": "About how far does an Arctic tern fly on its annual round-trip migration?",
     "unit": "kilometers",
     "answer": 70900,
@@ -2201,6 +2376,7 @@
   {
     "id": "us-dams",
     "category": "Engineering",
+    "kind": "recall",
     "prompt": "About how many dams are listed in the U.S. National Inventory of Dams?",
     "unit": "dams",
     "answer": 92000,
@@ -2214,6 +2390,7 @@
   {
     "id": "interstate-miles",
     "category": "Engineering",
+    "kind": "anchor",
     "prompt": "What is the total length of the U.S. Interstate Highway System?",
     "unit": "miles",
     "answer": 48890,
@@ -2227,6 +2404,7 @@
   {
     "id": "space-shuttle-launches",
     "category": "Space",
+    "kind": "recall",
     "prompt": "How many missions did NASA's Space Shuttle program fly from 1981 to 2011?",
     "unit": "missions",
     "answer": 135,
@@ -2240,6 +2418,7 @@
   {
     "id": "hubble-orbits",
     "category": "Space",
+    "kind": "anchor",
     "prompt": "How many minutes does the Hubble Space Telescope take to complete one orbit of Earth?",
     "unit": "minutes",
     "answer": 95,
@@ -2253,6 +2432,7 @@
   {
     "id": "jwst-mirror",
     "category": "Space",
+    "kind": "recall",
     "prompt": "How wide is the James Webb Space Telescope's primary mirror?",
     "unit": "meters",
     "answer": 6.5,
@@ -2266,6 +2446,7 @@
   {
     "id": "moon-surface-gravity",
     "category": "Space",
+    "kind": "anchor",
     "prompt": "If you weigh 100 kg on Earth, how much would a scale show on the Moon?",
     "unit": "kilograms",
     "answer": 16.5,
@@ -2279,6 +2460,7 @@
   {
     "id": "venus-surface-temp",
     "category": "Space",
+    "kind": "recall",
     "prompt": "What is the average surface temperature on Venus?",
     "unit": "°C",
     "answer": 464,
@@ -2292,6 +2474,7 @@
   {
     "id": "jupiter-day",
     "category": "Space",
+    "kind": "recall",
     "prompt": "How many hours long is a day on Jupiter (one rotation)?",
     "unit": "hours",
     "answer": 9.9,
@@ -2305,6 +2488,7 @@
   {
     "id": "olympus-mons-width",
     "category": "Space",
+    "kind": "recall",
     "prompt": "About how wide is Olympus Mons, the largest volcano in the solar system, on Mars?",
     "unit": "kilometers",
     "answer": 600,
@@ -2317,6 +2501,7 @@
   {
     "id": "human-walking-speed",
     "category": "Human Body",
+    "kind": "reason",
     "prompt": "What is a typical adult's comfortable walking speed?",
     "unit": "kilometers per hour",
     "answer": 5,
@@ -2330,6 +2515,7 @@
   {
     "id": "brain-energy-share",
     "category": "Human Body",
+    "kind": "anchor",
     "prompt": "The brain is about 2% of body weight. What percentage of the body's resting energy does it use?",
     "unit": "%",
     "answer": 20,
@@ -2343,6 +2529,7 @@
   {
     "id": "red-blood-cell-lifespan",
     "category": "Human Body",
+    "kind": "anchor",
     "prompt": "About how many days does a human red blood cell live?",
     "unit": "days",
     "answer": 120,
@@ -2356,6 +2543,7 @@
   {
     "id": "us-hospitals",
     "category": "Society",
+    "kind": "reason",
     "prompt": "About how many hospitals are there in the United States?",
     "unit": "hospitals",
     "answer": 6100,
@@ -2368,6 +2556,7 @@
   {
     "id": "nyc-subway-stations",
     "category": "Society",
+    "kind": "recall",
     "prompt": "How many stations does the New York City Subway have?",
     "unit": "stations",
     "answer": 472,
@@ -2381,6 +2570,7 @@
   {
     "id": "library-of-congress-items",
     "category": "Society",
+    "kind": "recall",
     "prompt": "About how many items are in the Library of Congress collections?",
     "unit": "items",
     "answer": 178000000,
@@ -2394,6 +2584,7 @@
   {
     "id": "louvre-artworks",
     "category": "Society",
+    "kind": "recall",
     "prompt": "About how many works of art are on display at the Louvre?",
     "unit": "works",
     "answer": 35000,
@@ -2406,6 +2597,7 @@
   {
     "id": "eiffel-visitors",
     "category": "Society",
+    "kind": "reason",
     "prompt": "About how many people visit the Eiffel Tower each year?",
     "unit": "visitors",
     "answer": 6000000,
@@ -2419,6 +2611,7 @@
   {
     "id": "us-coffee-cups-day",
     "category": "Food",
+    "kind": "reason",
     "prompt": "About how many cups of coffee does the average American coffee drinker have per day?",
     "unit": "cups",
     "answer": 3,
@@ -2432,6 +2625,7 @@
   {
     "id": "chocolate-cacao-beans",
     "category": "Food",
+    "kind": "recall",
     "prompt": "About how many cacao beans are in a single cacao pod?",
     "unit": "beans",
     "answer": 40,
@@ -2445,6 +2639,7 @@
   {
     "id": "egg-hen-year",
     "category": "Food",
+    "kind": "reason",
     "prompt": "About how many eggs does a modern commercial laying hen produce per year?",
     "unit": "eggs",
     "answer": 300,
@@ -2458,6 +2653,7 @@
   {
     "id": "potato-chips-us",
     "category": "Food",
+    "kind": "recall",
     "prompt": "How many pounds of potatoes does it take to make one pound of potato chips?",
     "unit": "pounds of potatoes",
     "answer": 4,
@@ -2471,6 +2667,7 @@
   {
     "id": "pizza-slices-second",
     "category": "Food",
+    "kind": "reason",
     "prompt": "About how many slices of pizza do Americans eat every second?",
     "unit": "slices",
     "answer": 350,
@@ -2484,6 +2681,7 @@
   {
     "id": "credit-card-length",
     "category": "Everyday",
+    "kind": "reason",
     "prompt": "How long is a standard credit card?",
     "unit": "millimeters",
     "answer": 85.6,
@@ -2497,6 +2695,7 @@
   {
     "id": "us-mail-pieces",
     "category": "Everyday",
+    "kind": "reason",
     "prompt": "About how many pieces of mail does the U.S. Postal Service handle in a year?",
     "unit": "pieces of mail",
     "answer": 112000000000,
@@ -2510,6 +2709,7 @@
   {
     "id": "toilet-paper-lifetime",
     "category": "Everyday",
+    "kind": "reason",
     "prompt": "About how many trees' worth of wood does one person's lifetime of toilet paper use? (Assume about 1 tree per 1,000 rolls and 100 rolls per year for 80 years.)",
     "unit": "trees",
     "answer": 8,
@@ -2523,6 +2723,7 @@
   {
     "id": "us-dogs",
     "category": "Society",
+    "kind": "reason",
     "prompt": "About how many pet dogs live in U.S. households?",
     "unit": "dogs",
     "answer": 90000000,
@@ -2536,6 +2737,7 @@
   {
     "id": "airline-passengers-year",
     "category": "Society",
+    "kind": "reason",
     "prompt": "About how many airline passenger trips were taken worldwide in 2024?",
     "unit": "passenger trips",
     "answer": 4900000000,
@@ -2549,6 +2751,7 @@
   {
     "id": "nfl-field-area",
     "category": "Sports",
+    "kind": "reason",
     "prompt": "What is the total area of an American football field, including both end zones?",
     "unit": "square feet",
     "answer": 57600,
@@ -2562,6 +2765,7 @@
   {
     "id": "wimbledon-balls",
     "category": "Sports",
+    "kind": "reason",
     "prompt": "About how many tennis balls are used during the two weeks of the Wimbledon Championships?",
     "unit": "tennis balls",
     "answer": 55000,
@@ -2575,6 +2779,7 @@
   {
     "id": "nba-court-length",
     "category": "Sports",
+    "kind": "anchor",
     "prompt": "How long is an NBA basketball court?",
     "unit": "feet",
     "answer": 94,
@@ -2588,6 +2793,7 @@
   {
     "id": "gutenberg-bible-copies",
     "category": "History",
+    "kind": "recall",
     "prompt": "About how many copies of the Gutenberg Bible were originally printed (c. 1455)?",
     "unit": "copies",
     "answer": 180,
@@ -2601,6 +2807,7 @@
   {
     "id": "colosseum-capacity",
     "category": "History",
+    "kind": "recall",
     "prompt": "About how many spectators could the Roman Colosseum hold?",
     "unit": "spectators",
     "answer": 50000,
@@ -2614,6 +2821,7 @@
   {
     "id": "magellan-voyage",
     "category": "History",
+    "kind": "recall",
     "prompt": "Magellan's expedition left Spain with about 270 men in 1519. How many returned in 1522 on the one surviving ship?",
     "unit": "men",
     "answer": 18,
@@ -2627,6 +2835,7 @@
   {
     "id": "ww2-liberty-ships",
     "category": "History",
+    "kind": "recall",
     "prompt": "About how many Liberty cargo ships did the United States build during World War II?",
     "unit": "ships",
     "answer": 2710,
@@ -2640,6 +2849,7 @@
   {
     "id": "us-constitution-words",
     "category": "History",
+    "kind": "recall",
     "prompt": "About how many words are in the original U.S. Constitution, not counting amendments?",
     "unit": "words",
     "answer": 4400,
@@ -2653,6 +2863,7 @@
   {
     "id": "lifetime-asleep",
     "category": "Human Body",
+    "kind": "reason",
     "prompt": "If you sleep 8 hours a night, how many years of an 80-year life would you spend asleep?",
     "unit": "years",
     "answer": 26.7,
@@ -2666,6 +2877,7 @@
   {
     "id": "earth-circumference",
     "category": "Earth",
+    "kind": "anchor",
     "prompt": "What is Earth's circumference at the equator?",
     "unit": "kilometers",
     "answer": 40075,
@@ -2679,6 +2891,7 @@
   {
     "id": "earth-rotation-speed",
     "category": "Earth",
+    "kind": "anchor",
     "prompt": "How fast is a person standing on the equator moving because of Earth's rotation?",
     "unit": "kilometers per hour",
     "answer": 1670,
@@ -2692,6 +2905,7 @@
   {
     "id": "earth-orbital-speed",
     "category": "Space",
+    "kind": "anchor",
     "prompt": "How fast does Earth travel in its orbit around the Sun?",
     "unit": "kilometers per second",
     "answer": 29.8,
@@ -2705,6 +2919,7 @@
   {
     "id": "mount-kilimanjaro",
     "category": "Earth",
+    "kind": "recall",
     "prompt": "How tall is Mount Kilimanjaro, Africa's highest peak?",
     "unit": "meters",
     "answer": 5895,
@@ -2718,6 +2933,7 @@
   {
     "id": "dead-sea-salinity",
     "category": "Earth",
+    "kind": "recall",
     "prompt": "About how many times saltier than the ocean is the Dead Sea?",
     "unit": "times",
     "answer": 9.6,
@@ -2731,6 +2947,7 @@
   {
     "id": "volcanoes-active",
     "category": "Earth",
+    "kind": "recall",
     "prompt": "About how many potentially active volcanoes are there on land worldwide?",
     "unit": "volcanoes",
     "answer": 1350,
@@ -2744,6 +2961,7 @@
   {
     "id": "amazon-rainforest-area",
     "category": "Earth",
+    "kind": "anchor",
     "prompt": "About how large is the Amazon rainforest?",
     "unit": "square kilometers",
     "answer": 5500000,
@@ -2757,6 +2975,7 @@
   {
     "id": "smartphones-shipped",
     "category": "Technology",
+    "kind": "reason",
     "prompt": "How many smartphones were shipped worldwide in 2024?",
     "unit": "smartphones",
     "answer": 1220000000,
@@ -2770,6 +2989,7 @@
   {
     "id": "first-hard-drive",
     "category": "Technology",
+    "kind": "recall",
     "prompt": "IBM's first hard drive, the 350 Disk Storage Unit (1956), stored how many megabytes?",
     "unit": "megabytes",
     "answer": 3.75,
@@ -2783,6 +3003,7 @@
   {
     "id": "gps-satellites",
     "category": "Technology",
+    "kind": "anchor",
     "prompt": "How many satellites does the U.S. GPS constellation need to provide full worldwide coverage?",
     "unit": "satellites",
     "answer": 24,
@@ -2796,6 +3017,7 @@
   {
     "id": "gps-altitude",
     "category": "Technology",
+    "kind": "recall",
     "prompt": "At what altitude do GPS satellites orbit?",
     "unit": "kilometers",
     "answer": 20200,
@@ -2809,6 +3031,7 @@
   {
     "id": "type-war-and-peace",
     "category": "Technology",
+    "kind": "reason",
     "prompt": "A typical person types about 40 words per minute. About how many hours would it take to type the roughly 580,000 words of 'War and Peace'?",
     "unit": "hours",
     "answer": 242,
@@ -2822,6 +3045,7 @@
   {
     "id": "mars-diameter",
     "category": "Space",
+    "kind": "recall",
     "prompt": "What is the diameter of Mars at its equator?",
     "unit": "kilometers",
     "answer": 6792,
@@ -2835,6 +3059,7 @@
   {
     "id": "mars-sun-distance",
     "category": "Space",
+    "kind": "recall",
     "prompt": "What is the average distance from Mars to the Sun?",
     "unit": "kilometers",
     "answer": 227900000,
@@ -2848,6 +3073,7 @@
   {
     "id": "neptune-year",
     "category": "Space",
+    "kind": "recall",
     "prompt": "How many Earth years does Neptune take to orbit the Sun once?",
     "unit": "years",
     "answer": 165,
@@ -2861,6 +3087,7 @@
   {
     "id": "venus-rotation",
     "category": "Space",
+    "kind": "recall",
     "prompt": "How many Earth days does Venus take to spin once on its axis?",
     "unit": "Earth days",
     "answer": 243,
@@ -2874,6 +3101,7 @@
   {
     "id": "mercury-year",
     "category": "Space",
+    "kind": "recall",
     "prompt": "How many Earth days long is one year on Mercury?",
     "unit": "Earth days",
     "answer": 88,
@@ -2887,6 +3115,7 @@
   {
     "id": "proxima-distance",
     "category": "Space",
+    "kind": "recall",
     "prompt": "How far away is Proxima Centauri, the nearest star to the Sun?",
     "unit": "light-years",
     "answer": 4.24,
@@ -2900,6 +3129,7 @@
   {
     "id": "milky-way-stars",
     "category": "Space",
+    "kind": "recall",
     "prompt": "About how many stars are in the Milky Way?",
     "unit": "stars",
     "answer": 200000000000.0,
@@ -2913,6 +3143,7 @@
   {
     "id": "iss-mass",
     "category": "Space",
+    "kind": "recall",
     "prompt": "What is the mass of the International Space Station?",
     "unit": "kilograms",
     "answer": 420000,
@@ -2926,6 +3157,7 @@
   {
     "id": "moon-recession",
     "category": "Space",
+    "kind": "recall",
     "prompt": "How many centimeters does the Moon drift away from Earth each year?",
     "unit": "centimeters",
     "answer": 3.8,
@@ -2939,6 +3171,7 @@
   {
     "id": "sun-core-temp",
     "category": "Space",
+    "kind": "recall",
     "prompt": "What is the temperature at the center of the Sun?",
     "unit": "°C",
     "answer": 15700000,
@@ -2952,6 +3185,7 @@
   {
     "id": "caspian-area",
     "category": "Earth",
+    "kind": "recall",
     "prompt": "What is the area of the Caspian Sea, the world's largest lake?",
     "unit": "square kilometers",
     "answer": 371000,
@@ -2965,6 +3199,7 @@
   {
     "id": "pacific-area",
     "category": "Earth",
+    "kind": "anchor",
     "prompt": "What is the area of the Pacific Ocean?",
     "unit": "square kilometers",
     "answer": 165250000,
@@ -2978,6 +3213,7 @@
   {
     "id": "antarctica-area",
     "category": "Earth",
+    "kind": "anchor",
     "prompt": "What is the area of Antarctica?",
     "unit": "square kilometers",
     "answer": 14200000,
@@ -2991,6 +3227,7 @@
   {
     "id": "greenland-population",
     "category": "Earth",
+    "kind": "recall",
     "prompt": "What is the population of Greenland?",
     "unit": "people",
     "answer": 56700,
@@ -3004,6 +3241,7 @@
   {
     "id": "antarctic-ice-sea-level",
     "category": "Earth",
+    "kind": "recall",
     "prompt": "If the entire Antarctic ice sheet melted, how much would global sea level rise?",
     "unit": "meters",
     "answer": 58,
@@ -3017,6 +3255,7 @@
   {
     "id": "inner-core-temp",
     "category": "Earth",
+    "kind": "recall",
     "prompt": "About how hot is Earth's inner core?",
     "unit": "°C",
     "answer": 5400,
@@ -3030,6 +3269,7 @@
   {
     "id": "mauna-kea-height",
     "category": "Earth",
+    "kind": "recall",
     "prompt": "How tall is Mauna Kea in Hawaii, measured from its base on the ocean floor?",
     "unit": "meters",
     "answer": 10210,
@@ -3043,6 +3283,7 @@
   {
     "id": "danube-countries",
     "category": "Earth",
+    "kind": "recall",
     "prompt": "How many countries does the Danube River flow through?",
     "unit": "countries",
     "answer": 10,
@@ -3056,6 +3297,7 @@
   {
     "id": "africa-countries",
     "category": "Society",
+    "kind": "anchor",
     "prompt": "How many countries are in Africa?",
     "unit": "countries",
     "answer": 54,
@@ -3069,6 +3311,7 @@
   {
     "id": "eu-members",
     "category": "Society",
+    "kind": "anchor",
     "prompt": "How many member countries does the European Union have?",
     "unit": "countries",
     "answer": 27,
@@ -3082,6 +3325,7 @@
   {
     "id": "nyc-taxi-medallions",
     "category": "Society",
+    "kind": "recall",
     "prompt": "How many yellow taxi medallions does New York City issue?",
     "unit": "medallions",
     "answer": 13587,
@@ -3095,6 +3339,7 @@
   {
     "id": "london-underground-stations",
     "category": "Society",
+    "kind": "recall",
     "prompt": "How many stations does the London Underground serve?",
     "unit": "stations",
     "answer": 272,
@@ -3108,6 +3353,7 @@
   {
     "id": "us-house-seats",
     "category": "Society",
+    "kind": "anchor",
     "prompt": "How many voting members are in the U.S. House of Representatives?",
     "unit": "members",
     "answer": 435,
@@ -3121,6 +3367,7 @@
   {
     "id": "apollo11-viewers",
     "category": "Society",
+    "kind": "recall",
     "prompt": "About how many people watched the Apollo 11 Moon landing on TV in 1969?",
     "unit": "people",
     "answer": 650000000,
@@ -3134,6 +3381,7 @@
   {
     "id": "quarter-reeds",
     "category": "Everyday",
+    "kind": "recall",
     "prompt": "How many ridges are on the edge of a U.S. quarter?",
     "unit": "ridges",
     "answer": 119,
@@ -3147,6 +3395,7 @@
   {
     "id": "us-outlet-voltage",
     "category": "Everyday",
+    "kind": "anchor",
     "prompt": "What is the standard voltage of a household outlet in the United States?",
     "unit": "volts",
     "answer": 120,
@@ -3160,6 +3409,7 @@
   {
     "id": "shower-water",
     "category": "Everyday",
+    "kind": "reason",
     "prompt": "About how much water does the average American shower use?",
     "unit": "gallons",
     "answer": 15.8,
@@ -3173,6 +3423,7 @@
   {
     "id": "toilet-flush",
     "category": "Everyday",
+    "kind": "anchor",
     "prompt": "How many gallons may a new toilet sold in the U.S. use per flush, by federal standard?",
     "unit": "gallons",
     "answer": 1.6,
@@ -3186,6 +3437,7 @@
   {
     "id": "dollar-bill-weight",
     "category": "Everyday",
+    "kind": "anchor",
     "prompt": "How much does a U.S. $1 bill weigh?",
     "unit": "grams",
     "answer": 1,
@@ -3199,6 +3451,7 @@
   {
     "id": "dollar-bill-length",
     "category": "Everyday",
+    "kind": "reason",
     "prompt": "How long is a U.S. dollar bill?",
     "unit": "millimeters",
     "answer": 156,
@@ -3212,6 +3465,7 @@
   {
     "id": "shipping-container-length",
     "category": "Everyday",
+    "kind": "anchor",
     "prompt": "How long is a standard large shipping container?",
     "unit": "feet",
     "answer": 40,
@@ -3225,6 +3479,7 @@
   {
     "id": "hair-growth",
     "category": "Human Body",
+    "kind": "anchor",
     "prompt": "About how much does scalp hair grow in a month?",
     "unit": "centimeters",
     "answer": 1.2,
@@ -3238,6 +3493,7 @@
   {
     "id": "fingernail-growth",
     "category": "Human Body",
+    "kind": "anchor",
     "prompt": "About how much do fingernails grow in a month?",
     "unit": "millimeters",
     "answer": 3.5,
@@ -3251,6 +3507,7 @@
   {
     "id": "blinks-per-minute",
     "category": "Human Body",
+    "kind": "anchor",
     "prompt": "About how many times per minute does a person blink?",
     "unit": "blinks",
     "answer": 17,
@@ -3264,6 +3521,7 @@
   {
     "id": "skin-area",
     "category": "Human Body",
+    "kind": "anchor",
     "prompt": "What is the total surface area of an average adult's skin?",
     "unit": "square meters",
     "answer": 1.8,
@@ -3277,6 +3535,7 @@
   {
     "id": "breaths-per-day",
     "category": "Human Body",
+    "kind": "reason",
     "prompt": "About how many breaths does an adult take in a day?",
     "unit": "breaths",
     "answer": 21600,
@@ -3290,6 +3549,7 @@
   {
     "id": "kidney-filtration",
     "category": "Human Body",
+    "kind": "anchor",
     "prompt": "About how much blood plasma do your kidneys filter each day?",
     "unit": "liters",
     "answer": 180,
@@ -3303,6 +3563,7 @@
   {
     "id": "taste-buds",
     "category": "Human Body",
+    "kind": "recall",
     "prompt": "About how many taste buds does an adult have?",
     "unit": "taste buds",
     "answer": 4000,
@@ -3316,6 +3577,7 @@
   {
     "id": "heart-pumped-per-day",
     "category": "Human Body",
+    "kind": "reason",
     "prompt": "About how much blood does a resting heart pump in a day?",
     "unit": "liters",
     "answer": 7200,
@@ -3329,6 +3591,7 @@
   {
     "id": "body-atoms",
     "category": "Human Body",
+    "kind": "anchor",
     "prompt": "About how many atoms make up a 70 kg adult?",
     "unit": "atoms",
     "answer": 7e+27,
@@ -3342,6 +3605,7 @@
   {
     "id": "blue-whale-heart",
     "category": "Animals",
+    "kind": "recall",
     "prompt": "How much does a blue whale's heart weigh?",
     "unit": "kilograms",
     "answer": 180,
@@ -3355,6 +3619,7 @@
   {
     "id": "greenland-shark-age",
     "category": "Animals",
+    "kind": "recall",
     "prompt": "Radiocarbon dating suggested the oldest Greenland shark studied was about how old?",
     "unit": "years",
     "answer": 392,
@@ -3368,6 +3633,7 @@
   {
     "id": "ant-species",
     "category": "Animals",
+    "kind": "recall",
     "prompt": "About how many species of ants have been described?",
     "unit": "species",
     "answer": 14000,
@@ -3381,6 +3647,7 @@
   {
     "id": "mammal-species",
     "category": "Animals",
+    "kind": "recall",
     "prompt": "About how many living mammal species are known?",
     "unit": "species",
     "answer": 6400,
@@ -3394,6 +3661,7 @@
   {
     "id": "bat-species",
     "category": "Animals",
+    "kind": "recall",
     "prompt": "About how many bat species are there?",
     "unit": "species",
     "answer": 1400,
@@ -3407,6 +3675,7 @@
   {
     "id": "ostrich-speed",
     "category": "Animals",
+    "kind": "anchor",
     "prompt": "How fast can an ostrich run?",
     "unit": "kilometers per hour",
     "answer": 70,
@@ -3420,6 +3689,7 @@
   {
     "id": "three-gorges-capacity",
     "category": "Engineering",
+    "kind": "recall",
     "prompt": "What is the generating capacity of China's Three Gorges Dam, the world's largest power station?",
     "unit": "megawatts",
     "answer": 22500,
@@ -3433,6 +3703,7 @@
   {
     "id": "big-ben-weight",
     "category": "Engineering",
+    "kind": "recall",
     "prompt": "How much does Big Ben, the great bell in London's Elizabeth Tower, weigh?",
     "unit": "tonnes",
     "answer": 13.7,
@@ -3446,6 +3717,7 @@
   {
     "id": "golden-gate-tower-height",
     "category": "Engineering",
+    "kind": "recall",
     "prompt": "How tall are the Golden Gate Bridge's towers above the water?",
     "unit": "meters",
     "answer": 227,
@@ -3459,6 +3731,7 @@
   {
     "id": "suez-canal-length",
     "category": "Engineering",
+    "kind": "recall",
     "prompt": "How long is the Suez Canal?",
     "unit": "kilometers",
     "answer": 193,
@@ -3472,6 +3745,7 @@
   {
     "id": "ford-carrier-length",
     "category": "Engineering",
+    "kind": "recall",
     "prompt": "How long is the USS Gerald R. Ford, the largest aircraft carrier ever built?",
     "unit": "meters",
     "answer": 337,
@@ -3485,6 +3759,7 @@
   {
     "id": "a380-passengers",
     "category": "Engineering",
+    "kind": "recall",
     "prompt": "What is the most passengers an Airbus A380 is certified to carry?",
     "unit": "passengers",
     "answer": 853,
@@ -3498,6 +3773,7 @@
   {
     "id": "boeing-747-built",
     "category": "Engineering",
+    "kind": "recall",
     "prompt": "How many Boeing 747s were built?",
     "unit": "aircraft",
     "answer": 1574,
@@ -3511,6 +3787,7 @@
   {
     "id": "hoover-dam-height",
     "category": "Engineering",
+    "kind": "recall",
     "prompt": "How tall is the Hoover Dam?",
     "unit": "meters",
     "answer": 221,
@@ -3524,6 +3801,7 @@
   {
     "id": "london-eye-height",
     "category": "Engineering",
+    "kind": "recall",
     "prompt": "How tall is the London Eye?",
     "unit": "meters",
     "answer": 135,
@@ -3537,6 +3815,7 @@
   {
     "id": "gotthard-tunnel",
     "category": "Engineering",
+    "kind": "recall",
     "prompt": "How long is the Gotthard Base Tunnel in Switzerland, the world's longest railway tunnel?",
     "unit": "kilometers",
     "answer": 57,
@@ -3550,6 +3829,7 @@
   {
     "id": "rushmore-faces",
     "category": "Engineering",
+    "kind": "recall",
     "prompt": "How tall is each face on Mount Rushmore?",
     "unit": "meters",
     "answer": 18,
@@ -3563,6 +3843,7 @@
   {
     "id": "rail-gauge",
     "category": "Engineering",
+    "kind": "recall",
     "prompt": "How far apart are the rails on standard-gauge railway track?",
     "unit": "millimeters",
     "answer": 1435,
@@ -3576,6 +3857,7 @@
   {
     "id": "statue-liberty-copper",
     "category": "Engineering",
+    "kind": "recall",
     "prompt": "How thick is the copper skin of the Statue of Liberty?",
     "unit": "millimeters",
     "answer": 2.4,
@@ -3589,6 +3871,7 @@
   {
     "id": "ascii-characters",
     "category": "Technology",
+    "kind": "anchor",
     "prompt": "How many characters are in the original ASCII character set?",
     "unit": "characters",
     "answer": 128,
@@ -3602,6 +3885,7 @@
   {
     "id": "unicode-code-points",
     "category": "Technology",
+    "kind": "recall",
     "prompt": "How many code points does Unicode have room for?",
     "unit": "code points",
     "answer": 1114112,
@@ -3615,6 +3899,7 @@
   {
     "id": "agc-rom",
     "category": "Technology",
+    "kind": "recall",
     "prompt": "About how many kilobytes of read-only memory did the Apollo Guidance Computer have?",
     "unit": "kilobytes",
     "answer": 72,
@@ -3628,6 +3913,7 @@
   {
     "id": "ipv6-addresses",
     "category": "Technology",
+    "kind": "anchor",
     "prompt": "How many unique IPv6 addresses are possible?",
     "unit": "addresses",
     "answer": 3.4e+38,
@@ -3641,6 +3927,7 @@
   {
     "id": "qr-numeric-capacity",
     "category": "Technology",
+    "kind": "recall",
     "prompt": "What is the most digits a single QR code can hold?",
     "unit": "digits",
     "answer": 7089,
@@ -3654,6 +3941,7 @@
   {
     "id": "sms-length",
     "category": "Technology",
+    "kind": "anchor",
     "prompt": "How many characters fit in a single standard text message (SMS)?",
     "unit": "characters",
     "answer": 160,
@@ -3667,6 +3955,7 @@
   {
     "id": "bitcoin-block-time",
     "category": "Technology",
+    "kind": "anchor",
     "prompt": "On average, how many minutes apart are new Bitcoin blocks created?",
     "unit": "minutes",
     "answer": 10,
@@ -3680,6 +3969,7 @@
   {
     "id": "eniac-tubes",
     "category": "Technology",
+    "kind": "recall",
     "prompt": "About how many vacuum tubes did ENIAC contain?",
     "unit": "vacuum tubes",
     "answer": 17468,
@@ -3693,6 +3983,7 @@
   {
     "id": "microwave-frequency",
     "category": "Technology",
+    "kind": "recall",
     "prompt": "At what frequency do most microwave ovens operate?",
     "unit": "gigahertz",
     "answer": 2.45,
@@ -3706,6 +3997,7 @@
   {
     "id": "saffron-flowers",
     "category": "Food",
+    "kind": "recall",
     "prompt": "About how many crocus flowers does it take to make one gram of dried saffron?",
     "unit": "flowers",
     "answer": 150,
@@ -3719,6 +4011,7 @@
   {
     "id": "golf-ball-dimples",
     "category": "Sports",
+    "kind": "recall",
     "prompt": "About how many dimples are on a typical golf ball?",
     "unit": "dimples",
     "answer": 336,
@@ -3732,6 +4025,7 @@
   {
     "id": "tour-de-france-distance",
     "category": "Sports",
+    "kind": "anchor",
     "prompt": "About how far do riders cover over the three weeks of the Tour de France?",
     "unit": "kilometers",
     "answer": 3500,
@@ -3745,6 +4039,7 @@
   {
     "id": "mlb-season-games",
     "category": "Sports",
+    "kind": "anchor",
     "prompt": "How many games does each MLB team play in a regular season?",
     "unit": "games",
     "answer": 162,
@@ -3758,6 +4053,7 @@
   {
     "id": "fastest-tennis-serve",
     "category": "Sports",
+    "kind": "recall",
     "prompt": "How fast was the fastest tennis serve ever recorded?",
     "unit": "kilometers per hour",
     "answer": 263,
@@ -3771,6 +4067,7 @@
   {
     "id": "soccer-ball-panels",
     "category": "Sports",
+    "kind": "anchor",
     "prompt": "How many panels make up a classic black-and-white soccer ball?",
     "unit": "panels",
     "answer": 32,
@@ -3784,6 +4081,7 @@
   {
     "id": "long-jump-record",
     "category": "Sports",
+    "kind": "recall",
     "prompt": "What is the men's long jump world record?",
     "unit": "meters",
     "answer": 8.95,
@@ -3797,6 +4095,7 @@
   {
     "id": "cricket-pitch-length",
     "category": "Sports",
+    "kind": "anchor",
     "prompt": "How long is a cricket pitch between the two sets of stumps?",
     "unit": "meters",
     "answer": 20.12,
@@ -3810,6 +4109,7 @@
   {
     "id": "great-fire-houses",
     "category": "History",
+    "kind": "recall",
     "prompt": "About how many houses did the Great Fire of London destroy in 1666?",
     "unit": "houses",
     "answer": 13200,
@@ -3823,6 +4123,7 @@
   {
     "id": "declaration-signers",
     "category": "History",
+    "kind": "recall",
     "prompt": "How many people signed the U.S. Declaration of Independence?",
     "unit": "signers",
     "answer": 56,
@@ -3836,6 +4137,7 @@
   {
     "id": "mayflower-passengers",
     "category": "History",
+    "kind": "recall",
     "prompt": "How many passengers sailed on the Mayflower in 1620?",
     "unit": "passengers",
     "answer": 102,
@@ -3849,6 +4151,7 @@
   {
     "id": "ottoman-empire-years",
     "category": "History",
+    "kind": "recall",
     "prompt": "For about how many years did the Ottoman Empire last?",
     "unit": "years",
     "answer": 623,
@@ -3862,6 +4165,7 @@
   {
     "id": "pony-express-days",
     "category": "History",
+    "kind": "recall",
     "prompt": "About how many days did the Pony Express take to carry mail from Missouri to California?",
     "unit": "days",
     "answer": 10,
@@ -3875,6 +4179,7 @@
   {
     "id": "lindbergh-flight-hours",
     "category": "History",
+    "kind": "recall",
     "prompt": "How many hours did Charles Lindbergh's 1927 nonstop flight from New York to Paris take?",
     "unit": "hours",
     "answer": 33.5,
@@ -3888,6 +4193,7 @@
   {
     "id": "wright-first-flight",
     "category": "History",
+    "kind": "recall",
     "prompt": "How far did the Wright brothers' first powered flight travel in 1903?",
     "unit": "feet",
     "answer": 120,
@@ -3901,6 +4207,7 @@
   {
     "id": "shakespeare-plays",
     "category": "History",
+    "kind": "recall",
     "prompt": "About how many plays did Shakespeare write?",
     "unit": "plays",
     "answer": 39,
@@ -3914,6 +4221,7 @@
   {
     "id": "gettysburg-words",
     "category": "History",
+    "kind": "recall",
     "prompt": "How many words long is Lincoln's Gettysburg Address?",
     "unit": "words",
     "answer": 272,
@@ -3927,6 +4235,7 @@
   {
     "id": "hadrians-wall",
     "category": "History",
+    "kind": "recall",
     "prompt": "How long was Hadrian's Wall across northern England?",
     "unit": "kilometers",
     "answer": 117,
@@ -3940,6 +4249,7 @@
   {
     "id": "googol-digits",
     "category": "Math",
+    "kind": "reason",
     "prompt": "How many digits does a googol (10¹⁰⁰) have when written out?",
     "unit": "digits",
     "answer": 101,
@@ -3953,6 +4263,7 @@
   {
     "id": "sudoku-grids",
     "category": "Math",
+    "kind": "recall",
     "prompt": "How many valid completed 9×9 Sudoku grids are there?",
     "unit": "grids",
     "answer": 6.67e+21,
@@ -3966,6 +4277,7 @@
   {
     "id": "handshakes-30",
     "category": "Math",
+    "kind": "reason",
     "prompt": "If 30 people each shake hands once with everyone else, how many handshakes is that?",
     "unit": "handshakes",
     "answer": 435,
@@ -3979,6 +4291,7 @@
   {
     "id": "birthday-problem",
     "category": "Math",
+    "kind": "anchor",
     "prompt": "How many people do you need in a room for a better than 50% chance that two share a birthday?",
     "unit": "people",
     "answer": 23,
@@ -3992,6 +4305,7 @@
   {
     "id": "powerball-odds",
     "category": "Math",
+    "kind": "recall",
     "prompt": "How many possible Powerball number combinations are there? (One ticket's odds of winning the jackpot.)",
     "unit": "combinations",
     "answer": 292201338,
@@ -4005,6 +4319,7 @@
   {
     "id": "paper-folds-moon",
     "category": "Math",
+    "kind": "anchor",
     "prompt": "How many times would you have to fold a 0.1 mm sheet of paper in half for it to reach the Moon?",
     "unit": "folds",
     "answer": 42,
@@ -4018,6 +4333,7 @@
   {
     "id": "hundred-factorial-digits",
     "category": "Math",
+    "kind": "anchor",
     "prompt": "How many digits does 100! (100 factorial) have?",
     "unit": "digits",
     "answer": 158,
@@ -4031,6 +4347,7 @@
   {
     "id": "tic-tac-toe-games",
     "category": "Math",
+    "kind": "anchor",
     "prompt": "How many different possible games of tic-tac-toe are there?",
     "unit": "games",
     "answer": 255168,
@@ -4044,6 +4361,7 @@
   {
     "id": "chess-two-moves",
     "category": "Math",
+    "kind": "anchor",
     "prompt": "How many different chess games are possible after each player has made two moves?",
     "unit": "games",
     "answer": 197281,
@@ -4057,6 +4375,7 @@
   {
     "id": "poker-hands",
     "category": "Math",
+    "kind": "reason",
     "prompt": "How many different 5-card hands can be dealt from a standard 52-card deck?",
     "unit": "hands",
     "answer": 2598960,
@@ -4070,6 +4389,7 @@
   {
     "id": "carbon-12-atoms",
     "category": "Science",
+    "kind": "anchor",
     "prompt": "How many atoms are in 12 grams of carbon-12?",
     "unit": "atoms",
     "answer": 6.022e+23,
@@ -4083,6 +4403,7 @@
   {
     "id": "everest-boiling-point",
     "category": "Science",
+    "kind": "anchor",
     "prompt": "At what temperature does water boil on the summit of Mount Everest?",
     "unit": "°C",
     "answer": 70,
@@ -4096,6 +4417,7 @@
   {
     "id": "periodic-table-elements",
     "category": "Science",
+    "kind": "anchor",
     "prompt": "How many elements are on the periodic table?",
     "unit": "elements",
     "answer": 118,
@@ -4109,6 +4431,7 @@
   {
     "id": "gold-density",
     "category": "Science",
+    "kind": "recall",
     "prompt": "How many grams does one cubic centimeter of gold weigh?",
     "unit": "grams",
     "answer": 19.3,
@@ -4122,6 +4445,7 @@
   {
     "id": "proton-electron-mass",
     "category": "Science",
+    "kind": "recall",
     "prompt": "How many times heavier is a proton than an electron?",
     "unit": "times",
     "answer": 1836,
@@ -4135,6 +4459,7 @@
   {
     "id": "tungsten-melting-point",
     "category": "Science",
+    "kind": "recall",
     "prompt": "What is the melting point of tungsten, the metal with the highest melting point?",
     "unit": "°C",
     "answer": 3422,
@@ -4148,6 +4473,7 @@
   {
     "id": "carbon-14-half-life",
     "category": "Science",
+    "kind": "recall",
     "prompt": "What is the half-life of carbon-14, used in radiocarbon dating?",
     "unit": "years",
     "answer": 5730,
@@ -4161,6 +4487,7 @@
   {
     "id": "uranium-238-half-life",
     "category": "Science",
+    "kind": "recall",
     "prompt": "What is the half-life of uranium-238?",
     "unit": "years",
     "answer": 4468000000.0,
@@ -4174,6 +4501,7 @@
   {
     "id": "lhc-circumference",
     "category": "Science",
+    "kind": "recall",
     "prompt": "How long is the ring of the Large Hadron Collider?",
     "unit": "kilometers",
     "answer": 27,
@@ -4187,6 +4515,7 @@
   {
     "id": "earth-magnetic-field",
     "category": "Science",
+    "kind": "recall",
     "prompt": "How strong is Earth's magnetic field at the surface?",
     "unit": "microtesla",
     "answer": 50,
@@ -4195,6 +4524,636 @@
     "source": {
       "name": "Wikipedia – Earth's magnetic field",
       "url": "https://en.wikipedia.org/wiki/Earth%27s_magnetic_field"
+    }
+  },
+  {
+    "id": "esb-windows",
+    "category": "Engineering",
+    "kind": "reason",
+    "prompt": "How many windows does the Empire State Building have?",
+    "unit": "windows",
+    "answer": 6514,
+    "sigma": 0.3,
+    "fact": "Spread over 102 floors, that's roughly 60 windows a floor.",
+    "source": {
+      "name": "Empire State Building – Facts & Figures",
+      "url": "https://www.esbnyc.com/about/facts-figures"
+    }
+  },
+  {
+    "id": "esb-bricks",
+    "category": "Engineering",
+    "kind": "reason",
+    "prompt": "About how many bricks went into the Empire State Building?",
+    "unit": "bricks",
+    "answer": 10000000,
+    "sigma": 0.4,
+    "fact": "An estimated 10 million, about 100,000 for each of its 102 floors.",
+    "source": {
+      "name": "Empire State Building – Facts & Figures",
+      "url": "https://www.esbnyc.com/about/facts-figures"
+    }
+  },
+  {
+    "id": "us-convenience-stores",
+    "category": "Society",
+    "kind": "reason",
+    "prompt": "How many convenience stores are there in the United States?",
+    "unit": "stores",
+    "answer": 152000,
+    "sigma": 0.3,
+    "fact": "About 152,000 at the end of 2025, roughly one for every 2,200 people. About 122,600 of them sell fuel.",
+    "source": {
+      "name": "NACS – U.S. Convenience Store Count",
+      "url": "https://www.convenience.org/storecount"
+    }
+  },
+  {
+    "id": "us-dentists",
+    "category": "Society",
+    "kind": "reason",
+    "prompt": "How many dentists work in the United States?",
+    "unit": "dentists",
+    "answer": 161400,
+    "sigma": 0.3,
+    "fact": "About 161,000 in 2025, or one for every 2,100 Americans.",
+    "source": {
+      "name": "U.S. Bureau of Labor Statistics – Dentists",
+      "url": "https://www.bls.gov/ooh/healthcare/dentists.htm"
+    }
+  },
+  {
+    "id": "us-firefighters",
+    "category": "Society",
+    "kind": "reason",
+    "prompt": "How many firefighters are there in the United States, counting volunteers?",
+    "unit": "firefighters",
+    "answer": 1018100,
+    "sigma": 0.3,
+    "fact": "About 62% of them are volunteers, mostly in small towns.",
+    "source": {
+      "name": "National Volunteer Fire Council – Volunteer Fire Service Fact Sheet (NFPA data)",
+      "url": "https://www.nvfc.org/wp-content/uploads/2026/02/volunteer-fire-service-fact-sheet.pdf"
+    }
+  },
+  {
+    "id": "us-public-school-students",
+    "category": "Society",
+    "kind": "reason",
+    "prompt": "How many students attend U.S. public elementary and secondary schools?",
+    "unit": "students",
+    "answer": 49600000,
+    "sigma": 0.25,
+    "fact": "49.6 million in fall 2022, about one in seven Americans.",
+    "source": {
+      "name": "NCES – Back-to-school statistics",
+      "url": "https://nces.ed.gov/fastfacts/display.asp?id=372"
+    }
+  },
+  {
+    "id": "us-public-school-teachers",
+    "category": "Society",
+    "kind": "reason",
+    "prompt": "How many full-time teachers work in U.S. public elementary and secondary schools?",
+    "unit": "teachers",
+    "answer": 3200000,
+    "sigma": 0.3,
+    "fact": "About 3.2 million in fall 2022, roughly one for every 15 students.",
+    "source": {
+      "name": "NCES – Back-to-school statistics",
+      "url": "https://nces.ed.gov/fastfacts/display.asp?id=372"
+    }
+  },
+  {
+    "id": "us-flights-per-day",
+    "category": "Technology",
+    "kind": "reason",
+    "prompt": "How many flights does U.S. air traffic control handle on an average day?",
+    "unit": "flights",
+    "answer": 44360,
+    "sigma": 0.3,
+    "fact": "That includes airline, cargo, private and military flights. At peak times about 5,500 aircraft are in U.S. skies at once.",
+    "source": {
+      "name": "FAA – Air Traffic By the Numbers",
+      "url": "https://www.faa.gov/air_traffic/by_the_numbers"
+    }
+  },
+  {
+    "id": "us-births-2023",
+    "category": "Society",
+    "kind": "reason",
+    "prompt": "How many babies were born in the United States in 2023?",
+    "unit": "births",
+    "answer": 3596017,
+    "sigma": 0.25,
+    "fact": "About 9,900 a day.",
+    "source": {
+      "name": "CDC – Births and Natality (FastStats)",
+      "url": "https://www.cdc.gov/nchs/fastats/births.htm"
+    }
+  },
+  {
+    "id": "us-deaths-2023",
+    "category": "Society",
+    "kind": "reason",
+    "prompt": "How many people died in the United States in 2023?",
+    "unit": "deaths",
+    "answer": 3090964,
+    "sigma": 0.25,
+    "fact": "About 8,500 a day, so births still outnumbered deaths.",
+    "source": {
+      "name": "CDC – Deaths and Mortality (FastStats)",
+      "url": "https://www.cdc.gov/nchs/fastats/deaths.htm"
+    }
+  },
+  {
+    "id": "us-marriages-year",
+    "category": "Society",
+    "kind": "reason",
+    "prompt": "About how many marriages take place in the United States each year?",
+    "unit": "marriages",
+    "answer": 2041926,
+    "sigma": 0.3,
+    "fact": "About 6 for every 1,000 people a year.",
+    "source": {
+      "name": "CDC – Marriage and Divorce (FastStats)",
+      "url": "https://www.cdc.gov/nchs/fastats/marriage-divorce.htm"
+    }
+  },
+  {
+    "id": "us-gasoline-per-day",
+    "category": "Everyday",
+    "kind": "reason",
+    "prompt": "How many gallons of gasoline does the United States use per day?",
+    "unit": "gallons",
+    "answer": 375000000,
+    "sigma": 0.3,
+    "fact": "About 375 million gallons a day in 2025, a little over a gallon per person.",
+    "source": {
+      "name": "U.S. Energy Information Administration – Gasoline use",
+      "url": "https://www.eia.gov/tools/faqs/faq.php?id=23&t=10"
+    }
+  },
+  {
+    "id": "miles-per-driver",
+    "category": "Everyday",
+    "kind": "reason",
+    "prompt": "About how many miles does the average licensed U.S. driver drive in a year?",
+    "unit": "miles",
+    "answer": 13735,
+    "sigma": 0.25,
+    "fact": "13,735 miles in 2024, about 38 miles a day.",
+    "source": {
+      "name": "FHWA – Our Nation's Highways 2026",
+      "url": "https://www.fhwa.dot.gov/policyinformation/pubs/our_nations_highways_2026/drivers.cfm"
+    }
+  },
+  {
+    "id": "google-searches-day",
+    "category": "Technology",
+    "kind": "reason",
+    "prompt": "About how many Google searches happen each day?",
+    "unit": "searches",
+    "answer": 14000000000.0,
+    "sigma": 0.4,
+    "fact": "Google said in 2025 that it handles more than 5 trillion searches a year.",
+    "source": {
+      "name": "Search Engine Land – Google now sees more than 5 trillion searches per year",
+      "url": "https://searchengineland.com/google-5-trillion-searches-per-year-452928"
+    }
+  },
+  {
+    "id": "tv-hours-day",
+    "category": "Society",
+    "kind": "reason",
+    "prompt": "On average, how many hours a day do Americans spend watching TV?",
+    "unit": "hours",
+    "answer": 2.6,
+    "sigma": 0.25,
+    "fact": "It was the leisure activity Americans spent the most time on in 2024.",
+    "source": {
+      "name": "BLS – American Time Use Survey 2024 results",
+      "url": "https://www.bls.gov/news.release/archives/atus_06262025.pdf"
+    }
+  },
+  {
+    "id": "people-ever-lived",
+    "category": "History",
+    "kind": "reason",
+    "prompt": "About how many people have ever been born on Earth?",
+    "unit": "people",
+    "answer": 117000000000.0,
+    "sigma": 0.4,
+    "fact": "About 117 billion, so roughly 7% of everyone ever born is alive today.",
+    "source": {
+      "name": "Population Reference Bureau – How Many People Have Ever Lived on Earth?",
+      "url": "https://www.prb.org/articles/how-many-people-have-ever-lived-on-earth/"
+    }
+  },
+  {
+    "id": "human-biomass",
+    "category": "Human Body",
+    "kind": "reason",
+    "prompt": "What is the combined weight of every adult human on Earth?",
+    "unit": "tonnes",
+    "answer": 287000000,
+    "sigma": 0.3,
+    "fact": "A 2005 estimate: about 62 kg per adult on average.",
+    "source": {
+      "name": "BMC Public Health – The weight of nations (Walpole et al., 2012)",
+      "url": "https://bmcpublichealth.biomedcentral.com/articles/10.1186/1471-2458-12-439"
+    }
+  },
+  {
+    "id": "sand-grains",
+    "category": "Earth",
+    "kind": "reason",
+    "prompt": "About how many grains of sand are on all of Earth's beaches and deserts?",
+    "unit": "grains",
+    "answer": 7.5e+18,
+    "sigma": 0.8,
+    "fact": "A rough estimate by University of Hawaii researchers: grains in a teaspoon times teaspoons of sand.",
+    "source": {
+      "name": "NPR – Which is greater, the number of sand grains on Earth or stars in the sky?",
+      "url": "https://www.npr.org/sections/krulwich/2012/09/17/161096233/which-is-greater-the-number-of-sand-grains-on-earth-or-stars-in-the-sky"
+    }
+  },
+  {
+    "id": "cloud-water",
+    "category": "Earth",
+    "kind": "reason",
+    "prompt": "How much water is in a typical puffy cumulus cloud about 1 km across?",
+    "unit": "kilograms",
+    "answer": 500000,
+    "sigma": 0.4,
+    "fact": "About 1.1 million pounds, spread as tiny droplets through a cubic kilometer of air.",
+    "source": {
+      "name": "USGS – How much does a cloud weigh?",
+      "url": "https://www.usgs.gov/water-science-school/science/how-much-does-a-cloud-weigh"
+    }
+  },
+  {
+    "id": "books-ever-published",
+    "category": "History",
+    "kind": "reason",
+    "prompt": "In 2010, Google estimated how many different books had ever been published?",
+    "unit": "books",
+    "answer": 130000000.0,
+    "sigma": 0.4,
+    "fact": "Its count was 129,864,880, using a definition close to one ISBN per edition.",
+    "source": {
+      "name": "NPR – Google tallies 129,864,880 titles",
+      "url": "https://www.npr.org/sections/thetwo-way/2010/08/06/129027628/google-tallies-129-864-880-titles"
+    }
+  },
+  {
+    "id": "words-spoken-day",
+    "category": "Human Body",
+    "kind": "reason",
+    "prompt": "About how many words does a person speak in a day?",
+    "unit": "words",
+    "answer": 16000,
+    "sigma": 0.3,
+    "fact": "A 2007 study recorded people through the day and found men and women both spoke about 16,000.",
+    "source": {
+      "name": "UT Austin News – Do women really talk more than men?",
+      "url": "https://news.utexas.edu/2007/07/05/do-women-really-talk-more-than-men-research-refutes-popular-beliefs"
+    }
+  },
+  {
+    "id": "coca-cola-servings-day",
+    "category": "Food",
+    "kind": "reason",
+    "prompt": "How many Coca-Cola Company drinks are served worldwide each day?",
+    "unit": "drinks",
+    "answer": 2200000000.0,
+    "sigma": 0.3,
+    "fact": "Across more than 200 countries, about one drink a day for every four people on Earth.",
+    "source": {
+      "name": "The Coca-Cola Company – About us",
+      "url": "https://www.coca-colacompany.com/about-us/faq/our-company"
+    }
+  },
+  {
+    "id": "world-cattle",
+    "category": "Animals",
+    "kind": "reason",
+    "prompt": "About how many cattle are there in the world?",
+    "unit": "cattle",
+    "answer": 1580000000.0,
+    "sigma": 0.3,
+    "fact": "About 1.58 billion in 2024, roughly one for every five people.",
+    "source": {
+      "name": "Our World in Data – Cattle (FAO data)",
+      "url": "https://ourworldindata.org/grapher/cattle-livestock-count-heads"
+    }
+  },
+  {
+    "id": "us-cattle",
+    "category": "Animals",
+    "kind": "reason",
+    "prompt": "How many cattle are there in the United States?",
+    "unit": "cattle",
+    "answer": 86700000,
+    "sigma": 0.25,
+    "fact": "86.7 million on January 1, 2025. Texas has about 14% of them.",
+    "source": {
+      "name": "USDA NASS – Cattle, January 2025",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/h702q636h/sf26b275x/8g84pg947/catl0125.txt"
+    }
+  },
+  {
+    "id": "netherlands-bikes",
+    "category": "Society",
+    "kind": "reason",
+    "prompt": "About how many bicycles are there in the Netherlands?",
+    "unit": "bicycles",
+    "answer": 23000000,
+    "sigma": 0.25,
+    "fact": "About 1.3 bikes per person, for roughly 17.5 million people.",
+    "source": {
+      "name": "Government of the Netherlands – Bicycles",
+      "url": "https://www.government.nl/topics/bicycles"
+    }
+  },
+  {
+    "id": "us-post-offices",
+    "category": "Society",
+    "kind": "reason",
+    "prompt": "How many post offices does the U.S. Postal Service run?",
+    "unit": "post offices",
+    "answer": 31123,
+    "sigma": 0.3,
+    "fact": "About 33,900 counting contract offices in other shops.",
+    "source": {
+      "name": "USPS – Postal Facts: Size and Scope",
+      "url": "https://facts.usps.com/size-and-scope/"
+    }
+  },
+  {
+    "id": "us-mcdonalds",
+    "category": "Food",
+    "kind": "reason",
+    "prompt": "How many McDonald's restaurants are there in the United States?",
+    "unit": "restaurants",
+    "answer": 13706,
+    "sigma": 0.3,
+    "fact": "13,706 at the end of 2025. The U.S. peak was 14,350 in 2014.",
+    "source": {
+      "name": "McDonald's – Restaurants by Market 2025",
+      "url": "https://corporate.mcdonalds.com/content/dam/sites/corp/nfl/pdf/Restaurants%20by%20Market%202025.pdf"
+    }
+  },
+  {
+    "id": "us-wind-turbines",
+    "category": "Engineering",
+    "kind": "reason",
+    "prompt": "How many wind turbines are there in the United States?",
+    "unit": "turbines",
+    "answer": 77800,
+    "sigma": 0.3,
+    "fact": "About 77,800 at the end of 2025, across 45 states.",
+    "source": {
+      "name": "USGS – U.S. Wind Turbine Database",
+      "url": "https://energy.usgs.gov/uswtdb/"
+    }
+  },
+  {
+    "id": "us-cell-sites",
+    "category": "Technology",
+    "kind": "reason",
+    "prompt": "How many cell sites (towers and other antenna sites) are there in the United States?",
+    "unit": "cell sites",
+    "answer": 450000,
+    "sigma": 0.3,
+    "fact": "Nearly 450,000 at the end of 2024, after more than 15,000 were added that year.",
+    "source": {
+      "name": "CTIA – 2025 Annual Survey Highlights",
+      "url": "https://mma.prnewswire.com/media/2767258/2025_Annual_Survey_Highlights.pdf"
+    }
+  },
+  {
+    "id": "us-bridges",
+    "category": "Engineering",
+    "kind": "reason",
+    "prompt": "How many bridges are on public roads in the United States?",
+    "unit": "bridges",
+    "answer": 620762,
+    "sigma": 0.3,
+    "fact": "620,762 in 2024, about one for every 550 people.",
+    "source": {
+      "name": "FHWA – Our Nation's Highways 2026",
+      "url": "https://www.fhwa.dot.gov/policyinformation/pubs/our_nations_highways_2026/roads.cfm"
+    }
+  },
+  {
+    "id": "central-park-trees",
+    "category": "Society",
+    "kind": "reason",
+    "prompt": "About how many trees are in New York's Central Park?",
+    "unit": "trees",
+    "answer": 18000,
+    "sigma": 0.3,
+    "fact": "About 18,000 on 843 acres, roughly 21 per acre.",
+    "source": {
+      "name": "Central Park Conservancy – Central Park Tree Guide",
+      "url": "https://www.centralparknyc.org/articles/central-park-tree-guide"
+    }
+  },
+  {
+    "id": "nyc-fire-hydrants",
+    "category": "Society",
+    "kind": "reason",
+    "prompt": "How many fire hydrants are there in New York City?",
+    "unit": "hydrants",
+    "answer": 109000,
+    "sigma": 0.3,
+    "fact": "109,586 in 2019, by the city comptroller's count.",
+    "source": {
+      "name": "NYC Comptroller – Audit of DEP fire hydrant inspections",
+      "url": "https://comptroller.nyc.gov/reports/audit-report-on-the-department-of-environmental-protections-handling-of-fire-hydrant-inspections-and-repairs"
+    }
+  },
+  {
+    "id": "crayola-crayons-year",
+    "category": "Everyday",
+    "kind": "reason",
+    "prompt": "How many crayons does Crayola make in a year?",
+    "unit": "crayons",
+    "answer": 3000000000.0,
+    "sigma": 0.3,
+    "fact": "Nearly 3 billion, about 12 million a day.",
+    "source": {
+      "name": "Crayola – How many crayons do you manufacture per year?",
+      "url": "https://www.crayola.com/faqs/how-many-crayons-do-you-manufacture-per-year-faq"
+    }
+  },
+  {
+    "id": "thanksgiving-turkeys",
+    "category": "Food",
+    "kind": "reason",
+    "prompt": "About how many turkeys do Americans eat on Thanksgiving?",
+    "unit": "turkeys",
+    "answer": 46000000,
+    "sigma": 0.3,
+    "fact": "The National Turkey Federation's estimate, nearly a fifth of the year's turkeys.",
+    "source": {
+      "name": "The Poultry Site – 46 million birds (National Turkey Federation)",
+      "url": "https://thepoultrysite.com/news/2016/11/americans-ready-to-celebrate-thanksgiving-with-46-million-respectable-birds"
+    }
+  },
+  {
+    "id": "commute-hours-year",
+    "category": "Everyday",
+    "kind": "reason",
+    "prompt": "About how many hours a year does the average U.S. worker spend commuting?",
+    "unit": "hours",
+    "answer": 223,
+    "sigma": 0.3,
+    "fact": "The average one-way commute was 26.8 minutes in 2023. Twice a day for about 250 workdays is about 223 hours.",
+    "source": {
+      "name": "NAHB Eye on Housing – Travel time to work (2023 ACS data)",
+      "url": "https://eyeonhousing.org/2024/10/travel-time-to-work-across-congressional-districts/"
+    }
+  },
+  {
+    "id": "minutes-in-year",
+    "category": "Math",
+    "kind": "reason",
+    "prompt": "How many minutes are in a (non-leap) year?",
+    "unit": "minutes",
+    "answer": 525600,
+    "sigma": 0.2,
+    "fact": "60 × 24 × 365. It's also the opening line of a song from the musical Rent.",
+    "source": {
+      "name": "Wikipedia – Year",
+      "url": "https://en.wikipedia.org/wiki/Year"
+    }
+  },
+  {
+    "id": "walk-around-equator",
+    "category": "Earth",
+    "kind": "reason",
+    "prompt": "Walking nonstop at 5 km/h, how many days would it take to walk around Earth's equator?",
+    "unit": "days",
+    "answer": 334,
+    "sigma": 0.25,
+    "fact": "The equator is about 40,075 km long, so about 8,000 hours of walking.",
+    "source": {
+      "name": "NASA – Earth Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+    }
+  },
+  {
+    "id": "drive-to-moon",
+    "category": "Space",
+    "kind": "reason",
+    "prompt": "Driving nonstop at 100 km/h, how many days would it take to cover the distance to the Moon?",
+    "unit": "days",
+    "answer": 160,
+    "sigma": 0.25,
+    "fact": "The Moon is about 384,400 km away, so about 3,844 hours of driving.",
+    "source": {
+      "name": "NASA – Moon Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
+    }
+  },
+  {
+    "id": "air-in-room",
+    "category": "Science",
+    "kind": "reason",
+    "prompt": "How much does the air in a 4 m × 5 m room with a 2.5 m ceiling weigh?",
+    "unit": "kilograms",
+    "answer": 60,
+    "sigma": 0.3,
+    "fact": "Air weighs about 1.2 kg per cubic meter at room temperature, and the room holds 50 m³.",
+    "source": {
+      "name": "Wikipedia – Density of air",
+      "url": "https://en.wikipedia.org/wiki/Density_of_air"
+    }
+  },
+  {
+    "id": "paper-stack-meter",
+    "category": "Everyday",
+    "kind": "reason",
+    "prompt": "How many sheets of ordinary printer paper make a stack 1 meter tall?",
+    "unit": "sheets",
+    "answer": 10000,
+    "sigma": 0.3,
+    "fact": "Printer paper is about 0.1 mm thick, so a 500-sheet ream is about 5 cm.",
+    "source": {
+      "name": "Wikipedia – Paper",
+      "url": "https://en.wikipedia.org/wiki/Paper"
+    }
+  },
+  {
+    "id": "lifetime-calories",
+    "category": "Food",
+    "kind": "reason",
+    "prompt": "At 2,000 calories a day, about how many calories does a person eat in 80 years?",
+    "unit": "calories (kcal)",
+    "answer": 58400000,
+    "sigma": 0.3,
+    "fact": "2,000 × 365 × 80. That's the calorie reference used on U.S. nutrition labels.",
+    "source": {
+      "name": "FDA – Daily Value on the Nutrition Facts label",
+      "url": "https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels"
+    }
+  },
+  {
+    "id": "pixels-4k",
+    "category": "Technology",
+    "kind": "anchor",
+    "prompt": "How many pixels are on a 4K TV screen?",
+    "unit": "pixels",
+    "answer": 8294400,
+    "sigma": 0.3,
+    "fact": "3,840 × 2,160, four times as many as a 1080p screen.",
+    "source": {
+      "name": "Wikipedia – 4K resolution",
+      "url": "https://en.wikipedia.org/wiki/4K_resolution"
+    }
+  },
+  {
+    "id": "password-8-lowercase",
+    "category": "Math",
+    "kind": "reason",
+    "prompt": "How many different 8-letter passwords can be made from lowercase letters only?",
+    "unit": "passwords",
+    "answer": 209000000000.0,
+    "sigma": 0.5,
+    "fact": "26⁸, about 209 billion. A fast computer can try them all in minutes.",
+    "source": {
+      "name": "Wikipedia – Password strength",
+      "url": "https://en.wikipedia.org/wiki/Password_strength"
+    }
+  },
+  {
+    "id": "count-to-million",
+    "category": "Math",
+    "kind": "reason",
+    "prompt": "Counting one number per second without stopping, how many days would it take to count to one million?",
+    "unit": "days",
+    "answer": 11.6,
+    "sigma": 0.25,
+    "fact": "A million seconds is about 11.6 days. A billion seconds is about 32 years.",
+    "source": {
+      "name": "Wikipedia – 1,000,000",
+      "url": "https://en.wikipedia.org/wiki/1,000,000"
+    }
+  },
+  {
+    "id": "light-around-earth",
+    "category": "Science",
+    "kind": "anchor",
+    "prompt": "How many times could light travel around Earth's equator in one second?",
+    "unit": "times",
+    "answer": 7.5,
+    "sigma": 0.25,
+    "fact": "Light covers about 300,000 km a second, and the equator is about 40,000 km.",
+    "source": {
+      "name": "Wikipedia – Speed of light",
+      "url": "https://en.wikipedia.org/wiki/Speed_of_light"
     }
   }
 ]

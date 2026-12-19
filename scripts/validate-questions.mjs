@@ -13,6 +13,8 @@ export const CATEGORIES = [
   "Engineering", "Technology", "Food", "Sports", "History", "Math", "Science",
 ];
 
+export const KINDS = ["reason", "anchor", "recall"];
+
 const ID_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
 /** Returns a list of human-readable problems (empty = valid). */
@@ -31,6 +33,7 @@ export function validateQuestions(questions) {
       if (typeof q[f] !== "string" || !q[f].trim()) errors.push(`${where}: missing ${f}`);
     }
     if (q.category && !CATEGORIES.includes(q.category)) errors.push(`${where}: unknown category "${q.category}"`);
+    if (!KINDS.includes(q.kind)) errors.push(`${where}: kind must be one of ${KINDS.join(", ")}`);
     if (typeof q.prompt === "string") {
       const key = q.prompt.trim().toLowerCase();
       if (prompts.has(key)) errors.push(`${where}: duplicate prompt`);
@@ -49,7 +52,7 @@ export function validateQuestions(questions) {
     if (!q.source || typeof q.source.url !== "string" || !/^https:\/\/[^\s]+$/.test(q.source.url)) {
       errors.push(`${where}: source.url must be an https URL`);
     }
-    const extra = Object.keys(q).filter((k) => !["id", "category", "prompt", "unit", "answer", "sigma", "fact", "source"].includes(k));
+    const extra = Object.keys(q).filter((k) => !["id", "category", "kind", "prompt", "unit", "answer", "sigma", "fact", "source"].includes(k));
     if (extra.length) errors.push(`${where}: unknown field(s) ${extra.join(", ")}`);
   });
   return errors;
@@ -66,6 +69,9 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   }
   const byCat = {};
   for (const q of questions) byCat[q.category] = (byCat[q.category] ?? 0) + 1;
-  console.log(`✓ ${questions.length} questions valid → ${Math.floor(questions.length / 3)} days per cycle before any repeat.`);
+  const byKind = {};
+  for (const q of questions) byKind[q.kind] = (byKind[q.kind] ?? 0) + 1;
+  console.log(`✓ ${questions.length} questions valid.`);
+  console.log("  " + KINDS.map((k) => `${k}: ${byKind[k] ?? 0}`).join(" · "));
   console.log("  " + Object.entries(byCat).sort((a, b) => b[1] - a[1]).map(([c, n]) => `${c}: ${n}`).join(" · "));
 }

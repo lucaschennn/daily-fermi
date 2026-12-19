@@ -6,80 +6,123 @@ Each question is labelled by how a player can get to the answer:
 - **Anchor:** needs one widely known fact (Earth's circumference, the speed of light, the U.S. population), then reasoning gets close.
 - **Recall:** you either know the specific fact or you guess. Reasoning doesn't narrow it much.
 
-Audited 329 questions on 2026-12-19.
+Audited 374 questions on 2026-12-19. The label is stored in each question's `kind` field. From 2027-02-17 every daily puzzle has two Reason/Anchor questions and one Recall question (see `src/lib/schedule.ts`).
 
 ## Totals
 
 | Label | Questions | Share |
 |---|---|---|
-| Reason | 40 | 12% |
-| Anchor | 94 | 29% |
-| Recall | 195 | 59% |
+| Reason | 83 | 22% |
+| Anchor | 96 | 26% |
+| Recall | 195 | 52% |
 
 ## By category
 
 | Category | Reason | Anchor | Recall |
 |---|---|---|---|
-| Earth | 2 | 10 | 31 |
-| Space | 0 | 13 | 26 |
-| Engineering | 0 | 1 | 35 |
-| Society | 8 | 12 | 10 |
-| Human Body | 5 | 14 | 6 |
-| Animals | 0 | 4 | 19 |
-| History | 0 | 0 | 22 |
-| Technology | 2 | 6 | 13 |
-| Food | 7 | 5 | 7 |
-| Everyday | 7 | 8 | 3 |
+| Earth | 5 | 10 | 31 |
+| Society | 21 | 12 | 10 |
+| Space | 1 | 13 | 26 |
+| Engineering | 4 | 1 | 35 |
+| Human Body | 7 | 14 | 6 |
+| Animals | 2 | 4 | 19 |
+| Technology | 5 | 7 | 13 |
+| History | 2 | 0 | 22 |
+| Everyday | 12 | 8 | 3 |
+| Food | 11 | 5 | 7 |
+| Math | 10 | 8 | 3 |
+| Science | 1 | 8 | 10 |
 | Sports | 2 | 6 | 10 |
-| Math | 7 | 8 | 3 |
-| Science | 0 | 7 | 10 |
 
-## Reason (40)
+## Reason (83)
 
 | Category | ID | Question |
 |---|---|---|
+| Animals | `us-cattle` | How many cattle are there in the United States? |
+| Animals | `world-cattle` | About how many cattle are there in the world? |
+| Earth | `cloud-water` | How much water is in a typical puffy cumulus cloud about 1 km across? |
 | Earth | `ocean-volume` | What is the total volume of water in Earth's oceans? |
+| Earth | `sand-grains` | About how many grains of sand are on all of Earth's beaches and deserts? |
 | Earth | `trees-on-earth` | About how many trees are there on Earth? |
+| Earth | `walk-around-equator` | Walking nonstop at 5 km/h, how many days would it take to walk around Earth's equator? |
+| Engineering | `esb-bricks` | About how many bricks went into the Empire State Building? |
+| Engineering | `esb-windows` | How many windows does the Empire State Building have? |
+| Engineering | `us-bridges` | How many bridges are on public roads in the United States? |
+| Engineering | `us-wind-turbines` | How many wind turbines are there in the United States? |
+| Everyday | `commute-hours-year` | About how many hours a year does the average U.S. worker spend commuting? |
+| Everyday | `crayola-crayons-year` | How many crayons does Crayola make in a year? |
 | Everyday | `credit-card-length` | How long is a standard credit card? |
 | Everyday | `dollar-bill-length` | How long is a U.S. dollar bill? |
+| Everyday | `miles-per-driver` | About how many miles does the average licensed U.S. driver drive in a year? |
 | Everyday | `olympic-pool-volume` | How much water does an Olympic-size swimming pool hold (50 m × 25 m × 2 m deep)? |
+| Everyday | `paper-stack-meter` | How many sheets of ordinary printer paper make a stack 1 meter tall? |
 | Everyday | `shower-water` | About how much water does the average American shower use? |
 | Everyday | `toilet-paper-lifetime` | About how many trees' worth of wood does one person's lifetime of toilet paper use? (Assume about 1 tree per 1,000 rolls and 100 rolls per year for 80 years.) |
+| Everyday | `us-gasoline-per-day` | How many gallons of gasoline does the United States use per day? |
 | Everyday | `us-household-electricity` | How much electricity does the average U.S. home use in a year? |
 | Everyday | `us-mail-pieces` | About how many pieces of mail does the U.S. Postal Service handle in a year? |
+| Food | `coca-cola-servings-day` | How many Coca-Cola Company drinks are served worldwide each day? |
 | Food | `corn-kernels` | About how many kernels are on an average ear of corn? |
 | Food | `egg-hen-year` | About how many eggs does a modern commercial laying hen produce per year? |
 | Food | `hot-dogs-us` | About how many hot dogs do Americans eat per year? |
+| Food | `lifetime-calories` | At 2,000 calories a day, about how many calories does a person eat in 80 years? |
 | Food | `milk-per-cow` | About how much milk does an average U.S. dairy cow produce in a year? |
 | Food | `pizza-slices-second` | About how many slices of pizza do Americans eat every second? |
 | Food | `strawberry-seeds` | About how many seeds are on the outside of an average strawberry? |
+| Food | `thanksgiving-turkeys` | About how many turkeys do Americans eat on Thanksgiving? |
 | Food | `us-coffee-cups-day` | About how many cups of coffee does the average American coffee drinker have per day? |
+| Food | `us-mcdonalds` | How many McDonald's restaurants are there in the United States? |
+| History | `books-ever-published` | In 2010, Google estimated how many different books had ever been published? |
+| History | `people-ever-lived` | About how many people have ever been born on Earth? |
 | Human Body | `breaths-per-day` | About how many breaths does an adult take in a day? |
 | Human Body | `heart-pumped-per-day` | About how much blood does a resting heart pump in a day? |
 | Human Body | `heartbeats-per-day` | About how many times does your heart beat in one day? |
+| Human Body | `human-biomass` | What is the combined weight of every adult human on Earth? |
 | Human Body | `human-walking-speed` | What is a typical adult's comfortable walking speed? |
 | Human Body | `lifetime-asleep` | If you sleep 8 hours a night, how many years of an 80-year life would you spend asleep? |
+| Human Body | `words-spoken-day` | About how many words does a person speak in a day? |
 | Math | `billion-seconds` | How many years is one billion seconds? |
 | Math | `chessboard-rice` | One grain of rice on the first square of a chessboard, two on the next, four on the next, doubling for all 64 squares. How many grains in total? |
+| Math | `count-to-million` | Counting one number per second without stopping, how many days would it take to count to one million? |
 | Math | `googol-digits` | How many digits does a googol (10¹⁰⁰) have when written out? |
 | Math | `handshakes-30` | If 30 people each shake hands once with everyone else, how many handshakes is that? |
+| Math | `minutes-in-year` | How many minutes are in a (non-leap) year? |
+| Math | `password-8-lowercase` | How many different 8-letter passwords can be made from lowercase letters only? |
 | Math | `poker-hands` | How many different 5-card hands can be dealt from a standard 52-card deck? |
 | Math | `seconds-in-year` | How many seconds are in a (non-leap) year? |
 | Math | `ten-books-arrangements` | In how many different orders can you arrange 10 different books on a shelf? |
+| Science | `air-in-room` | How much does the air in a 4 m × 5 m room with a 2.5 m ceiling weigh? |
 | Society | `airline-passengers-year` | About how many airline passenger trips were taken worldwide in 2024? |
 | Society | `atl-passengers` | How many passengers passed through Atlanta's Hartsfield-Jackson airport, the world's busiest, in 2024? |
 | Society | `births-per-year` | About how many babies are born worldwide each year? |
+| Society | `central-park-trees` | About how many trees are in New York's Central Park? |
 | Society | `eiffel-visitors` | About how many people visit the Eiffel Tower each year? |
 | Society | `mcdonalds-restaurants` | How many McDonald's restaurants are there worldwide? |
+| Society | `netherlands-bikes` | About how many bicycles are there in the Netherlands? |
+| Society | `nyc-fire-hydrants` | How many fire hydrants are there in New York City? |
 | Society | `starbucks-stores` | How many Starbucks stores are there worldwide? |
+| Society | `tv-hours-day` | On average, how many hours a day do Americans spend watching TV? |
+| Society | `us-births-2023` | How many babies were born in the United States in 2023? |
+| Society | `us-convenience-stores` | How many convenience stores are there in the United States? |
+| Society | `us-deaths-2023` | How many people died in the United States in 2023? |
+| Society | `us-dentists` | How many dentists work in the United States? |
 | Society | `us-dogs` | About how many pet dogs live in U.S. households? |
+| Society | `us-firefighters` | How many firefighters are there in the United States, counting volunteers? |
 | Society | `us-hospitals` | About how many hospitals are there in the United States? |
+| Society | `us-marriages-year` | About how many marriages take place in the United States each year? |
+| Society | `us-post-offices` | How many post offices does the U.S. Postal Service run? |
+| Society | `us-public-school-students` | How many students attend U.S. public elementary and secondary schools? |
+| Society | `us-public-school-teachers` | How many full-time teachers work in U.S. public elementary and secondary schools? |
+| Space | `drive-to-moon` | Driving nonstop at 100 km/h, how many days would it take to cover the distance to the Moon? |
 | Sports | `nfl-field-area` | What is the total area of an American football field, including both end zones? |
 | Sports | `wimbledon-balls` | About how many tennis balls are used during the two weeks of the Wimbledon Championships? |
+| Technology | `google-searches-day` | About how many Google searches happen each day? |
 | Technology | `smartphones-shipped` | How many smartphones were shipped worldwide in 2024? |
 | Technology | `type-war-and-peace` | A typical person types about 40 words per minute. About how many hours would it take to type the roughly 580,000 words of 'War and Peace'? |
+| Technology | `us-cell-sites` | How many cell sites (towers and other antenna sites) are there in the United States? |
+| Technology | `us-flights-per-day` | How many flights does U.S. air traffic control handle on an average day? |
 
-## Anchor (94)
+## Anchor (96)
 
 | Category | ID | Question |
 |---|---|---|
@@ -135,6 +178,7 @@ Audited 329 questions on 2026-12-19.
 | Math | `tic-tac-toe-games` | How many different possible games of tic-tac-toe are there? |
 | Science | `carbon-12-atoms` | How many atoms are in 12 grams of carbon-12? |
 | Science | `everest-boiling-point` | At what temperature does water boil on the summit of Mount Everest? |
+| Science | `light-around-earth` | How many times could light travel around Earth's equator in one second? |
 | Science | `molecules-glass-water` | About how many water molecules are in a 250 mL glass of water? |
 | Science | `periodic-table-elements` | How many elements are on the periodic table? |
 | Science | `solar-energy-earth` | About how much solar power continuously strikes the top of Earth's atmosphere? |
@@ -176,6 +220,7 @@ Audited 329 questions on 2026-12-19.
 | Technology | `gps-satellites` | How many satellites does the U.S. GPS constellation need to provide full worldwide coverage? |
 | Technology | `ipv4-addresses` | How many unique IPv4 internet addresses are possible? |
 | Technology | `ipv6-addresses` | How many unique IPv6 addresses are possible? |
+| Technology | `pixels-4k` | How many pixels are on a 4K TV screen? |
 | Technology | `sms-length` | How many characters fit in a single standard text message (SMS)? |
 
 ## Recall (195)

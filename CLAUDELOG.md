@@ -10,7 +10,7 @@ Every "Definition of Done" item in CLAUDE.md is addressed. The one step left is 
 
 | DoD item | Where / how it's satisfied |
 |---|---|
-| Fresh questions every day | Deterministic schedule (`src/lib/schedule.ts`): 329 questions (era 2 from 2027-02-17; 223 before), 109 days per cycle, reshuffled every cycle. Tested for 5 years of dates. |
+| Fresh questions every day | Deterministic schedule (`src/lib/schedule.ts`): 374 questions. Era 2 (from 2027-02-17) draws two reason/anchor questions and one recall question per day from frozen id lists; era 1 (223 questions, 74-day cycle) is pinned by a snapshot test. Tested for 5 years of dates. |
 | Accurately stores player results | `localStorage` history and in-progress state (`src/lib/storage.ts`); server-side distribution in Redis (`src/lib/score-store.ts`) |
 | Accurately reflects player results | Results screen (score, per-question breakdown, histogram, percentile), `/history` page (stats, streaks, per-game details) |
 | Playable end to end | Played through in a browser (desktop dark, mobile light): intro → 3 questions → reveal → results → history, plus resume-after-reload |
@@ -128,3 +128,8 @@ Other measures: one `h1` per view; landmarks; skip link; every input labeled wit
 - Rewrote UI copy in plainer language; removed rank titles and button emoji; corrected the privacy wording (guesses are sent for the daily chart).
 - Added 106 questions (329 total), weighted toward the thinner categories. New era starts 2027-02-17, the first day after era 1's first full cycle, so no existing day changes.
 - Fact-checked about 25 of the less certain new figures with web search (Wikipedia/NASA/EPA were unreachable from the session sandbox): dropped Roman road length (estimates disputed) and corrected the Unicode, inner-core, shower and Everest-boiling facts. `npm run check-sources` could not run there either; run it locally.
+
+### 2026-12-19: question quality pass
+- Owner noticed most questions were trivia. Audited the bank: each question now has `kind` (reason / anchor / recall); 59% were recall. Full list in `docs/QUESTION-AUDIT.md`.
+- Added 45 reason/anchor questions with figures checked by web search against primary sources (BLS, CDC, NCES, FAA, EIA, USDA, USPS, FHWA, company fact pages). Wikipedia/NASA/EPA pages can't be fetched from the sandbox, so links still need `npm run check-sources`.
+- Schedule: era 2 is now a pool era (`src/data/rotation-2027-02-17.json`) picking by id, so the bank order no longer matters. Every day has 2 fermi + 1 recall; recall picks avoid the day's categories. Era 1 is pinned by `tests/fixtures/era1-puzzles.json`.

@@ -4,7 +4,7 @@ A daily estimation game in the spirit of Wordle. Every day at **midnight Eastern
 
 - **No login.** Progress and history live in `localStorage`.
 - **Global ranking.** After finishing, each player sees a histogram of everyone's score for the day and their percentile.
-- **Every answer is sourced.** 329 curated questions, each with a citation shown after the reveal (full list: [docs/SOURCES.md](docs/SOURCES.md), which contains spoilers).
+- **Every answer is sourced.** 374 curated questions, each with a citation shown after the reveal (full list: [docs/SOURCES.md](docs/SOURCES.md), which contains spoilers).
 
 Stack: Next.js 16 (App Router) · React 19 · TypeScript · plain CSS · Upstash Redis (REST) for the score distribution · Vitest.
 
@@ -47,12 +47,17 @@ Nothing needs to run daily. The puzzle for any date is a pure function of the da
 ## How it works
 
 - **Daily rollover:** `src/lib/date.ts` derives the game date in `America/New_York` (DST-aware) from the player's clock.
-- **Question schedule:** `src/lib/schedule.ts` shuffles the bank deterministically, per cycle, with a seeded PRNG. Each cycle serves every question once (109 days from 2027-02-17; 74 before), and each day mixes categories. The next cycle uses a new shuffle, so the trios differ.
+- **Question schedule:** `src/lib/schedule.ts` shuffles the bank deterministically, per cycle, with a seeded PRNG. From 2027-02-17 each day has two questions you can reason toward and one trivia question; the 179 reasoning questions cycle every 89 days, the 195 trivia questions every 195 days. Before that, each 74-day cycle serves every question once, and each day mixes categories. The next cycle uses a new shuffle, so the trios differ.
 - **Scoring:** `points = round(100 · exp(−½ · (log10(guess/answer) / σ)²))`, where σ is a per-question tolerance in orders of magnitude (default 0.4). Each question is worth up to 100 points, so a day is worth up to 300.
 - **Global stats:** `POST /api/scores` takes the three guesses and **recomputes the score on the server**. It counts one submission per anonymous browser ID per day, via an atomic Lua script in Redis. `GET /api/scores?date=` returns the distribution.
 
 ## Adding questions
 
-1. Append entries to `src/data/questions.json` (see the existing format; every entry needs a `source`).
+1. Append entries to `src/data/questions.json` (see the existing format; every entry needs a `source` and a `kind`):
+   - `reason`: you can work it out from everyday knowledge (people × rate × time).
+   - `anchor`: one widely known fact, then reasoning.
+   - `recall`: you know the specific fact or you guess.
 2. `npm run validate && npm run check-sources && npm run sources-doc`
-3. In `src/lib/schedule.ts`, add a new **era** with a `startDate` in the future, `bankSize` set to the new total, and a new `seed`. Never edit past eras. That keeps every past day's puzzle, and its score distribution, stable.
+3. Copy the newest `src/data/rotation-*.json` to a new file named for a **future** start date, add the new ids to `fermi` (reason/anchor) or `recall`, and add an era for it in `src/lib/schedule.ts` with a new `seed`. Never edit past eras or their rotation files. That keeps every past day's puzzle, and its score distribution, stable (a test checks this).
+
+Each day of a rotation has two `fermi` questions and one `recall` question. `docs/QUESTION-AUDIT.md` lists every question by kind.
