@@ -57,16 +57,9 @@ describe("schedule", () => {
     }
   });
 
-  it("never repeats a question within era 1's first cycle", () => {
-    const perCycle = daysPerCycle(ERAS[0]);
-    const seen = new Set<string>();
-    for (let d = 0; d < perCycle; d++) {
-      for (const q of getPuzzle(addDays(LAUNCH_DATE, d)).questions) {
-        expect(seen.has(q.id)).toBe(false);
-        seen.add(q.id);
-      }
-    }
-    expect(seen.size).toBe(perCycle * QUESTIONS_PER_DAY);
+  it("never repeated a question during era 1", () => {
+    const ids = Object.values(era1Puzzles).flat();
+    expect(new Set(ids).size).toBe(ids.length);
   });
 
   it("mixes categories within a day", () => {

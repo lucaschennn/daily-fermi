@@ -6,7 +6,7 @@ Each question is labelled by how a player can get to the answer:
 - **Anchor:** needs one widely known fact (Earth's circumference, the speed of light, the U.S. population), then reasoning gets close.
 - **Recall:** you either know the specific fact or you guess. Reasoning doesn't narrow it much.
 
-Audited 374 questions on 2026-12-19. The label is stored in each question's `kind` field. From 2027-02-17 every daily puzzle has two Reason/Anchor questions and one Recall question (see `src/lib/schedule.ts`).
+Audited 374 questions on 2026-12-19. The label is stored in each question's `kind` field. From 2026-12-20 every daily puzzle has two Reason/Anchor questions and one Recall question (see `src/lib/schedule.ts`).
 
 ## Totals
 

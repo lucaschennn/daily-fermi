@@ -47,7 +47,7 @@ Nothing needs to run daily. The puzzle for any date is a pure function of the da
 ## How it works
 
 - **Daily rollover:** `src/lib/date.ts` derives the game date in `America/New_York` (DST-aware) from the player's clock.
-- **Question schedule:** `src/lib/schedule.ts` shuffles the bank deterministically, per cycle, with a seeded PRNG. From 2027-02-17 each day has two questions you can reason toward and one trivia question; the 179 reasoning questions cycle every 89 days, the 195 trivia questions every 195 days. Before that, each 74-day cycle serves every question once, and each day mixes categories. The next cycle uses a new shuffle, so the trios differ.
+- **Question schedule:** `src/lib/schedule.ts` shuffles the bank deterministically, per cycle, with a seeded PRNG. From 2026-12-20 each day has two questions you can reason toward and one trivia question; the 179 reasoning questions cycle every 89 days, the 195 trivia questions every 195 days. Puzzles #1–#15 came from an earlier schedule that shuffled the first 223 questions. Each day mixes categories, and each cycle uses a new shuffle, so the trios differ.
 - **Scoring:** `points = round(100 · exp(−½ · (log10(guess/answer) / σ)²))`, where σ is a per-question tolerance in orders of magnitude (default 0.4). Each question is worth up to 100 points, so a day is worth up to 300.
 - **Global stats:** `POST /api/scores` takes the three guesses and **recomputes the score on the server**. It counts one submission per anonymous browser ID per day, via an atomic Lua script in Redis. `GET /api/scores?date=` returns the distribution.
 

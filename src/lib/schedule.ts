@@ -1,6 +1,6 @@
 import { QUESTIONS, type Question } from "./questions";
 import { daysBetween } from "./date";
-import rotation20270217 from "@/data/rotation-2027-02-17.json";
+import rotation20261220 from "@/data/rotation-2026-12-20.json";
 
 /** Puzzle #1 was published on this (Eastern) date. */
 export const LAUNCH_DATE = "2026-12-05";
@@ -40,8 +40,8 @@ export const FERMI_PER_DAY = 2;
 
 export const ERAS: readonly ScheduleEra[] = [
   { startDate: LAUNCH_DATE, bankSize: 223, seed: 0x5eed_f3a1 },
-  // Starts the day after era 1's first 74-day cycle ends, so no earlier day changes.
-  { startDate: "2027-02-17", seed: 0x7a3c_91d5, ...rotation20270217 },
+  // Puzzles #1–#15 (2026-12-05 to 2026-12-19) used era 1; they're pinned by a snapshot test.
+  { startDate: "2026-12-20", seed: 0x7a3c_91d5, ...rotation20261220 },
 ];
 
 export function isPoolEra(era: ScheduleEra): era is PoolEra {
